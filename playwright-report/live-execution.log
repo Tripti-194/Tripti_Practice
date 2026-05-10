@@ -1,0 +1,3212 @@
+====================================== 
+Run started: Fri 05/01/2026 16:09:10.97 
+====================================== 
+Run finished: Fri 05/01/2026 16:09:11.00 
+====================================== 
+====================================== 
+Run started: Fri 05/01/2026 16:09:29.16 
+====================================== 
+Run finished: Fri 05/01/2026 16:09:29.19 
+====================================== 
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests\login.spec.js:20:1 › Login to eRetail (6.7s)
+
+  1 passed (9.9s)
+====================================== 
+Run started: Fri 05/01/2026 16:13:28.03 
+====================================== 
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests\login.spec.js:20:1 › Login to eRetail (8.2s)
+
+  1 passed (10.3s)
+Run finished: Fri 05/01/2026 16:13:40.88 
+====================================== 
+====================================== 
+Run started: Fri 05/01/2026 16:26:20.75 
+====================================== 
+Encrypted password: N4mkRLxRuuGUW6blmT9+AEqaQbwq4Dm5/PR5pnlx7W0=
+
+Running 1 test using 1 worker
+
+Encrypted password: N4mkRLxRuuGUW6blmT9+AEqaQbwq4Dm5/PR5pnlx7W0=
+  ✘  1 [chromium] › tests\login.spec.js:52:1 › Login to eRetail via Google (3.1s)
+
+
+  1) [chromium] › tests\login.spec.js:52:1 › Login to eRetail via Google ───────────────────────────
+
+    Error: locator.waitFor: Unexpected token "=" while parsing css selector "button:has-text("Sign in with Google"), button:has-text("Signin with Google"), button:has-text("Continue with Google"), text=/sign.*google/i". Did you mean to CSS.escape it?
+    Call log:
+    [2m  - waiting for button:has-text("Sign in with Google"), button:has-text("Signin with Google"), button:has-text("Continue with Google"), text=/sign.*google/i >> nth=0 to be visible[22m
+
+
+      56 |     'button:has-text("Sign in with Google"), button:has-text("Signin with Google"), button:has-text("Continue with Google"), text=/sign.*google/i'
+      57 |   ).first();
+    > 58 |   await googleButton.waitFor({ state: 'visible', timeout: 20000 });
+         |                      ^
+      59 |   await googleButton.click();
+      60 |
+      61 |   await page.waitForURL(/accounts\.google\.com/, { timeout: 30000 });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:58:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-via-Google-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-via-Google-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-via-Google-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-via-Google-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:52:1 › Login to eRetail via Google ────────────────────────────
+Run finished: Fri 05/01/2026 16:26:28.98 
+====================================== 
+====================================== 
+Run started: Fri 05/01/2026 16:55:08.59 
+====================================== 
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests\login.spec.js:45:1 › Login to eRetail (7.3s)
+
+  1 passed (9.8s)
+Run finished: Fri 05/01/2026 16:55:20.86 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  8:31:55.11 
+====================================== 
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests\login.spec.js:45:1 › Login to eRetail (8.1s)
+
+  1 passed (10.8s)
+Run finished: Sat 05/02/2026  8:32:09.19 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  8:34:46.39 
+====================================== 
+
+Running 2 tests using 2 workers
+
+  ✓  1 [chromium] › tests\login.spec.js:45:1 › Login to eRetail (9.1s)
+  ✘  2 [chromium] › tests\login.spec.js:71:1 › Login to eRetail with Google (31.0s)
+
+
+  1) [chromium] › tests\login.spec.js:71:1 › Login to eRetail with Google ──────────────────────────
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /sign in with google/i })[22m
+
+
+      76 |   const [googlePopup] = await Promise.all([
+      77 |     context.waitForEvent('page'),
+    > 78 |     page.getByRole('button', { name: /sign in with google/i }).click()
+         |                                                                ^
+      79 |   ]);
+      80 |
+      81 |   // Wait for Google login page to load
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:78:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:71:1 › Login to eRetail with Google ───────────────────────────
+  1 passed (34.2s)
+Run finished: Sat 05/02/2026  8:35:22.97 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  8:40:32.66 
+====================================== 
+
+Running 3 tests using 2 workers
+
+  ✓  1 [chromium] › tests\login.spec.js:45:1 › Login to eRetail (8.0s)
+  ✘  2 [chromium] › tests\login.spec.js:71:1 › Login to eRetail with Google (17.0s)
+  ✘  3 [chromium] › tests\login.spec.js:105:1 › Click Sign in with Google button after super admin auth (12.5s)
+
+
+  1) [chromium] › tests\login.spec.js:71:1 › Login to eRetail with Google ──────────────────────────
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /sign in with google/i })[22m
+
+
+      76 |   const [googlePopup] = await Promise.all([
+      77 |     context.waitForEvent('page'),
+    > 78 |     page.getByRole('button', { name: /sign in with google/i }).click()
+         |                                                                ^
+      79 |   ]);
+      80 |
+      81 |   // Wait for Google login page to load
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:78:64
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      39 |       `${testInfo.title.replace(/[^a-zA-Z0-9_-]/g, '_')}-${Date.now()}.png`
+      40 |     );
+    > 41 |     await page.screenshot({ path: screenshotPath, fullPage: true });
+         |                ^
+      42 |   }
+      43 | });
+      44 |
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:41:16
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests\login.spec.js:105:1 › Click Sign in with Google button after super admin auth 
+
+    TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /sign in with google/i }) to be visible[22m
+
+
+      107 |   // Wait for the button to be visible and click it
+      108 |   const googleButton = page.getByRole('button', { name: /sign in with google/i });
+    > 109 |   await googleButton.waitFor({ state: 'visible', timeout: 10000 });
+          |                      ^
+      110 |   await googleButton.click();
+      111 |   // Optionally, you can add an assertion to check navigation to Google login page
+      112 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:109:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [chromium] › tests\login.spec.js:71:1 › Login to eRetail with Google ───────────────────────────
+    [chromium] › tests\login.spec.js:105:1 › Click Sign in with Google button after super admin auth 
+  1 passed (22.9s)
+Run finished: Sat 05/02/2026  8:40:57.75 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  8:43:56.78 
+====================================== 
+
+Running 3 tests using 2 workers
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+  ✓  1 [chromium] › tests\login.spec.js:45:1 › Login to eRetail (7.2s)
+  ✘  3 [chromium] › tests\login.spec.js:122:1 › Click Sign in with Google button after super admin auth (12.2s)
+  ✘  2 [chromium] › tests\login.spec.js:88:1 › Login to eRetail with Google (30.9s)
+
+
+  1) [chromium] › tests\login.spec.js:88:1 › Login to eRetail with Google ──────────────────────────
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /sign in with google/i })[22m
+
+
+      93 |   const [googlePopup] = await Promise.all([
+      94 |     context.waitForEvent('page'),
+    > 95 |     page.getByRole('button', { name: /sign in with google/i }).click()
+         |                                                                ^
+      96 |   ]);
+      97 |
+      98 |   // Wait for Google login page to load
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:95:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-with-Google-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests\login.spec.js:122:1 › Click Sign in with Google button after super admin auth 
+
+    TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /sign in with google/i }) to be visible[22m
+
+
+      124 |   // Wait for the button to be visible and click it
+      125 |   const googleButton = page.getByRole('button', { name: /sign in with google/i });
+    > 126 |   await googleButton.waitFor({ state: 'visible', timeout: 10000 });
+          |                      ^
+      127 |   await googleButton.click();
+      128 |   // Optionally, you can add an assertion to check navigation to Google login page
+      129 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:126:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Click-Sign-in-with-G-c8176-tton-after-super-admin-auth-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    [chromium] › tests\login.spec.js:88:1 › Login to eRetail with Google ───────────────────────────
+    [chromium] › tests\login.spec.js:122:1 › Click Sign in with Google button after super admin auth 
+  1 passed (33.6s)
+Run finished: Sat 05/02/2026  8:44:32.26 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:02:08.36 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+  ✓  1 [chromium] › tests\login.spec.js:45:1 › Login to eRetail (7.0s)
+
+  1 passed (9.0s)
+Run finished: Sat 05/02/2026  9:02:19.61 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:03:35.36 
+====================================== 
+Error: Please set ORG_ID, LOGIN_ID, PASSWORD, GOOGLE_EMAIL and GOOGLE_PASSWORD in the .env file.
+
+   at login.spec.js:32
+
+  30 | const GOOGLE_PASSWORD = env.GOOGLE_PASSWORD;
+  31 | if (!ORG_ID || !LOGIN_ID || !PASSWORD || !GOOGLE_EMAIL || !GOOGLE_PASSWORD) {
+> 32 |   throw new Error('Please set ORG_ID, LOGIN_ID, PASSWORD, GOOGLE_EMAIL and GOOGLE_PASSWORD in the .env file.');
+     |         ^
+  33 | }
+  34 |
+  35 | test.afterEach(async ({ page }, testInfo) => {
+    at Object.<anonymous> (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:32:9)
+Error: No tests found
+
+Run finished: Sat 05/02/2026  9:03:37.15 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:03:57.96 
+====================================== 
+Error: Please set ORG_ID, LOGIN_ID, PASSWORD, GOOGLE_EMAIL and GOOGLE_PASSWORD in the .env file.
+
+   at login.spec.js:32
+
+  30 | const GOOGLE_PASSWORD = env.GOOGLE_PASSWORD;
+  31 | if (!ORG_ID || !LOGIN_ID || !PASSWORD || !GOOGLE_EMAIL || !GOOGLE_PASSWORD) {
+> 32 |   throw new Error('Please set ORG_ID, LOGIN_ID, PASSWORD, GOOGLE_EMAIL and GOOGLE_PASSWORD in the .env file.');
+     |         ^
+  33 | }
+  34 |
+  35 | test.afterEach(async ({ page }, testInfo) => {
+    at Object.<anonymous> (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:32:9)
+Error: No tests found
+
+Run finished: Sat 05/02/2026  9:03:59.74 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:06:13.04 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+  ✓  1 [chromium] › tests\login.spec.js:20:1 › Login to eRetail (3.6s)
+
+  1 passed (5.4s)
+Run finished: Sat 05/02/2026  9:06:20.24 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:08:35.17 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (6.1s)
+
+  1 passed (8.3s)
+Run finished: Sat 05/02/2026  9:08:45.48 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:13:29.74 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Login test failed: ExpectError: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:83:25 {
+  matcherResult: {
+    message: [32m'\x1B[2mexpect(\x1B[22m\x1B[31mreceived\x1B[39m\x1B[2m).\x1B[22mtoBeTruthy\x1B[2m()\x1B[22m\n'[39m +
+      [32m'\n'[39m +
+      [32m'Received: \x1B[31mfalse\x1B[39m'[39m,
+    pass: [33mfalse[39m
+  },
+  [[32mSymbol(step)[39m]: {
+    category: [32m'expect'[39m,
+    apiName: [32m'expect.toBeTruthy'[39m,
+    title: [32m'Expect "toBeTruthy"'[39m,
+    shortTitle: [32m'Expect "toBeTruthy"'[39m,
+    params: [90mundefined[39m,
+    infectParentStepsWithError: [90mundefined[39m,
+    stepId: [32m'expect@49'[39m,
+    group: [90mundefined[39m,
+    boxedStack: [90mundefined[39m,
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m83[39m,
+      column: [33m25[39m
+    },
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'expect@49'[39m,
+      _title: [32m'Expect "toBeTruthy"'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777693416871[39m,
+    error: {
+      message: [32m'Error: \x1B[2mexpect(\x1B[22m\x1B[31mreceived\x1B[39m\x1B[2m).\x1B[22mtoBeTruthy\x1B[2m()\x1B[22m\n'[39m +
+        [32m'\n'[39m +
+        [32m'Received: \x1B[31mfalse\x1B[39m'[39m,
+      stack: [32m'Error: \x1B[2mexpect(\x1B[22m\x1B[31mreceived\x1B[39m\x1B[2m).\x1B[22mtoBeTruthy\x1B[2m()\x1B[22m\n'[39m +
+        [32m'\n'[39m +
+        [32m'Received: \x1B[31mfalse\x1B[39m\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:83:25'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+Validating welcome text...
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (5.7s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      81 |     console.log('Validating welcome text...');
+      82 |     const welcomeText = await page.locator('text=Welcome to eRetail').isVisible();
+    > 83 |     expect(welcomeText).toBeTruthy();
+         |                         ^
+      84 |     console.log('Welcome text validated successfully.');
+      85 |   } catch (error) {
+      86 |     console.error('Login test failed:', error);
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:83:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:13:39.68 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:14:02.45 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Validating welcome text...
+Login test failed: ExpectError: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:83:25 {
+  matcherResult: {
+    message: [32m'\x1B[2mexpect(\x1B[22m\x1B[31mreceived\x1B[39m\x1B[2m).\x1B[22mtoBeTruthy\x1B[2m()\x1B[22m\n'[39m +
+      [32m'\n'[39m +
+      [32m'Received: \x1B[31mfalse\x1B[39m'[39m,
+    pass: [33mfalse[39m
+  },
+  [[32mSymbol(step)[39m]: {
+    category: [32m'expect'[39m,
+    apiName: [32m'expect.toBeTruthy'[39m,
+    title: [32m'Expect "toBeTruthy"'[39m,
+    shortTitle: [32m'Expect "toBeTruthy"'[39m,
+    params: [90mundefined[39m,
+    infectParentStepsWithError: [90mundefined[39m,
+    stepId: [32m'expect@49'[39m,
+    group: [90mundefined[39m,
+    boxedStack: [90mundefined[39m,
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m83[39m,
+      column: [33m25[39m
+    },
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'expect@49'[39m,
+      _title: [32m'Expect "toBeTruthy"'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777693450213[39m,
+    error: {
+      message: [32m'Error: \x1B[2mexpect(\x1B[22m\x1B[31mreceived\x1B[39m\x1B[2m).\x1B[22mtoBeTruthy\x1B[2m()\x1B[22m\n'[39m +
+        [32m'\n'[39m +
+        [32m'Received: \x1B[31mfalse\x1B[39m'[39m,
+      stack: [32m'Error: \x1B[2mexpect(\x1B[22m\x1B[31mreceived\x1B[39m\x1B[2m).\x1B[22mtoBeTruthy\x1B[2m()\x1B[22m\n'[39m +
+        [32m'\n'[39m +
+        [32m'Received: \x1B[31mfalse\x1B[39m\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:83:25'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (4.7s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      81 |     console.log('Validating welcome text...');
+      82 |     const welcomeText = await page.locator('text=Welcome to eRetail').isVisible();
+    > 83 |     expect(welcomeText).toBeTruthy();
+         |                         ^
+      84 |     console.log('Welcome text validated successfully.');
+      85 |   } catch (error) {
+      86 |     console.error('Login test failed:', error);
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:83:25
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:14:13.40 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:17:52.71 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (4.3s)
+
+  1 passed (6.6s)
+Run finished: Sat 05/02/2026  9:18:01.70 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:19:28.78 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Login test failed: page.waitForURL: Test timeout of 30000ms exceeded.
+=========================== logs ===========================
+waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"
+  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:82:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m82[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@48'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@48'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777693802646[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Test timeout of 30000ms exceeded.\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Test timeout of 30000ms exceeded.\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:82:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (31.1s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      88 |   } catch (error) {
+      89 |     console.error('Login test failed:', error);
+    > 90 |     await page.screenshot({ path: `${screenshotDir}/login-failure-${Date.now()}.png`, fullPage: true });
+         |                ^
+      91 |     throw error;
+      92 |   }
+      93 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:90:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:20:03.98 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:21:09.49 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (4.1s)
+
+  1 passed (5.8s)
+Run finished: Sat 05/02/2026  9:21:17.05 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:25:59.27 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (4.9s)
+
+  1 passed (7.3s)
+Run finished: Sat 05/02/2026  9:26:08.83 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:28:43.07 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"
+  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"
+  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:82:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m82[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@48'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@48'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777694356850[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:82:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (31.2s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: page.screenshot: Target page, context or browser has been closed
+    Call log:
+    [2m  - taking page screenshot[22m
+    [2m  - waiting for fonts to load...[22m
+    [2m  - fonts loaded[22m
+
+
+      37 |       `${testInfo.title.replace(/[^a-zA-Z0-9_-]/g, '_')}-${Date.now()}.png`
+      38 |     );
+    > 39 |     await page.screenshot({ path: screenshotPath, fullPage: true });
+         |                ^
+      40 |   }
+      41 | });
+      42 |
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:39:16
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+       99 |   } catch (error) {
+      100 |     console.error('Login test failed:', error);
+    > 101 |     await page.screenshot({ path: `${screenshotDir}/login-failure-${Date.now()}.png`, fullPage: true });
+          |                ^
+      102 |     throw error;
+      103 |   }
+      104 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:101:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:29:19.23 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:32:14.24 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:94:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m94[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@49'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@49'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777694565673[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation to "https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action" until "load"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:94:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (28.5s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      111 |   } catch (error) {
+      112 |     console.error('Login test failed:', error);
+    > 113 |     await page.screenshot({ path: `${screenshotDir}/login-failure-${Date.now()}.png`, fullPage: true });
+          |                ^
+      114 |     throw error;
+      115 |   }
+      116 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:113:16
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      37 |       `${testInfo.title.replace(/[^a-zA-Z0-9_-]/g, '_')}-${Date.now()}.png`
+      38 |     );
+    > 39 |     await page.screenshot({ path: screenshotPath, fullPage: true });
+         |                ^
+      40 |   }
+      41 | });
+      42 |
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:39:16
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:32:47.45 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:35:24.78 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Waiting for other operations...
+Wait completed. Proceeding with further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (9.2s)
+
+  1 passed (10.9s)
+Run finished: Sat 05/02/2026  9:35:37.58 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:40:58.68 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Clicking on the arrow circle right icon...
+Login test failed: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:
+    1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()
+    2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()
+    3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()
+    4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()
+    5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()
+    6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()
+    7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()
+    8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()
+    9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()
+    10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()
+    ...
+
+Call log:
+[2m  - waiting for locator('.fa.fa-arrow-circle-right')[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:110:32 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m110[39m,
+      column: [33m32[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Click locator('.fa.fa-arrow-circle-right')"[39m,
+    apiName: [32m'locator.click'[39m,
+    params: { selector: [32m'.fa.fa-arrow-circle-right'[39m, strict: [33mtrue[39m, timeout: [33m0[39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@52'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@52'[39m,
+      _title: [32m"Click locator('.fa.fa-arrow-circle-right')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777695067235[39m,
+    error: {
+      message: [32m"Error: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:\n"[39m +
+        [32m`    1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()\n`[39m +
+        [32m`    2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()\n`[39m +
+        [32m`    5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()\n`[39m +
+        [32m`    8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()\n`[39m +
+        [32m`    9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()\n`[39m +
+        [32m`    10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()\n`[39m +
+        [32m'    ...\n'[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('.fa.fa-arrow-circle-right')\x1B[22m\n"[39m,
+      stack: [32m"Error: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:\n"[39m +
+        [32m`    1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()\n`[39m +
+        [32m`    2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()\n`[39m +
+        [32m`    5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()\n`[39m +
+        [32m`    8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()\n`[39m +
+        [32m`    9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()\n`[39m +
+        [32m`    10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()\n`[39m +
+        [32m'    ...\n'[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('.fa.fa-arrow-circle-right')\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:110:32'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (5.4s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:
+        1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()
+        2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()
+        3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()
+        4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()
+        5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()
+        6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()
+        7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()
+        8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()
+        9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()
+        10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()
+        ...
+
+    Call log:
+    [2m  - waiting for locator('.fa.fa-arrow-circle-right')[22m
+
+
+      108 |     console.log('Clicking on the arrow circle right icon...');
+      109 |     const arrowCircleRightIcon = page.locator('.fa.fa-arrow-circle-right');
+    > 110 |     await arrowCircleRightIcon.click();
+          |                                ^
+      111 |     console.log('Clicked on the arrow circle right icon.');
+      112 |
+      113 |     // Wait for other operations
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:110:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:41:09.44 
+====================================== 
+====================================== 
+Run started: Sat 05/02/2026  9:57:19.68 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Clicking on the arrow circle right icon...
+Login test failed: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:
+    1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()
+    2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()
+    3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()
+    4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()
+    5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()
+    6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()
+    7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()
+    8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()
+    9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()
+    10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()
+    ...
+
+Call log:
+[2m  - waiting for locator('.fa.fa-arrow-circle-right')[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:110:32 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m110[39m,
+      column: [33m32[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Click locator('.fa.fa-arrow-circle-right')"[39m,
+    apiName: [32m'locator.click'[39m,
+    params: { selector: [32m'.fa.fa-arrow-circle-right'[39m, strict: [33mtrue[39m, timeout: [33m0[39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@52'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@52'[39m,
+      _title: [32m"Click locator('.fa.fa-arrow-circle-right')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777696050074[39m,
+    error: {
+      message: [32m"Error: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:\n"[39m +
+        [32m`    1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()\n`[39m +
+        [32m`    2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()\n`[39m +
+        [32m`    5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()\n`[39m +
+        [32m`    8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()\n`[39m +
+        [32m`    9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()\n`[39m +
+        [32m`    10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()\n`[39m +
+        [32m'    ...\n'[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('.fa.fa-arrow-circle-right')\x1B[22m\n"[39m,
+      stack: [32m"Error: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:\n"[39m +
+        [32m`    1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()\n`[39m +
+        [32m`    2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()\n`[39m +
+        [32m`    5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()\n`[39m +
+        [32m`    6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()\n`[39m +
+        [32m`    7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()\n`[39m +
+        [32m`    8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()\n`[39m +
+        [32m`    9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()\n`[39m +
+        [32m`    10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()\n`[39m +
+        [32m'    ...\n'[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('.fa.fa-arrow-circle-right')\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:110:32'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (8.3s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: locator.click: Error: strict mode violation: locator('.fa.fa-arrow-circle-right') resolved to 166 elements:
+        1) <i class="fa fa-arrow-circle-right"></i> aka locator('.fa.fa-arrow-circle-right').first()
+        2) <i class="fa fa-arrow-circle-right"></i> aka locator('.col-xs-6 > ul > li:nth-child(2) > a > .fa').first()
+        3) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(3) > a > .fa').first()
+        4) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li > a > .fa').first()
+        5) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(2) > a > .fa').first()
+        6) <i class="fa fa-arrow-circle-right"></i> aka locator('div:nth-child(2) > ul > li:nth-child(3) > a > .fa').first()
+        7) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(4) > a > .fa').first()
+        8) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(5) > a > .fa').first()
+        9) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(6) > a > .fa').first()
+        10) <i class="fa fa-arrow-circle-right"></i> aka locator('li:nth-child(7) > a > .fa').first()
+        ...
+
+    Call log:
+    [2m  - waiting for locator('.fa.fa-arrow-circle-right')[22m
+
+
+      108 |     console.log('Clicking on the arrow circle right icon...');
+      109 |     const arrowCircleRightIcon = page.locator('.fa.fa-arrow-circle-right');
+    > 110 |     await arrowCircleRightIcon.click();
+          |                                ^
+      111 |     console.log('Clicked on the arrow circle right icon.');
+      112 |
+      113 |     // Wait for other operations
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:110:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sat 05/02/2026  9:57:32.18 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:20:05.08 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the Order Enquiry link...
+Login test failed: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:
+    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })
+    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })
+    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')
+
+Call log:
+[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:111:26 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m111[39m,
+      column: [33m26[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('a').filter({ hasText: 'Order Enquiry' })"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'a >> internal:has-text="Order Enquiry"i'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m10000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@52'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@52'[39m,
+      _title: [32m"Wait for selector locator('a').filter({ hasText: 'Order Enquiry' })"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777776620086[39m,
+    error: {
+      message: [32m"Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:\n"[39m +
+        [32m`    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })\n`[39m +
+        [32m`    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })\n`[39m +
+        [32m`    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')\n`[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible\x1B[22m\n"[39m,
+      stack: [32m"Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:\n"[39m +
+        [32m`    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })\n`[39m +
+        [32m`    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })\n`[39m +
+        [32m`    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')\n`[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:111:26'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (12.4s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:
+        1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })
+        2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })
+        3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')
+
+    Call log:
+    [2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible[22m
+
+
+      109 |   console.log('Locating the Order Enquiry link...');
+      110 |   const orderEnquiryLink = page.locator('a', { hasText: 'Order Enquiry' });
+    > 111 |   await orderEnquiryLink.waitFor({ state: 'visible', timeout: 10000 });
+          |                          ^
+      112 |   console.log('Clicking on the Order Enquiry link...');
+      113 |   await orderEnquiryLink.click();
+      114 |   console.log('Order Enquiry screen opened.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:111:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:20:23.63 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:26:05.95 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Ensuring we are on the correct page...
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the Order Enquiry link...
+Login test failed: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:
+    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })
+    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })
+    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')
+
+Call log:
+[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:113:26 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m113[39m,
+      column: [33m26[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('a').filter({ hasText: 'Order Enquiry' })"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'a >> internal:has-text="Order Enquiry"i'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m10000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@52'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@52'[39m,
+      _title: [32m"Wait for selector locator('a').filter({ hasText: 'Order Enquiry' })"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777776976158[39m,
+    error: {
+      message: [32m"Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:\n"[39m +
+        [32m`    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })\n`[39m +
+        [32m`    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })\n`[39m +
+        [32m`    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')\n`[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible\x1B[22m\n"[39m,
+      stack: [32m"Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:\n"[39m +
+        [32m`    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })\n`[39m +
+        [32m`    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })\n`[39m +
+        [32m`    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')\n`[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:113:26'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (7.3s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:
+        1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })
+        2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })
+        3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')
+
+    Call log:
+    [2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible[22m
+
+
+      111 |   console.log('Locating the Order Enquiry link...');
+      112 |   const orderEnquiryLink = page.locator('a', { hasText: 'Order Enquiry' });
+    > 113 |   await orderEnquiryLink.waitFor({ state: 'visible', timeout: 10000 });
+          |                          ^
+      114 |   console.log('Clicking on the Order Enquiry link...');
+      115 |   await orderEnquiryLink.click();
+      116 |   console.log('Order Enquiry screen opened.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:113:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:26:19.35 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:35:54.26 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Login test failed: TypeError: url.includes is not a function
+    at page.waitForURL.timeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:38[90m)[39m
+    at urlMatches [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\utils\isomorphic\urlMatch.js:157:10[90m)[39m
+    at Frame.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\frame.js:162:40[90m)[39m
+    at Page.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\page.js:326:34[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:326:9
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\timeoutManager.js:75:14[90m)[39m
+    at TestInfoImpl._runWithTimeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:318:7[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:297:5[90m)[39m
+    at WorkerMain.runTestGroup [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:203:9[90m)[39m
+    at process.<anonymous> [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\common\process.js:73:22[90m)[39m
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (6.0s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TypeError: url.includes is not a function
+
+       98 |     console.log('Ensuring we are on the correct page...');
+       99 |     // Wait for any URL containing 'selCompanyLocationBS.action' (more flexible)
+    > 100 |     await page.waitForURL(url => url.includes('selCompanyLocationBS.action'), { timeout: 300000 });
+          |                                      ^
+      101 |     const currentUrl = page.url();
+      102 |     console.log('Current URL after login:', currentUrl);
+      103 |     if (!currentUrl.includes('selCompanyLocationBS.action')) {
+        at page.waitForURL.timeout (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:38)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:36:06.42 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:36:20.27 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/doLogin
+Ensuring we are on the correct page...
+Login test failed: TypeError: url.includes is not a function
+    at page.waitForURL.timeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:38[90m)[39m
+    at urlMatches [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\utils\isomorphic\urlMatch.js:157:10[90m)[39m
+    at Frame.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\frame.js:162:40[90m)[39m
+    at Page.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\page.js:326:34[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:326:9
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\timeoutManager.js:75:14[90m)[39m
+    at TestInfoImpl._runWithTimeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:318:7[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:297:5[90m)[39m
+    at WorkerMain.runTestGroup [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:203:9[90m)[39m
+    at process.<anonymous> [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\common\process.js:73:22[90m)[39m
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (5.5s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TypeError: url.includes is not a function
+
+       98 |     console.log('Ensuring we are on the correct page...');
+       99 |     // Wait for any URL containing 'selCompanyLocationBS.action' (more flexible)
+    > 100 |     await page.waitForURL(url => url.includes('selCompanyLocationBS.action'), { timeout: 300000 });
+          |                                      ^
+      101 |     const currentUrl = page.url();
+      102 |     console.log('Current URL after login:', currentUrl);
+      103 |     if (!currentUrl.includes('selCompanyLocationBS.action')) {
+        at page.waitForURL.timeout (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:38)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:36:31.43 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:37:17.26 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+Login test failed: TypeError: url.includes is not a function
+    at page.waitForURL.timeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:38[90m)[39m
+    at urlMatches [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\utils\isomorphic\urlMatch.js:157:10[90m)[39m
+    at Frame.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\frame.js:162:40[90m)[39m
+    at Page.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\page.js:326:34[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16
+[90m    at runNextTicks (node:internal/process/task_queues:65:5)[39m
+[90m    at processImmediate (node:internal/timers:453:9)[39m
+[90m    at process.callbackTrampoline (node:internal/async_hooks:130:17)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:326:9
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\timeoutManager.js:75:14[90m)[39m
+    at TestInfoImpl._runWithTimeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:318:7[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:297:5[90m)[39m
+    at WorkerMain.runTestGroup [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:203:9[90m)[39m
+    at process.<anonymous> [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\common\process.js:73:22[90m)[39m
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (7.2s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TypeError: url.includes is not a function
+
+       98 |     console.log('Ensuring we are on the correct page...');
+       99 |     // Wait for any URL containing 'selCompanyLocationBS.action' (more flexible)
+    > 100 |     await page.waitForURL(url => url.includes('selCompanyLocationBS.action'), { timeout: 300000 });
+          |                                      ^
+      101 |     const currentUrl = page.url();
+      102 |     console.log('Current URL after login:', currentUrl);
+      103 |     if (!currentUrl.includes('selCompanyLocationBS.action')) {
+        at page.waitForURL.timeout (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:38)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:37:28.94 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:41:45.42 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Login test failed: TypeError: url.includes is not a function
+    at page.waitForURL.timeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:38[90m)[39m
+    at urlMatches [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\utils\isomorphic\urlMatch.js:157:10[90m)[39m
+    at Frame.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\frame.js:162:40[90m)[39m
+    at Page.waitForURL [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright-core[24m\lib\client\page.js:326:34[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:326:9
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\timeoutManager.js:75:14[90m)[39m
+    at TestInfoImpl._runWithTimeout [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\testInfo.js:318:7[90m)[39m
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:324:7
+    at WorkerMain._runTest [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:297:5[90m)[39m
+    at WorkerMain.runTestGroup [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\worker\workerMain.js:203:9[90m)[39m
+    at process.<anonymous> [90m(C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mnode_modules\[4mplaywright[24m\lib\common\process.js:73:22[90m)[39m
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (6.9s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TypeError: url.includes is not a function
+
+       98 |     console.log('Ensuring we are on the correct page...');
+       99 |     // Wait for any URL containing 'selCompanyLocationBS.action' (more flexible)
+    > 100 |     await page.waitForURL(url => url.includes('selCompanyLocationBS.action'), { timeout: 300000 });
+          |                                      ^
+      101 |     const currentUrl = page.url();
+      102 |     console.log('Current URL after login:', currentUrl);
+      103 |     if (!currentUrl.includes('selCompanyLocationBS.action')) {
+        at page.waitForURL.timeout (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:38)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:100:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:41:57.68 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:50:56.20 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the Order Enquiry link...
+Login test failed: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:
+    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })
+    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })
+    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')
+
+Call log:
+[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:127:28 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m127[39m,
+      column: [33m28[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('a').filter({ hasText: 'Order Enquiry' })"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'a >> internal:has-text="Order Enquiry"i'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m10000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@52'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@52'[39m,
+      _title: [32m"Wait for selector locator('a').filter({ hasText: 'Order Enquiry' })"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777778465668[39m,
+    error: {
+      message: [32m"Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:\n"[39m +
+        [32m`    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })\n`[39m +
+        [32m`    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })\n`[39m +
+        [32m`    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')\n`[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible\x1B[22m\n"[39m,
+      stack: [32m"Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:\n"[39m +
+        [32m`    1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })\n`[39m +
+        [32m`    2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })\n`[39m +
+        [32m`    3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')\n`[39m +
+        [32m'\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:127:28'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (6.7s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('a').filter({ hasText: 'Order Enquiry' }) resolved to 3 elements:
+        1) <a href="#" onclick="openScreen("Master Order Enquiry", "masterOrderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Master Order Enquiry' })
+        2) <a href="#" onclick="openScreen("Order Enquiry", "orderEnquiryBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByRole('link', { name: ' Order Enquiry' })
+        3) <a href="#" onclick="openScreen("STO Order Enquiry", "stockTransferEnquiryActionBS","fa fa-arrow-circle-right"); return false;">…</a> aka getByText('STO Order Enquiry')
+
+    Call log:
+    [2m  - waiting for locator('a').filter({ hasText: 'Order Enquiry' }) to be visible[22m
+
+
+      125 |     console.log('Locating the Order Enquiry link...');
+      126 |     const orderEnquiryLink = page.locator('a', { hasText: 'Order Enquiry' });
+    > 127 |     await orderEnquiryLink.waitFor({ state: 'visible', timeout: 10000 });
+          |                            ^
+      128 |     console.log('Clicking on the Order Enquiry link...');
+      129 |     await orderEnquiryLink.click();
+      130 |     console.log('Order Enquiry screen opened.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:127:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:51:08.86 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  8:56:04.39 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Login test failed: locator.waitFor: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'a[onclick*="openScreen("Order Enquiry""]' is not a valid selector.
+    at query (<anonymous>:5261:41)
+    at <anonymous>:5271:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5258:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:5138:19)
+    at <anonymous>:5086:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:5079:19)
+    at Object.query (<anonymous>:5293:44)
+    at <anonymous>:5251:21
+Call log:
+[2m  - waiting for locator('a[onclick*="openScreen("Order Enquiry""]') to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:127:28 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m127[39m,
+      column: [33m28[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m`Wait for selector locator('a[onclick*="openScreen("Order Enquiry""]')`[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'a[onclick*="openScreen("Order Enquiry""]'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m10000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@52'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@52'[39m,
+      _title: [32m`Wait for selector locator('a[onclick*="openScreen("Order Enquiry""]')`[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777778774988[39m,
+    error: {
+      message: [32m`Error: locator.waitFor: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'a[onclick*="openScreen("Order Enquiry""]' is not a valid selector.\n`[39m +
+        [32m'    at query (<anonymous>:5261:41)\n'[39m +
+        [32m'    at <anonymous>:5271:7\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5258:17)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._querySimple (<anonymous>:5138:19)\n'[39m +
+        [32m'    at <anonymous>:5086:29\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl.query (<anonymous>:5079:19)\n'[39m +
+        [32m'    at Object.query (<anonymous>:5293:44)\n'[39m +
+        [32m'    at <anonymous>:5251:21\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m`\x1B[2m  - waiting for locator('a[onclick*="openScreen("Order Enquiry""]') to be visible\x1B[22m\n`[39m,
+      stack: [32m`Error: locator.waitFor: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'a[onclick*="openScreen("Order Enquiry""]' is not a valid selector.\n`[39m +
+        [32m'    at query (<anonymous>:5261:41)\n'[39m +
+        [32m'    at <anonymous>:5271:7\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5258:17)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._querySimple (<anonymous>:5138:19)\n'[39m +
+        [32m'    at <anonymous>:5086:29\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl.query (<anonymous>:5079:19)\n'[39m +
+        [32m'    at Object.query (<anonymous>:5293:44)\n'[39m +
+        [32m'    at <anonymous>:5251:21\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m`\x1B[2m  - waiting for locator('a[onclick*="openScreen("Order Enquiry""]') to be visible\x1B[22m\n`[39m +
+        [32m'\n'[39m +
+        [32m'    at query (<anonymous>:5261:41)\n'[39m +
+        [32m'    at <anonymous>:5271:7\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5258:17)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._querySimple (<anonymous>:5138:19)\n'[39m +
+        [32m'    at <anonymous>:5086:29\n'[39m +
+        [32m'    at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)\n'[39m +
+        [32m'    at SelectorEvaluatorImpl.query (<anonymous>:5079:19)\n'[39m +
+        [32m'    at Object.query (<anonymous>:5293:44)\n'[39m +
+        [32m'    at <anonymous>:5251:21\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:127:28'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (8.0s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: locator.waitFor: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'a[onclick*="openScreen("Order Enquiry""]' is not a valid selector.
+        at query (<anonymous>:5261:41)
+        at <anonymous>:5271:7
+        at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)
+        at SelectorEvaluatorImpl._queryCSS (<anonymous>:5258:17)
+        at SelectorEvaluatorImpl._querySimple (<anonymous>:5138:19)
+        at <anonymous>:5086:29
+        at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)
+        at SelectorEvaluatorImpl.query (<anonymous>:5079:19)
+        at Object.query (<anonymous>:5293:44)
+        at <anonymous>:5251:21
+    Call log:
+    [2m  - waiting for locator('a[onclick*="openScreen("Order Enquiry""]') to be visible[22m
+
+        at query (<anonymous>:5261:41)
+        at <anonymous>:5271:7
+        at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)
+        at SelectorEvaluatorImpl._queryCSS (<anonymous>:5258:17)
+        at SelectorEvaluatorImpl._querySimple (<anonymous>:5138:19)
+        at <anonymous>:5086:29
+        at SelectorEvaluatorImpl._cached (<anonymous>:5048:20)
+        at SelectorEvaluatorImpl.query (<anonymous>:5079:19)
+        at Object.query (<anonymous>:5293:44)
+        at <anonymous>:5251:21
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:127:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026  8:56:18.12 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026  9:00:42.43 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for other operations...
+Wait completed. Proceeding with further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (11.3s)
+
+  1 passed (13.6s)
+Run finished: Sun 05/03/2026  9:00:58.65 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:03:38.87 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for other operations...
+Wait completed. Proceeding with further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (14.8s)
+
+  1 passed (22.8s)
+Run finished: Sun 05/03/2026 23:04:04.04 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:11:49.78 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/doLogin
+Ensuring we are on the correct page...
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m100[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@49'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@49'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777830124571[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:100:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (10.8s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      144 |   } catch (error) {
+      145 |     console.error('Login test failed:', error);
+    > 146 |     await page.screenshot({ path: `${screenshotDir}/login-failure-${Date.now()}.png`, fullPage: true });
+          |                ^
+      147 |     throw error;
+      148 |   }
+      149 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:146:16
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      37 |       `${testInfo.title.replace(/[^a-zA-Z0-9_-]/g, '_')}-${Date.now()}.png`
+      38 |     );
+    > 39 |     await page.screenshot({ path: screenshotPath, fullPage: true });
+         |                ^
+      40 |   }
+      41 | });
+      42 |
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:39:16
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:12:07.78 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:12:28.35 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for the Search button to be visible...
+Login test failed: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:135:22 {
+  name: [32m'TimeoutError'[39m,
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m135[39m,
+      column: [33m22[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'button#searchOrderButton'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m10000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@54'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@54'[39m,
+      _title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777830169835[39m,
+    error: {
+      message: [32m'TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m,
+      stack: [32m'TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:135:22'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (19.9s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+
+      133 |   console.log('Waiting for the Search button to be visible...');
+      134 |   const searchButton = page.locator('button#searchOrderButton');
+    > 135 |   await searchButton.waitFor({ state: 'visible', timeout: 10000 });
+          |                      ^
+      136 |   console.log('Clicking the Search button...');
+      137 |   await searchButton.click();
+      138 |   console.log('Search button clicked.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:135:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:12:53.12 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:14:53.16 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/doLogin
+Ensuring we are on the correct page...
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m100[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@49'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@49'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777830305366[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:100:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (9.7s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      161 |   } catch (error) {
+      162 |     console.error('Login test failed:', error);
+    > 163 |     await page.screenshot({ path: `${screenshotDir}/login-failure-${Date.now()}.png`, fullPage: true });
+          |                ^
+      164 |     throw error;
+      165 |   }
+      166 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:163:16
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      37 |       `${testInfo.title.replace(/[^a-zA-Z0-9_-]/g, '_')}-${Date.now()}.png`
+      38 |     );
+    > 39 |     await page.screenshot({ path: screenshotPath, fullPage: true });
+         |                ^
+      40 |   }
+      41 | });
+      42 |
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:39:16
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:15:07.54 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:17:37.66 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Waiting for the Search button to be visible (timeout 20s)...
+Search button not found or not visible after 20s. Dumping DOM for debugging.
+Login test failed: locator.waitFor: Timeout 20000ms exceeded.
+Call log:
+[2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:145:26 {
+  name: [32m'TimeoutError'[39m,
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m145[39m,
+      column: [33m26[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'button#searchOrderButton'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m20000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@55'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@55'[39m,
+      _title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777830508261[39m,
+    error: {
+      message: [32m'TimeoutError: locator.waitFor: Timeout 20000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m,
+      stack: [32m'TimeoutError: locator.waitFor: Timeout 20000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:145:26'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (49.9s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TimeoutError: locator.waitFor: Timeout 20000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+
+      143 |     const searchButton = page.locator('button#searchOrderButton');
+      144 |     try {
+    > 145 |       await searchButton.waitFor({ state: 'visible', timeout: 20000 });
+          |                          ^
+      146 |       console.log('Clicking the Search button...');
+      147 |       await searchButton.click();
+      148 |       console.log('Search button clicked.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:145:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:18:32.37 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:23:51.05 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting for other operations...
+Wait completed. Proceeding with further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (34.6s)
+
+  1 passed (36.9s)
+Run finished: Sun 05/03/2026 23:24:30.52 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:26:43.41 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting for other operations...
+Wait completed. Proceeding with further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (33.3s)
+
+  1 passed (35.6s)
+Run finished: Sun 05/03/2026 23:27:21.50 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:29:10.01 
+====================================== 
+SyntaxError: C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js: Unterminated string constant. (159:20)
+
+[0m [90m 157 |[39m       [90m// Log the DOM for debugging[39m
+ [90m 158 |[39m       [36mconst[39m bodyHTML [33m=[39m [36mawait[39m orderEnquiryFrame[33m.[39mcontent()[33m;[39m
+[31m[1m>[22m[39m[90m 159 |[39m       console[33m.[39merror([32m'Search button not found or not visible after 6s[39m
+ [90m     |[39m                     [31m[1m^[22m[39m
+ [90m 160 |[39m          [36min[39m iframe[33m.[39m [33mDumping[39m iframe [33mDOM[39m [36mfor[39m debugging[33m.[39m[32m');[39m
+ [90m 161 |[39m       fs[33m.[39mwriteFileSync(path[33m.[39mjoin(screenshotDir[33m,[39m [32m`order-enquiry-iframe-dom-${Date.now()}.html`[39m)[33m,[39m bodyHTML)[33m;[39m
+ [90m 162 |[39m       [36mthrow[39m e[33m;[39m[0m
+
+   at login.spec.js:159
+
+  157 |       // Log the DOM for debugging
+  158 |       const bodyHTML = await orderEnquiryFrame.content();
+> 159 |       console.error('Search button not found or not visible after 6s
+      |                    ^
+  160 |          in iframe. Dumping iframe DOM for debugging.');
+  161 |       fs.writeFileSync(path.join(screenshotDir, `order-enquiry-iframe-dom-${Date.now()}.html`), bodyHTML);
+  162 |       throw e;
+Error: No tests found
+
+Run finished: Sun 05/03/2026 23:29:12.10 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:30:51.63 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Waiting for the Search button to be visible (timeout 20s)...
+Search button not found or not visible after 6s. Dumping DOM for debugging.
+Login test failed: locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+[2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:145:26 {
+  name: [32m'TimeoutError'[39m,
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m145[39m,
+      column: [33m26[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'button#searchOrderButton'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m6000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@55'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@55'[39m,
+      _title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777831288209[39m,
+    error: {
+      message: [32m'TimeoutError: locator.waitFor: Timeout 6000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m,
+      stack: [32m'TimeoutError: locator.waitFor: Timeout 6000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:145:26'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (36.0s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TimeoutError: locator.waitFor: Timeout 6000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+
+      143 |     const searchButton = page.locator('button#searchOrderButton');
+      144 |     try {
+    > 145 |       await searchButton.waitFor({ state: 'visible', timeout: 6000 });
+          |                          ^
+      146 |       console.log('Clicking the Search button...');
+      147 |       await searchButton.click();
+      148 |       console.log('Search button clicked.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:145:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:31:32.31 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:33:02.20 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Waiting for the Search button to be visible (timeout 20s)...
+Search button not found or not visible after 10s. Dumping DOM for debugging.
+Login test failed: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:145:26 {
+  name: [32m'TimeoutError'[39m,
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m145[39m,
+      column: [33m26[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'button#searchOrderButton'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m10000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@55'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@55'[39m,
+      _title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777831423424[39m,
+    error: {
+      message: [32m'TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m,
+      stack: [32m'TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:145:26'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (40.1s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+
+      143 |     const searchButton = page.locator('button#searchOrderButton');
+      144 |     try {
+    > 145 |       await searchButton.waitFor({ state: 'visible', timeout: 10000 });
+          |                          ^
+      146 |       console.log('Clicking the Search button...');
+      147 |       await searchButton.click();
+      148 |       console.log('Search button clicked.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:145:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:33:47.36 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:35:53.46 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Waiting for the Search button to be visible (timeout 20s)...
+Search button not found or not visible after 15s. Dumping DOM for debugging.
+Login test failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:145:26 {
+  name: [32m'TimeoutError'[39m,
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m145[39m,
+      column: [33m26[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+    apiName: [32m'locator.waitFor'[39m,
+    params: {
+      selector: [32m'button#searchOrderButton'[39m,
+      strict: [33mtrue[39m,
+      omitReturnValue: [33mtrue[39m,
+      state: [32m'visible'[39m,
+      timeout: [33m15000[39m
+    },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@55'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@55'[39m,
+      _title: [32m"Wait for selector locator('button#searchOrderButton')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777831598855[39m,
+    error: {
+      message: [32m'TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m,
+      stack: [32m'TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\n'[39m +
+        [32m'Call log:\n'[39m +
+        [32m"\x1B[2m  - waiting for locator('button#searchOrderButton') to be visible\x1B[22m\n"[39m +
+        [32m'\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:145:26'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (44.8s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    TimeoutError: locator.waitFor: Timeout 15000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('button#searchOrderButton') to be visible[22m
+
+
+      143 |     const searchButton = page.locator('button#searchOrderButton');
+      144 |     try {
+    > 145 |       await searchButton.waitFor({ state: 'visible', timeout: 15000 });
+          |                          ^
+      146 |       console.log('Clicking the Search button...');
+      147 |       await searchButton.click();
+      148 |       console.log('Search button clicked.');
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:145:26
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:36:42.69 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:39:56.21 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/doLogin
+Ensuring we are on the correct page...
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"
+  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"
+  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:100:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m100[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@49'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@49'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1777831842063[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'  navigated to "https://dynamic.vineretail.com/eRetailWeb/doLogin"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:100:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+  ✘  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (43.5s)
+
+
+  1) [chromium] › tests\login.spec.js:43:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      169 |   } catch (error) {
+      170 |     console.error('Login test failed:', error);
+    > 171 |     await page.screenshot({ path: `${screenshotDir}/login-failure-${Date.now()}.png`, fullPage: true });
+          |                ^
+      172 |     throw error;
+      173 |   }
+      174 | });
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:171:16
+
+    Error: page.screenshot: Target page, context or browser has been closed
+
+      37 |       `${testInfo.title.replace(/[^a-zA-Z0-9_-]/g, '_')}-${Date.now()}.png`
+      38 |     );
+    > 39 |     await page.screenshot({ path: screenshotPath, fullPage: true });
+         |                ^
+      40 |   }
+      41 | });
+      42 |
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:39:16
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:43:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/03/2026 23:40:44.45 
+====================================== 
+====================================== 
+Run started: Sun 05/03/2026 23:41:53.03 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting for other operations...
+Wait completed. Proceeding with further operations.
+  ✓  1 [chromium] › tests\login.spec.js:43:1 › Login to eRetail (33.6s)
+
+  1 passed (35.4s)
+Run finished: Sun 05/03/2026 23:42:30.38 
+====================================== 

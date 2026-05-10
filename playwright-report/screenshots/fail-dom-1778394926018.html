@@ -1,0 +1,4506 @@
+<!DOCTYPE html><html><head>
+
+
+
+
+<link href="favicon.ico" type="image/x-icon" rel="icon">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+  
+  
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+<meta http-equiv="pragma" content="no-cache">
+
+
+
+  	
+
+
+<link href="favicon.ico" type="image/x-icon" rel="icon">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+  
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+<meta http-equiv="pragma" content="no-cache">
+
+
+<script src="bootstrap/_resources/plugins/SecurityJS/AesUtil.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/CryptoJS.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/PBKDF2.js"></script>
+<script src="bootstrap/_resources/plugins/SecurityJS/jsencrypt.min.3.5.4.js"></script>
+
+
+
+<script type="text/javascript">
+
+function encryptPasswordRSAUsingPubKey(password) {
+	const crypt = new JSEncrypt();
+
+	const publicKeyRSA = `-----BEGIN PUBLIC KEY-----
+		MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwByF8BbfSm98Vf5IsUsW
+		pgCLPYEbYm8AFKIuVnteGA7PmBTJS3Mx1sYv6E8httGIFoPCu+p87nDrKYz1eK3n
+		nJPxQOkxOaigpgejWRL9QCtkzNTbwKDWWGmoLxRgUKQMfLqX6Imwp/TdqOIGZEed
+		206ISr8ENXVrfeW0Roi6yfSXgsOPS+LU+7oaGgaYRWGKDUsIKysKimhiIspGBvLa
+		SG5urTI5bIEQkOqspzFWL/USBgd41mUdNm7LzFQi3CH3WySOdv2+gobRofsH5I4e
+		/iUBGx5JuC+WUNhjwi4+P0QgOwbfDBnCv4VC1skVjBkkxs53M01xPiCNDhcmJbND
+		QQIDAQAB
+		-----END PUBLIC KEY-----`;
+
+	crypt.setPublicKey(publicKeyRSA);
+
+	const encryptedData = crypt.encrypt(password);
+
+	return encryptedData;
+}
+
+</script>
+  	
+	<link rel="stylesheet" href="bootstrap/_resources/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="bootstrap/_resources/dist/css/font-awesome.min.css">
+ 
+	<!--<link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">-->
+	
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/iCheck/square/blue.css">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/iCheck/flat/blue.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/morris/morris.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/jvectormap/jquery-jvectormap-1.2.2.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/datepicker/datepicker3.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/daterangepicker/daterangepicker-bs3.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/timepicker/bootstrap-timepicker.min.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.min.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/select2/select2.min.css">
+		
+	<link rel="stylesheet" href="bootstrap/_resources/css/responsiveformEretailBS.css?v=5">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/dist/css/eRetailCore.css?ver=1.1">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/dist/css/skins/_all-skins-eRetail.css?v=2">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/switch/bootstrap-switch.min.css">		<!-- Bug 28328 -->
+
+	<script src="bootstrap/_resources/plugins/moment.js2.10.2/raphael-min.js"></script>
+	<!--Bug 28522 - implementing Google analytics in BS screens -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=google.analytics.accountid"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'google.analytics.accountid');
+	</script>
+	<!--Bug 28522 - implementing Google analytics in BS screens -->
+	
+ 
+	
+	<script src="bootstrap/_resources/plugins/jQuery/jQuery-3.7.1.min.js"></script>
+	
+	<script src="bootstrap/_resources/plugins/jQuery/jquery-migrate-3.3.0.min.js"></script>
+	<script src="bootstrap/_resources/plugins/jQueryUI/jquery-ui.min.js?v=1"></script>
+	<script type="text/javascript" src="struts/js/plugins/jquery.subscribe.min.js"></script>
+	
+	<link rel="stylesheet" type="text/css" media="screen" href="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/css/ui.jqgrid-bootstrap-ui.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/css/ui.jqgrid-bootstrap.css">
+	
+	<script src="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/js/jquery.jqGrid.min.js" type="text/javascript"></script>
+	
+	
+	
+		<script src="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/js/i18n/grid.locale-en.js" type="text/javascript"></script>
+	
+	
+	<script src="bootstrap/_resources/bootstrap/js/bootstrap.min.js?v=1"></script>
+	<script src="bootstrap/_resources/plugins/moment.js2.10.2/moment.min.js"></script>
+	<script src="bootstrap/_resources/plugins/morris/morris.min.js"></script>
+	<script src="bootstrap/_resources/plugins/sparkline/jquery.sparkline.min.js"></script>
+	<script src="bootstrap/_resources/plugins/jvectormap/jquery-jvectormap-1.2.2.min.js"></script>
+	<script src="bootstrap/_resources/plugins/jvectormap/jquery-jvectormap-world-mill-en.js"></script>
+	<script src="bootstrap/_resources/plugins/knob/jquery.knob.js"></script>
+	<script src="bootstrap/_resources/plugins/daterangepicker/daterangepicker.js"></script>
+	<script src="bootstrap/_resources/plugins/datepicker/bootstrap-datepicker.js"></script>	
+	<script src="bootstrap/_resources/plugins/timepicker/bootstrap-timepicker.min.js"></script>
+	<script src="bootstrap/_resources/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js"></script>
+	<script src="bootstrap/_resources/plugins/slimScroll/jquery.slimscroll.min.js"></script>
+	<script src="bootstrap/_resources/plugins/fastclick/fastclick.js"></script>
+	<script src="bootstrap/_resources/dist/js/app.min.js"></script>
+	<!--<script src="bootstrap/_resources/dist/js/pages/dashboard.js"></script>-->
+	<script src="bootstrap/_resources/plugins/iCheck/icheck.min.js"></script>
+	<!-- VE-31749 S -->
+	<script type="text/javascript" src="bootstrap/_resources/plugins/daterangepicker/jquery.timepicker.js"></script>
+	<link rel="stylesheet" type="text/css" href="bootstrap/_resources/plugins/daterangepicker/jquery.timepicker.css">
+	<!-- VE-31749 E -->
+	<script src="bootstrap/_resources/plugins/switch/bootstrap-switch.min.js"></script>		<!-- Bug 28328 -->
+	
+	<script src="bootstrap/_resources/plugins/select2/select2.full.min.js?v=1"></script>
+	<script src="bootstrap/_resources/plugins/ckeditor/ckeditor.js?v=1"></script><style>.cke{visibility:hidden;}</style>
+	<script src="js/CommonFunctions.js?v=1.32"></script><!-- VE-28490 SE--><!-- VE-67661 SE--> <!-- VE-89819 S,E -->
+
+	
+	<script type="text/javascript">
+		var rangeDateFormat = 'DD/MM/YYYY';
+		var rangeDateTimeFormat = 'DD/MM/YYYY hh:mm a';
+		
+		var bsDateFormat = 'dd/mm/yyyy';
+		var bsDateTimeFormat = 'dd/mm/yyyy hh:mm a';
+		var alphanumericErrmsg = 'Please enter AlphaNumerics only';
+		var commonSelect = '--select--'; //VE-62533 S,E
+		
+		$.jgrid.defaults.loadtext='';
+		
+		//<![CDATA[
+	     window.addEventListener('load', function() {
+	          var maybePreventPullToRefresh = false;
+	          var lastTouchY = 0;
+	          var touchstartHandler = function(e) {
+	            if (e.touches.length != 1) return;
+	            lastTouchY = e.touches[0].clientY;
+	            // Pull-to-refresh will only trigger if the scroll begins when the
+	            // document's Y offset is zero.
+	            maybePreventPullToRefresh =
+	                window.pageYOffset == 0;
+	          }
+
+	          var touchmoveHandler = function(e) {
+	            var touchY = e.touches[0].clientY;
+	            var touchYDelta = touchY - lastTouchY;
+	            lastTouchY = touchY;
+
+	            if (maybePreventPullToRefresh) {
+	              // To suppress pull-to-refresh it is sufficient to preventDefault the
+	              // first overscrolling touchmove.
+	              maybePreventPullToRefresh = false;
+	              if (touchYDelta > 0) {
+	                e.preventDefault();
+	                return;
+	              }
+	            }
+	          }
+
+	          document.addEventListener('touchstart', touchstartHandler, false);
+	          document.addEventListener('touchmove', touchmoveHandler, false);      });
+	            //]]>
+	     $(function() {
+	    	 $('form,input,select,textarea').attr("autocomplete", "off");
+	    	 $(".modal").on("show.bs.modal", alignModal);
+	    	 $(document).bind('scroll', function(e) {
+	    		 alignModal();
+	    	 });
+	     });
+	     
+	     function alignModal() {
+	    	 $(".modal-dialog").css("margin-top", $(parent.document).scrollTop()+20);
+	     }
+	</script>
+	
+	
+	
+	
+	
+	
+	
+	<script>
+	function showProgressBar() {
+		try {
+			if (typeof blockUIStart === 'function') {
+				blockUIStart();
+			} else if (typeof window.parent.blockUIStart === 'function') {
+				window.parent.blockUIStart();
+			} else if (typeof window.parent.parent.blockUIStart === 'function') {
+				window.parent.parent.blockUIStart();
+			} else if (typeof window.parent.parent.parent.blockUIStart === 'function') {
+				window.parent.parent.parent.blockUIStart();
+			}
+		} catch (e) {
+		  console.log(e.message);
+		}
+	}
+	function hideProgressBar() {
+		try {
+			if (typeof blockUIEnd === 'function') {
+				blockUIEnd();
+			} else if (typeof window.parent.blockUIEnd === 'function') {
+				window.parent.blockUIEnd();
+			} else if (typeof window.parent.parent.blockUIEnd === 'function') {
+				window.parent.parent.blockUIEnd();
+			} else if (typeof window.parent.parent.parent.blockUIEnd === 'function') {
+				window.parent.parent.parent.blockUIEnd();
+			}
+		} catch (e) {
+			console.log(e.message);
+		}
+	}
+	
+	function getGridWidth() {
+		try {
+			var w = window.parent.$("#screensWrapper").width();
+			if(w>100)
+				return window.parent.$("#screensWrapper").width()-10;
+			else
+				return $(window).width()-10;
+		} catch (e) {
+			console.log(e.message);
+			return $(window).width()-10;
+		}
+	}
+	//VE-4772 Starts
+    function shortcutKey(){ 		
+    	$(document).bind('keydown', function(e) {
+    		var keyCode = (e.keyCode) ? e.keyCode : ((e.charCode) ? e.charCode : e.which);
+    		if (e.originalEvent.altKey) {
+    			// ALT + S     Search                   
+    			if (keyCode === 83) {
+    				reloadSearchGrid();
+    				e.preventDefault();
+    				return false;
+    				
+    			}
+    			// ALT + N      Reset                 
+    			if (keyCode == 78) {
+    				resetAll();
+    				e.preventDefault();
+    				return false;
+    			}
+    			// ALT + F    Add New
+    			if (keyCode == 70){
+    				addnew();
+    				e.preventDefault();
+    				return false;
+    			}
+    			
+    		}
+    	});
+    }
+    //VE-4772 Ends
+	</script>
+
+<script src="bootstrap/_resources/plugins/blockUI/jquery.blockUI.min.js"></script>
+<script src="bootstrap/_resources/plugins/cookie/js.cookie.js" type="text/javascript"></script>		<!-- Bug 28505 -->
+<!-- BUG VE-192 Starts -->
+<script type="text/javascript" src="js/feedbackformjs.js?version=0.05"></script>
+<link rel="stylesheet" href="css/feedbackform.css" type="text/css">
+<!-- BUG VE-192 Ends -->
+<script type="text/javascript" src="chart.js"></script>
+<script type="text/javascript" src="speedtest.js"></script>
+<script type="text/javascript" src="speedtest_worker.js"></script>
+
+<title>Welcome to eRetail</title>
+<style type="text/css">.jqstooltip { position: absolute;left: 0px;top: 0px;visibility: hidden;background: rgb(0, 0, 0) transparent;background-color: rgba(0,0,0,0.6);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000);-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000)";color: white;font: 10px arial, san serif;text-align: left;white-space: nowrap;padding: 5px;border: 1px solid white;z-index: 10000;}.jqsfield { color: white;font: 10px arial, san serif;text-align: left;}</style></head>
+<body class="sidebar-collapse sidebar-mini skin-blue" onresize="BodyResize();" onscroll="pageScrolled();" style="width:100%;" onunload="eRetailBSLogOutAjax();">
+<input type="hidden" name="notifyData" value="{}" id="notifyData" autocomplete="off">		<!-- Bug 28505 -->
+	<div class="wrapper">
+
+		
+
+
+
+
+
+
+
+<link href="favicon.ico" type="image/x-icon" rel="icon">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+  
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+<meta http-equiv="pragma" content="no-cache">
+
+
+<script src="bootstrap/_resources/plugins/SecurityJS/AesUtil.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/CryptoJS.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/PBKDF2.js"></script>
+<script src="bootstrap/_resources/plugins/SecurityJS/jsencrypt.min.3.5.4.js"></script>
+
+
+
+<script type="text/javascript">
+
+function encryptPasswordRSAUsingPubKey(password) {
+	const crypt = new JSEncrypt();
+
+	const publicKeyRSA = `-----BEGIN PUBLIC KEY-----
+		MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwByF8BbfSm98Vf5IsUsW
+		pgCLPYEbYm8AFKIuVnteGA7PmBTJS3Mx1sYv6E8httGIFoPCu+p87nDrKYz1eK3n
+		nJPxQOkxOaigpgejWRL9QCtkzNTbwKDWWGmoLxRgUKQMfLqX6Imwp/TdqOIGZEed
+		206ISr8ENXVrfeW0Roi6yfSXgsOPS+LU+7oaGgaYRWGKDUsIKysKimhiIspGBvLa
+		SG5urTI5bIEQkOqspzFWL/USBgd41mUdNm7LzFQi3CH3WySOdv2+gobRofsH5I4e
+		/iUBGx5JuC+WUNhjwi4+P0QgOwbfDBnCv4VC1skVjBkkxs53M01xPiCNDhcmJbND
+		QQIDAQAB
+		-----END PUBLIC KEY-----`;
+
+	crypt.setPublicKey(publicKeyRSA);
+
+	const encryptedData = crypt.encrypt(password);
+
+	return encryptedData;
+}
+
+</script>
+
+<style>
+.zoomCount {
+	zoom: 1.3;
+	}
+.highlightHeader {
+	background: rgba(0,0,0,0.1);
+	}
+.tags-block {
+	color : white;
+	background-color: #9904b3;
+	overflow: hidden;
+	padding: 2px 5px;
+	margin-left: 3px;
+	border-radius: 4px;
+	font-size:10.5px;	
+	display: inline-block;
+}
+.tags-block-active {
+	color : #fbfbd0;
+	background-color: #f11365;
+}
+.tag-pined-icon {
+	transform: rotate(-45deg);
+	font-size:9px;
+	padding:3px 0px 1px 5px;
+	cursor:pointer;
+	cursor:hand;
+	color: #80fdcf;;
+}
+.tag-unpined-icon {
+	transform: rotate(0deg);
+	font-size:9px;
+	padding:3px 0px 1px 5px;
+	cursor:pointer;
+	cursor:hand;
+}
+.tag-close-icon {
+	padding:2px 3px 2px 4px;
+	font-size:11px;
+	cursor:pointer;
+	cursor:hand;
+}
+
+.fg-purple {
+  color: #605ca8 !important;
+}
+.fg-orange {
+    color: #ff851b !important;
+}
+#strengthBar {
+    height: 100%;
+    width: 0%;
+    max-width: 350px;
+    transition: width 0.3s ease;
+}
+
+.results-grid { display: grid; grid-template-columns: 1.5fr 1.5fr 1fr; gap: 40px; }
+.metric-label { font-size: 14px; font-weight: bold; display: flex; align-items: center; gap: 5px; }
+.metric-value { font-size: 50px; line-height: 1; margin: 10px 0; }
+.metric-unit { font-size: 18px; color: var(--text-muted); font-weight: 400; }
+
+.chart-container {
+    position: relative;
+    height: 150px; /* Adjust based on your UI */
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Chart styling */
+canvas { width: 100% !important; height: 150px !important; margin-top: 10px; }
+
+/* Stats column */
+.stats-item { margin-bottom: 20px; }
+.stats-val { font-size: 24px; }
+.stats-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+.controls { margin-top: 40px; display: flex; gap: 10px; align-items: center; }
+
+.timestamp { font-size: 12px; color: var(--text-muted); margin-left: auto; }
+
+</style>
+<form id="userActivityLog" name="userActivityLog" action="/eRetailWeb/selCompanyLocationBS.action" method="POST" style="display: none;" autocomplete="off">
+	<input type="hidden" name="vinf:param1" value="" id="hdnUserId" autocomplete="off">
+	<input type="hidden" name="vinf:param2" value="1778394811222" id="hdnSessionId" autocomplete="off">
+</form>
+
+
+
+<form name="signOutForm" id="forgotPasswordForm" action="forgotPasswordSellerPanel" method="post" style="width: 100%; height: 100%; margin: 0px;" autocomplete="off">
+	<input type="hidden" name="orgLocKey" value="CHE_VSPL" id="orgLocKey" autocomplete="off">
+	<input type="hidden" name="orgKey" value="VSPL" id="orgKey" autocomplete="off">
+<header class="main-header">
+    <!-- Logo -->
+    <a href="#" class="logo">
+      <span class="logo-mini"><img src="images/logo_50x50.jpg"></span>
+      <span class="logo-lg"><img src="images/logo.jpg"></span>
+    </a>
+    <!-- Header Navbar: style can be found in header.less -->
+    <nav class="navbar navbar-static-top" role="navigation">
+      <!-- Sidebar toggle button-->
+      <a href="#" class="sidebar-toggle hidden-sm hidden-md hidden-lg" data-toggle="offcanvas" role="button" style="font-size:17px; padding: 13px 15px;">
+        <span class="sr-only">Toggle navigation</span>
+      </a>
+      <div class="navbar-custom-menu" style="float:left;">
+        <ul class="nav navbar-nav">
+          <li class="dropdown tasks-menu" style="width:50px;">
+            <a id="backLi" href="javascript:void(0);" onclick="backClick();" role="button" style="padding: 13px 15px; display:none;">
+				<span title="Back"><i class="fa fa-arrow-circle-left" style="font-size:21px;"></i></span>
+			</a>
+			<span id="alternate_backLi">&nbsp;</span>
+          </li>
+          <li class="dropdown tasks-menu">
+          	<div id="multiScreenDiv" class="tags hidden-xs hidden-sm hidden-md" style="width:550px; height:51px; overflow-y:auto; padding: 4px 3px 0px 3px; line-height:15px;">
+      			
+      			
+			</div>
+          </li>
+        </ul>
+        
+        
+      </div>
+      
+		
+      <div class="navbar-custom-menu">
+      	
+        <ul class="nav navbar-nav">
+          <li class="laptopView" style="margin: 0px 3px; color: white !important; text-align:right; ">
+          <div>
+          	
+          	<div style="font-size:12px; line-height:20px; padding-top: 1px;">
+          	
+          	<i class="fa fa-map-marker" style="margin-top:2px; color:#aaeeff;"></i> Chennai WH
+          	</div>
+          	
+          	<div style="font-size:12px; line-height:25px; width:210px; margin-top:1px;">
+          		<select name="" id="searchType" class="col-xs-6 form-control control-label" style="margin-right:0px; padding: 1px 0px 1px 1px !important; border-radius: 9px 0px 0px 9px !important; font-size:12px; color:white; background-color: #23709c; border-color:transparent !important;" autocomplete="off">
+    <option value="1" selected="selected">Web Order No</option>
+    <option value="2">AWB No</option>
+    <option value="3">Sub Order No</option>
+    <option value="4">PO No</option>
+    <option value="5">LPN No</option>
+    <option value="6">Reverse AWB No</option>
+    <option value="7">Invoice No</option>
+
+
+</select>
+
+ <!-- VE-18184 S-E --><!-- VE-19964 S-E --><!-- VE-37359 S-E --><!-- VE-43950 S-E -->
+          		<input type="text" name="" maxlength="150" value="" id="searchValue" class="col-xs-6 form-control input-normal ui-search-input" style="border-radius: 0px 9px 9px 0px !important; font-size:12px; border-color:transparent !important; background-image: url(images/bs/search.png) !important; background-position: 98% center !important; background-repeat: no-repeat !important; background-size: 14px 14px !important; padding-right: 22px !important;" autocomplete="off">
+          	</div>
+          	
+          </div></li>
+          <li class="dropdown tasks-menu">
+            <a href="javascript:void(0);" data-toggle="modal" data-target="#changeCompanyDialog" onclick="openSwitchDialog();">
+          		<span title="Switch Location"><i class="fa fa-asterisk"></i></span>
+            </a>
+          </li>
+   <!--        <li class="dropdown tasks-menu" id="extMessageDiv">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" id="openScreenDropdownAncherAlert">
+              <span title="Notification"><i class="fa fa-bullhorn"></i></span>
+              <span class="label label-danger" id="openScreenHeaderCountAlert">1</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="header" id="openScreensHeaderAlert">You have 1 Notification</li>
+              <li style="text-align:center;">
+				  <span><label id="extMessageLbl" class="ui-state-error"></label></span>
+              </li>
+              <li class="footer">
+                <a href="#">Close</a>
+              </li>
+            </ul>
+          </li>
+    -->
+          <li class="dropdown tasks-menu" id="openScreenDropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" id="openScreenDropdownAncher" style="">
+              <span title="Open Screen(s)"><i class="fa fa-flag-o"></i></span>
+              <span class="label label-danger" id="openScreenHeaderCount" style="">1</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="header" id="openScreensHeader">You have 1 Open Screen(s)</li>
+              <li>
+                 <div class="slimScrollDiv" style="position: relative; overflow: hidden; width: auto; height: 200px;"><ul class="menu" id="openScreensMenu" style="overflow: hidden; width: 100%; height: 200px;">                  
+                <li id="Dashboard_LI"><span style="width:90%"><a href="#" onclick="openScreen(&quot;Dashboard&quot;, &quot;eRetailDefault&quot;,&quot;fa fa-fw fa-dashboard&quot;); return false;"><i class="fa fa-fw fa-dashboard"></i> Dashboard</a></span><i class="pull-right"></i></li></ul><div class="slimScrollBar" style="background: rgb(0, 0, 0); width: 3px; position: absolute; top: 0px; opacity: 0.4; display: block; border-radius: 7px; z-index: 99; right: 1px;"></div><div class="slimScrollRail" style="width: 3px; height: 100%; position: absolute; top: 0px; display: none; border-radius: 7px; background: rgb(51, 51, 51); opacity: 0.2; z-index: 90; right: 1px;"></div></div> 
+              </li>
+              <li class="footer">
+                <a href="#">Close</a>
+              </li>
+            </ul>
+          </li>
+          <!-- Bug 26938 Start -->
+          <!-- VE-53 s-e -->
+         <li class="dropdown messages-menu hidden-xs hidden-sm">
+         	<a href="javascript:void(0);" onclick="fullScreenClick();">
+          		<span title="Toggle Full-Screen"><i class="glyphicon glyphicon-fullscreen" id="fullScreenIcon"></i></span>
+          	</a>
+          </li>
+       <!--  <li class="dropdown messages-menu">
+          	<a href="javascript:void(0);" onclick='openScreen("Import", "importDisplay","fa fa-fw fa-upload"); return false;' >
+          		<span title="Import Report Status"><i class="fa fa-upload"></i></span>
+          	</a>
+          </li>-->
+          <li class="dropdown messages-menu">
+          	<a href="javascript:void(0);" onclick="openScreen(&quot;Export&quot;, &quot;pendingDisplay&quot;,&quot;fa fa-fw fa-download&quot;); return false;">
+          		<span title="Export Report Status"><i class="fa fa-download"></i></span>
+          	</a>
+          </li>
+          <!-- Bug 26938 End -->
+
+          <li class="dropdown user user-menu">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" style="height:50px;">
+              <img src="bootstrap/_resources/dist/img/dummyuser-160x160.jpg" class="user-image" alt="User Image">
+              <span style="display:none">tripti_1 arya</span>
+            </a>
+            <ul class="dropdown-menu">
+              <!-- User image -->
+              <li class="user-header">
+              	<p style="margin-top:0px; margin-bottom:0px;">
+                  <span style="color:white;">tripti_1 arya</span>
+                </p>
+                
+	                <p style="margin-top:0px; line-height:17px;">
+	                	<label style="font-size:11px; margin-right:8px; color:white;">
+                		You last visited on <b>10/05/2026 11:36 AM</b>
+						</label>
+	                </p>
+	            
+                <img src="bootstrap/_resources/dist/img/dummyuser-160x160.jpg" class="img-circle" alt="User Image" style="height:45px; width:45px;">
+                <p style="font-size:14px; text-align:left; margin: 2px 0 0 -4px;">
+                  Contact Helpdesk
+                </p>
+                <p style="font-size:12px; text-align:left; margin: 2px 0 0 6px;">
+                  <i class="fa fa-envelope-o" style="margin-right:2px;"></i> <a href="mailto:vineretail.helpdesk@vinculumgroup.com" style="color:white; background-color: transparent;">vineretail.helpdesk@vinculumgroup.com</a>
+                </p>
+                <p style="font-size:12px; text-align:left; margin: 0 0 0 6px;">
+                  <i class="fa fa-phone" style="margin-right:3px;"></i> <span style="color:white;">+91 7838 130 820</span>
+                </p>
+                
+                
+	                <p style="text-align:center;margin: 10px 0 0 -4px;">
+	                	<input type="button" class="btn btn-info" onclick="openSpeedTestDialog(event);" value="Test My Internet Speed" style="font-size:13px;" autocomplete="off">
+	                </p>
+	            
+              </li>
+              <li class="user-footer">
+                <div class="pull-left">
+                
+                	<a href="javascript:void(0);" class="btn btn-default btn-flat" title="Change Password" data-toggle="modal" data-target="#changePasswordDialog" onclick="resetPasswordChangeFields(true); return false;"><span title="Change Password"><i class="fa fa-key"></i></span></a>
+                	<a href="javascript:void(0);" class="btn btn-default btn-flat" title="User Activity Log" data-toggle="modal" onclick="showUserSessionLogDetails(); return false;"><span title="User Activity Log"><i class="fa fa-table"></i></span></a>	<!--VE-47506 SE -->
+                
+                	<a href="javascript:void(0);" class="btn btn-default btn-flat" title="Prepaid Detail" data-toggle="modal" data-target="#prepaidDialog" onclick="prepaid(); return false;"><span title="Prepaid Detail"><i class="fa fa-clipboard"></i></span></a>	
+          	 
+         
+                	
+                </div>
+                <div class="pull-right">
+                  <a href="javascript:void(0);" class="btn btn-default btn-flat" onclick="eRetailBSLogOut()"><span title="Sign out"><i class="fa fa-sign-out" style="margin-right:6px;"></i>Sign out</span></a>
+                </div>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+       
+    </nav> 
+  </header>
+  </form>
+<script>
+var historyIndex = 0 ;
+var currentHistoryIndex = 0 ;
+var historyItems = new Array ;
+
+var tabMenuItems = new Array ;
+var multiScreenItems = new Array ;
+var multiScreenIndex = 0 ;
+var tabIndex = 0 ;
+var openedTabs = 0 ;
+
+var pinnedItems = new Array ;
+var userId = "tripti_1";  //VE-18754 S-E  //VE-94016
+var loggedInLocation = "CHE"; //VE-94016
+$(document).ready(function() {
+
+	if (typeof(Storage) !== "undefined") {
+		if(localStorage.length>500) {
+			localStorage.clear();
+		} else {
+			
+			//VE-18754 S
+		 	for(var pinnedItem in localStorage) {
+				if(pinnedItem.endsWith("_PINNED"+$("#orgLocKey").val()+userId)) {
+					var pinnedKey = pinnedItem.replace("_PINNED"+$("#orgLocKey").val()+userId, "");
+					localStorage.setItem(pinnedKey+"_PINNED"+$("#orgKey").val()+userId, localStorage[pinnedItem]);
+					localStorage.removeItem(pinnedKey+"_PINNED"+$("#orgLocKey").val()+userId);
+					
+				}
+		 	}
+			// Remove code in next build
+			for(var pinnedItem in localStorage) {
+				if(pinnedItem.endsWith("_PINNED"+$("#orgKey").val()+userId)) {
+					var pinnedKey = pinnedItem.replace("_PINNED"+$("#orgKey").val()+userId, "");
+					pinnedItems[pinnedKey]=localStorage[pinnedItem];
+					$("#multiScreenDiv").append(pinnedItems[pinnedKey]);
+					multiScreenItems[multiScreenIndex++]=makeId(pinnedKey);
+				}
+			}
+			//VE-18754 E
+	    }
+
+		localStorage.setItem("LOGGED_IN_LOC_"+$("#orgKey").val()+"_"+userId, loggedInLocation); //VE-94016
+	}
+ 
+	showUserSessionLogGrid(); //VE-47506 SE
+});
+
+window.setInterval(function(){  //VE-94016 S
+	checkLoggedInLocation();
+}, 5000);
+
+function checkLoggedInLocation(){
+	if(loggedInLocation != null && loggedInLocation != "" && loggedInLocation != undefined ){
+		if(localStorage.getItem("LOGGED_IN_LOC_"+$("#orgKey").val()+"_"+userId) != loggedInLocation){
+			localStorage.setItem("reloadCount", localStorage.getItem("reloadCount") == null ? 1 : localStorage.getItem("reloadCount") + 1);
+
+			if(localStorage.getItem("firstReloadTime") == null) 
+				localStorage.setItem("firstReloadTime", new Date().getTime());
+
+			var timeDiff = (new Date().getTime() - localStorage.getItem("firstReloadTime"))/60000 ;
+			
+			if(localStorage.getItem("reloadCount") <= 5 || (localStorage.getItem("reloadCount") > 5 && timeDiff > 5) ){
+				location.reload();
+			} 	
+			  
+		}
+		else{
+			localStorage.setItem("firstReloadTime", null);
+			localStorage.setItem("reloadCount", 0);
+		}
+	}
+} // VE-94016 E
+function historyVar(tabName, srcUrl, cssString) {
+	this.tabName= tabName;
+	this.srcUrl= srcUrl;
+	this.cssString= cssString;
+}
+ 
+function openScreen(tabName, srcUrl, cssString) {
+	
+	
+	
+	var closeTabNotAllowed=false;
+	var scrollable = false;				/* Bug 28244 */
+	var blockUI = true;
+	if('Dashboard'==tabName) {
+		closeTabNotAllowed=true;
+		scrollable = true;				/* Bug 28244 */
+		blockUI = false;
+	}
+	
+	if('DashBoard1'==tabName) {
+		closeTabNotAllowed=false;
+		scrollable = true;				/* Bug 28244 */
+		blockUI = false;
+	}
+	
+	historyItems[historyIndex]= new historyVar(tabName, srcUrl, cssString);
+	currentHistoryIndex=historyIndex;
+	historyIndex = historyIndex+1;
+	
+	if(tabMenuItems.indexOf(makeId(tabName)+"_IFrame") < 0) {		
+		
+		//VE-950 Start
+		if (multiScreenItems.length > 9){
+		
+		var duplicate = 0;
+		var length = multiScreenItems.length;
+		
+		for (i=0; i <length; i++ )
+			{
+			
+			if(multiScreenItems[i] == makeId(tabName))
+			{
+				var duplicate = 1;
+			}
+			
+			}
+		
+		if (!(duplicate == 1))
+			{
+			showAlert("Maximum limit of opened Tabs exceeded.");
+			return false;
+			}
+		}
+	
+		
+		//VE-950 End
+		if(blockUI) {
+			blockUIStart();
+		}
+
+		$("#openScreensMenu").append('<li id="'+makeId(tabName)+'_LI"><span style=width:90%><a href="#" onclick=\'openScreen("'+tabName+'", "'+srcUrl+'","'+cssString+'"); return false;\'><i class="'+cssString+'"></i> '+tabName+'</a></span><i class="pull-right">'+ (closeTabNotAllowed!=true ? '<a id="'+makeId(tabName)+'" onclick=closeTab(this.id) class="fa fa-fw fa-close" style="height:15px !important;width:15px !important;opacity:0.7;cursor: hand"></a>':'')+'</i></li>');
+		$("#screensWrapper").append('<iframe id="'+makeId(tabName)+'_IFrame" class="screenIframe" style="width:100%; margin-left:0px !important;" scrolling="'+ (scrollable ? "yes" : "no") +'" frameborder=0 marginwidth=0 marginheight=0 src="'+srcUrl+'" onload="blockUIEnd250();resizeIframe(this);" ></iframe>');		/* Bug 28244 */
+		tabMenuItems[tabIndex] = makeId(tabName)+'_IFrame';
+
+		tabIndex = tabIndex+1;
+		$("#openScreensHeader").text('You have '+ tabIndex +' Open Screen(s)');		
+		$("#openScreenHeaderCount").text(tabIndex);
+		$("#openScreenHeaderCount").addClass("zoomCount").removeClass("zoomCount",2000);
+		$("#openScreenDropdownAncher").addClass("highlightHeader").removeClass("highlightHeader",2000);
+		
+		if(!closeTabNotAllowed && multiScreenItems.indexOf(makeId(tabName)) < 0) {
+			
+			createMultiScrnElement(tabName, srcUrl, cssString);
+			multiScreenItems[multiScreenIndex++]=makeId(tabName);
+		}
+	}
+
+	showScreen(tabName);
+	if(srcUrl != $("#"+makeId(tabName)+"_IFrame").attr('src')) {
+		//$("#"+makeId(tabName)+"_IFrame").attr('src', srcUrl);
+		if(blockUI) {
+			blockUIStart();
+		}		
+		iFrameSetSrc(makeId(tabName)+"_IFrame", srcUrl);		
+	}
+	
+	pageScrolled();
+
+	if($(document).width()<786) {
+		$(document.body).removeClass("sidebar-open");
+	} 
+	//if(tabMenuItems.length > 19){
+	//	closeTab(tabMenuItems.shift().replace("_IFrame",""));
+	//}
+	
+	if(historyItems.length>20) {
+		historyItems.splice(0, 1);
+		currentHistoryIndex=historyItems.length-1;
+		historyIndex=historyItems.length;		
+	}
+	
+	//if($("#multiScreenDiv").height()>52) {
+	//	closeMultiTab(multiScreenItems[0]);
+	//}
+	
+	if(historyItems.length>1) {
+		$("#backLi").show();
+		$("#alternate_backLi").hide();
+	}	
+	notifyScreen(srcUrl);		/* Bug 28505 */
+}
+
+function createMultiScrnElement(tabName, srcUrl, cssString) {
+	var multiScrnHtm = "";
+	multiScrnHtm += '<span id="'+makeId(tabName)+'_SPAN" class="tags-block" ><label id="'+makeId(tabName)+'_LABEL" style="cursor:pointer;cursor:hand;" onclick=\'openScreen("'+tabName+'", "'+srcUrl+'","'+cssString+'"); return false;\'>'+tabName+'</label>';
+	if (typeof(Storage) !== "undefined") {
+		multiScrnHtm += '<i id="'+makeId(tabName)+'_PIN" class="glyphicon glyphicon-pushpin tag-unpined-icon" title="Pin/Unpin" style="" onclick=changePin("'+makeId(tabName)+'")></i>';   // VE-53935 S,E
+	}
+	multiScrnHtm += '<i class="fa fa-remove tag-close-icon" style="" title="Close" onclick=closeTab("'+makeId(tabName)+'")></i></span>'; // VE-53935 S,E
+	$("#multiScreenDiv").append(multiScrnHtm);
+}
+
+function showScreen(tabName) {
+	if(tabName.endsWith("_IFrame"))
+		tabName=tabName.replace("_IFrame","");
+	$(".screenIframe").hide();
+	$("#"+makeId(tabName)+"_IFrame").show();
+	$(".tags-block").removeClass("tags-block-active");
+	$("#"+makeId(tabName)+"_SPAN").addClass("tags-block-active");	
+}
+
+function changePin(tabName) { 
+	var ctrlObj = $("#"+makeId(tabName)+"_PIN");
+	var userId = "tripti_1"; //VE-18754 S-E
+
+	if(ctrlObj.hasClass("tag-unpined-icon")) {
+		// Do Pinning  VE-950 S
+		if (pinnedItems!=null && Object.keys(pinnedItems)!=null && Object.keys(pinnedItems).length<9)
+			{
+			ctrlObj.removeClass("tag-unpined-icon").addClass("tag-pined-icon");
+			var ctrlHtm = $("#"+makeId(tabName)+'_SPAN')[0].outerHTML;
+			ctrlHtm = ctrlHtm.replace("tags-block-active", "");
+			pinnedItems[makeId(tabName)]=ctrlHtm;
+			if (typeof(Storage) !== "undefined") {
+				localStorage.setItem(makeId(tabName)+"_PINNED"+$("#orgLocKey").val()+userId, pinnedItems[makeId(tabName)]); //VE-18754 S-E
+			}
+			}
+		else
+			{
+			showAlert("Maximum limit of Pinned opened Tabs reached.");
+			return false;
+			}  // VE-950 E 
+	} else {
+		// Remove Pinning
+		ctrlObj.removeClass("tag-pined-icon").addClass("tag-unpined-icon");
+		if(pinnedItems[makeId(tabName)]!=null) {
+			delete pinnedItems[makeId(tabName)]; 
+			if (typeof(Storage) !== "undefined") {
+				//VE-18754 S
+				if (makeId(tabName)+"_PINNED"+$("#orgLocKey").val()+userId in localStorage) {
+					localStorage.removeItem(makeId(tabName)+"_PINNED"+$("#orgLocKey").val()+userId);
+				} else {
+					localStorage.removeItem(makeId(tabName)+"_PINNED"+$("#orgKey").val()+userId);
+				}
+				//VE-18754 E
+			}
+		}
+	}
+}
+
+function backClick() {
+	showScreen(historyItems[currentHistoryIndex-1].tabName);
+	historyItems.splice(historyItems.length-1, 1);
+	currentHistoryIndex=historyItems.length-1;
+	historyIndex=historyItems.length;
+
+	if(historyItems.length<=1) {
+		$("#backLi").hide();
+		$("#alternate_backLi").show();
+	}
+}
+
+function closeTab(tabName) {
+	
+	var elem = document.getElementById(makeId(tabName)+"_LI");
+	if(elem && elem.parentNode) {
+		elem.parentNode.removeChild(elem);
+	
+		var closeFrame = document.getElementById(makeId(tabName)+"_IFrame");
+		var closingIndex = tabMenuItems.indexOf(closeFrame.id); 
+		var prevTabName = "";
+		
+		try {
+			var currTabName = $( ".screenIframe:visible" )[0].id;
+			if(makeId(tabName)+"_IFrame" != currTabName)
+				prevTabName = currTabName;
+		} catch(e){}
+		
+		if(prevTabName=="") {
+			if(closingIndex > 0){
+				prevTabName = tabMenuItems[closingIndex-1];
+			} else if(closingIndex == 0 && tabMenuItems.length>1){
+				prevTabName = tabMenuItems[closingIndex+1];
+			}
+		}
+
+		closeFrame.parentNode.removeChild(closeFrame);
+	
+		openedTabs = (tabMenuItems.length - 1);
+	
+		tabMenuItems.splice(closingIndex,1);
+	
+		tabIndex = tabIndex-1;
+		showScreen(prevTabName);
+		console.log(prevTabName);
+		$("#openScreensHeader").text('You have '+ tabIndex +' Open Screen(s)');
+		$("#openScreenHeaderCount").text(tabIndex);
+		$("#openScreenHeaderCount").addClass("zoomCount").removeClass("zoomCount",2000);
+	}
+	closeMultiTab(tabName);
+}
+
+function closeMultiTab(tabName) {
+	var elem = document.getElementById(makeId(tabName)+"_SPAN");
+	if(elem) {
+		elem.parentNode.removeChild(elem);
+		
+		var closingIndex = multiScreenItems.indexOf(tabName);
+		multiScreenItems.splice(closingIndex,1);
+		multiScreenIndex = multiScreenIndex-1;
+	}
+	
+}
+
+function makeId(str) {
+    return str.replace(/[".'\s()]/g, "").replace(/\//g, '');
+}
+
+function eRetailBSLogOut() {
+	handleSignOutClick();
+	
+	document.signOutForm.action = "eRetailLogoff";
+	document.signOutForm.submit();
+}
+
+
+function handleClientLoad() {
+	
+  }
+
+function initClient() {
+	
+  }
+
+function updateSigninStatus(isSignedIn) {
+    // When signin status changes, this function is called.
+    // If the signin status is changed to signedIn, we make an API call.
+    if (isSignedIn) {
+      
+    } else {
+    	handleSignOutClick();
+    }
+  }
+
+function handleSignInClick(event) {
+    // Ideally the button should only show up after gapi.client.init finishes, so that this
+    // handler won't be called before OAuth is initialized.
+    //gapi.auth2.getAuthInstance().signIn();
+    //Do nothing here
+  }
+
+function handleSignOutClick(event) {
+	
+}
+
+
+var logoutOnUnload=true;
+function eRetailBSLogOutAjax() {
+
+	
+	
+		if(logoutOnUnload) {
+			var tmpDate = new Date();
+			var rId = tmpDate.getTime();
+			
+			// All Paramenets send in eRetailLogoff call are dummy			
+			$.ajax({
+				url : "eRetailLogoff?rId="+rId+"&logoutOnUnload="+logoutOnUnload+"&LOGOUTONCL=1",
+				
+				type : "GET",		
+				dataType : "json",
+				async : false
+			}).responseText;
+			
+			
+		}
+		
+	
+}
+
+// VE-104790 S
+function showWaitModel(timeOut) {	
+	try	{
+		blockUIStart(timeOut);
+	} catch (e) {
+		console.log(e.message);
+	}
+}
+
+function hideWaitModel() {
+	try	{
+		blockUIEnd250();
+	} catch (e) {
+		console.log(e.message);
+	}
+}
+// VE-104790 E
+
+function fullScreenClick() {
+	$("#fullScreenIcon").toggleClass('fg-orange');
+	if($("#fullScreenIcon").hasClass('fg-orange')) {
+		toggleFullScreen(document.body);
+	} else {
+		toggleFullScreen();
+	}
+}
+
+
+function toggleFullScreen(elem) {
+    // ## The below if statement seems to work better ## if ((document.fullScreenElement && document.fullScreenElement !== null) || (document.msfullscreenElement && document.msfullscreenElement !== null) || (!document.mozFullScreen && !document.webkitIsFullScreen)) {
+    if ((document.fullScreenElement !== undefined && document.fullScreenElement === null) || (document.msFullscreenElement !== undefined && document.msFullscreenElement === null) || (document.mozFullScreen !== undefined && !document.mozFullScreen) || (document.webkitIsFullScreen !== undefined && !document.webkitIsFullScreen)) {
+        if (elem.requestFullScreen) {
+            elem.requestFullScreen();
+        } else if (elem.mozRequestFullScreen) {
+            elem.mozRequestFullScreen();
+        } else if (elem.webkitRequestFullScreen) {
+            elem.webkitRequestFullScreen(Element.ALLOW_KEYBOARD_INPUT);
+        } else if (elem.msRequestFullscreen) {
+            elem.msRequestFullscreen();
+        }
+    } else {
+        if (document.cancelFullScreen) {
+            document.cancelFullScreen();
+        } else if (document.mozCancelFullScreen) {
+            document.mozCancelFullScreen();
+        } else if (document.webkitCancelFullScreen) {
+            document.webkitCancelFullScreen();
+        } else if (document.msExitFullscreen) {
+            document.msExitFullscreen();
+        }
+    }
+}
+ 
+</script>
+
+<script>
+let systemEnableSoundConfig = '0'=='1';
+	$(document).ready(function() {
+		
+		$("#searchValue").bind('keydown',
+		function(e) {
+			var keyCode = (e.keyCode) ? e.keyCode : ((e.charCode) ? e.charCode : e.which);
+			if (13 == keyCode) {
+				searchClick();
+				// e.preventDefault();
+				return false;
+			}
+		});
+		//updateExternalMessage();
+	});
+	
+	function showAlert(mesg) {
+		$('#actionMessageDiv').hide();
+		$('#mesgParentDiv').stop(true,true);
+		$('#mesgParentDiv').hide();
+		if(biggerFont){
+			$('#messageLabel').hide();
+			$('#messageLabelBig').show();
+			$('#messageLabelBig').html(mesg);
+		}else{
+			$('#messageLabelBig').hide();
+			$('#messageLabel').show();
+			$('#messageLabel').html(mesg);
+		}
+		$('#messageLabel').html(mesg);
+		$('#mesgParentDiv').show().delay(5000).fadeOut(10000);
+		$('#mesgDiv').show();
+	}
+	function showAlertBiggerFontWithSound(mesg){
+		showAlertBiggerFont(mesg);
+		if(systemEnableSoundConfig)
+			playSound();
+	}
+	var biggerFont = false;
+	function showAlertBiggerFont(mesg){
+		biggerFont=true;
+		showAlert(mesg);
+		biggerFont=false;
+	}
+
+	function showAlertSuccess(msg) {
+		$('#actionMessageDiv').hide();
+		$('#successMsgParentDiv').stop(true,true);
+		$('#successMsgParentDiv').hide();
+		$('#successMessageLabel').html(msg);
+		$('#successMsgParentDiv').show().delay(5000).fadeOut(10000);
+		$('#successMsgDiv').show();
+	}
+
+	function stopAlertSuccess() {
+		$('#successMsgParentDiv').stop(true,true);
+		$('#successMsgParentDiv').hide();
+	}
+	function stopAlert() {
+		$('#mesgParentDiv').stop(true,true);
+		$('#mesgParentDiv').hide();
+	}
+
+	function searchTypeOnChange() {
+		$("#searchValue").val("");
+		$("#searchValue").focus();
+		if($("#searchType").val()==4) {
+			$('#searchValue').attr('placeholder', 'Enter Invoice Number');
+			$("#multiSearchImgId").hide();
+		} else { 
+			if($("#searchType").val()==3) {
+				$('#searchValue').attr('placeholder', 'Enter AWB Number');
+				$("#multiSearchImgId").show();
+			} else{ 
+				if($("#searchType").val()==2) {
+					$('#searchValue').attr('placeholder', 'Enter SKU Code');
+					$("#multiSearchImgId").hide();
+				} else if($("#searchType").val()==1) {
+					$('#searchValue').attr('placeholder', 'Enter Web Order No');
+					$("#multiSearchImgId").show();
+				// VE-19964 S
+				} else if($("#searchType").val()==5) {
+					$('#searchValue').attr('placeholder', 'Enter LPN No');
+					$("#multiSearchImgId").hide();
+				}
+				// VE-19964 E
+				//VE-37359 S
+				 else if($("#searchType").val()==6) {
+					$('#searchValue').attr('placeholder', 'Enter RVAWB No');
+					$("#multiSearchImgId").hide();
+				}
+				//VE-37359 E
+				//VE-43950 S
+				 else if($("#searchType").val()==7) {
+					$('#searchValue').attr('placeholder', 'Enter Invoice No');
+					$("#multiSearchImgId").hide();
+				}
+				//VE-43950 E
+			}
+		}
+	}
+// bug-VE-53 v1.5 Start
+	function searchClick() {
+		var orderno=$("#searchValue").val().trim();
+		if(orderno == "")
+			return false;
+		
+		var retVal = $.ajax({
+			url : "jsonOrderExits",
+			
+			type : "POST",		
+			dataType : "json",
+			async : false,
+			data:{
+				orderno:orderno,                            // 28361  S-E
+				searchType : $("#searchType").val().trim()  // 28361  S-E
+			}
+		}).responseText;
+		retVal = jQuery.parseJSON(retVal);
+		if(retVal.jsonMessage!=null && trimString(retVal.jsonMessage)!="") {
+			alert('Error while searching for an order');
+		}else{
+		// Bug 22609 Start
+		if(retVal.orderMap!=null && retVal.orderMap!="" && retVal.orderMap['hasError'] != "1"){
+			orderno=retVal.orderMap;
+		// Bug 22609 End
+			searchClick2(orderno);
+		}else{
+			    // 28361  S
+				if($("#searchType").val().trim()=="1") {
+					if(retVal.orderMap != null && retVal.orderMap['hasError'] == "1")
+						alert('Either Order doesn’t exist or doesn’t belong to your location');
+					else
+						alert('Order no or Web Order no does not exists in system.');
+				}
+				else if($("#searchType").val().trim()=="2") {
+					if(retVal.orderMap != null && retVal.orderMap['hasError'] == "1")
+						alert('AWB no does not exist in system or doesn’t belong to your location');
+					else
+						alert('AWB no does not exists in system.');
+				}
+				else if($("#searchType").val().trim()=="3")
+					alert('Sub Order Id does not exists in system.');
+				// 28361  E
+				// VE-18184 S
+				else if($("#searchType").val().trim()=="4") {
+					if(retVal.orderMap != null && retVal.orderMap['hasError'] == "1")
+						alert('Either PO Code does not exist in system or doesn’t belong to your location');
+					else
+						alert('PO Code does not exists in system');
+				}			    
+				// VE-18184 E
+				// VE-19964 S
+				else if($("#searchType").val().trim() == "5")
+					alert('LPN No does not exists in system.');
+				// VE-19964 E
+				//VE-37359
+				else if($("#searchType").val().trim() == "6") {
+					if(retVal.orderMap != null && retVal.orderMap['hasError'] == "1")
+						alert('Either Customer return doesn’t exists or doesn’t belong to your location.');
+					else
+						alert('Reverse Awb No does not exists in system.');
+				}
+				//VE-37359
+				//VE-43950 S
+				else if($("#searchType").val().trim() == "7")
+					alert('Invoice Number does not exist in system');
+				//VE-43950 E
+			}
+		}
+	}
+	
+	function searchClick2(searchValue) {
+		// Bug 22609 Start
+		if(""==searchValue || searchValue == null)
+			return false;
+
+		var erpOrderNo = "";
+		var dsOrderNo = "";
+		var poNo = ""; // VE-18184 S-E
+		//VE-37359 S
+		var counter=0;
+		var reverseAwbNo="";
+		var ProcessId="";//VE-42397 SE
+		//VE-37359 E
+    // VE-4464 S
+		var ordertype="";
+		$.each(searchValue, function(index, value){
+			let orderTypeFound = false;
+		
+			if("WMS" == index.split("_")[0]) {
+				counter++;   //VE-50134 SE
+				erpOrderNo = value;
+				ordertype=index.split("_")[1];
+				orderTypeFound = true;
+			}
+			if("SP" == index.split("_")[0]){
+				dsOrderNo = value;
+				orderTypeFound = true;
+			}
+			// VE-18184 S
+			if("PO" == index) {
+				poNo = value;
+				ordertype=index;
+				orderTypeFound = true;
+			}
+			// VE-18184 E
+			//VE-37359 S
+			if(!orderTypeFound) {
+				//VE-42397 S
+				if("WMS060" == value ||"RAN"==value) {
+					ProcessId=value;
+					//VE-42397 E
+					reverseAwbNo = index;
+					ordertype=value;
+				}else{
+					counter++;
+					reverseAwbNo = value;
+					ordertype=index;
+				
+				}
+			}
+			
+			//VE-37359 E
+		})
+		
+		if(erpOrderNo != "" && dsOrderNo == ""){
+			//VE-50134 S
+			if((counter >= 2)){
+					openScreen("Order Enquiry","orderEnquiryBS?extOrderNo="+erpOrderNo, "fa fa-fw fa-list-ol");				
+			    } else {
+			//VE-50134 E
+			if(ordertype=="STO")
+				openScreen("STO Order Create/Edit","stockOrderMaintDisplayBS?stkTransferCode=" + erpOrderNo, "fa fa-fw fa-list-ol");
+			
+			else if(ordertype=="RTV")
+				openScreen("Vendor Return Create/Edit","vendorReturnsFetchDataBS?rtvNo="+ erpOrderNo, "fa fa-fw fa-list-ol");
+			
+			else if(ordertype=="KIT")
+				openScreen("Kit Order","orderKitToDisplay?orderCode="+ erpOrderNo, "fa fa-fw fa-list-ol");
+			else	
+				openScreen("Order Create/Edit - "+erpOrderNo,"orderMaintenanceBS?orderCode="+erpOrderNo, "fa fa-fw fa-simplybuilt");
+		   }
+		}
+// VE-4464 E
+		else if(erpOrderNo == "" && dsOrderNo != ""){
+			openScreen("Order - "+dsOrderNo,"MarketOrderViewERP?orderNo="+dsOrderNo, "fa fa-fw fa-list-ol");	/* Bug 28328 */
+		}
+		else if(erpOrderNo != "" && dsOrderNo != ""){
+			$("#selectedERPOrder").val(erpOrderNo);
+			$("#selectedDSOrder").val(dsOrderNo);
+			$("#selectedERPOrderType").val(ordertype); // VE-4464 S-E
+			//$("#orderSelectionDialog").dialog('open');
+			$("#orderSelectionDialog").modal('show').draggable();
+		}
+		// VE-18184 S
+		else if(poNo != ""){
+				openScreen("Purchase Order","purchaseOrderBS?poCode="+ poNo, "fa fa-fw fa-list-ol");				
+		}
+		//VE-37359 S
+		else if(reverseAwbNo != ""){
+			 if((counter >= 2)){
+				openScreen("Return Enquiry","customerReturnEnquiryDisplayBS?trackingNumber="+ reverseAwbNo, "fa fa-fw fa-list-ol");				
+		    }else{ 
+		    //VE-42397 S
+		    	if(ProcessId!="" && ProcessId!=null && ProcessId=="WMS060"){
+		    		openScreen("Return W/o Order ","custRetWithOutDisplay?custRetCode="+ reverseAwbNo, "fa fa-fw fa-list-ol");
+		    	}else{
+		    		openScreen("Return Create/Edit","custReturnFetchDataBS?custRetCode="+ reverseAwbNo, "fa fa-fw fa-list-ol");
+		    	}
+		    	//VE-42397 E
+		    }
+		//  VE-37359 E
+		}
+		// VE-18184 E
+		return false
+		// Bug 22609 End
+	}
+	
+  function openOrderScreen(){
+		// VE-4464 S
+		if($('input[name=selectedSource]:checked').val() == 1){
+			
+		if($("#selectedERPOrderType").val()=="STO")
+			openScreen("STO Order Create/Edit","stockOrderMaintDisplayBS?stkTransferCode=" + $("#selectedERPOrder").val(), "fa fa-fw fa-list-ol");
+			
+		else if($("#selectedERPOrderType").val()=="RTV")
+			openScreen("Vendor Return Create/Edit","vendorReturnsFetchDataBS?rtvNo="+ $("#selectedERPOrder").val(), "fa fa-fw fa-list-ol");
+			
+		else
+			openScreen("Order Create/Edit - "+$("#selectedERPOrder").val(), 
+					"orderMaintenanceBS?orderCode="+$("#selectedERPOrder").val(), "fa fa-fw fa-simplybuilt");
+		}
+		else if($('input[name=selectedSource]:checked').val() == 2){
+			/* Bug 28328 Start */
+			openScreen("Order - "+$("#selectedDSOrder").val(), "MarketOrderViewERP?orderNo="
+					+$("#selectedDSOrder").val(), "fa fa-fw fa-list-ol"); 
+			/* Bug 28328 End */
+		}
+// VE-4464 E
+		closeSourceDialog();
+		return false;
+	}
+	
+	function closeSourceDialog(){
+		$( "#closeButton" ).click();
+		//window.parent.$("#orderSelectionDialog").dialog('close');
+	}
+	
+	// bug-VE-53 v1.5 end
+	
+
+	// VE-13122 S 
+	function pendingReportSearch(params) {	
+		if(params === undefined)
+			openScreen('Pending Report','pendingDisplay','fa fa-fw fa-truck');
+		else
+			openScreen('Pending Report','pendingDisplay'+(typeof params !== 'undefined' && params !== 'undefined' && params !== null ? params : ''),'Pending Report');
+	}
+	//VE-13122 E 
+	
+</script>
+
+<style>
+.errorMessage {
+	list-style: none;
+}
+
+.actionMessage {
+	list-style: none;
+}
+
+.mesgParentDivStyle {
+	position: fixed;
+	top: 52px !important;
+	right: 2px !important;
+	margin: 0px 0px 0px 0px;
+}
+@media ( max-width : 768px) {
+	.mesgParentDivStyle {
+		position: fixed;
+		top: 52px !important;
+		right: 50% !important;
+		margin: 0px -150px 0px 0px;
+	}
+}
+#mesgParentDiv {
+	z-index:25000; 
+	border-radius: 6px; 
+	border: 1px solid rgb(255, 140, 140); 
+	background-image: linear-gradient(to bottom, rgb(255, 255, 255), rgb(251, 213, 213)) !important;
+}
+#successMsgParentDiv {
+	z-index:25000; 
+	border-radius: 6px; 
+	border: 1px solid rgb(52, 149, 104); 
+	background-image: linear-gradient(to bottom, rgb(255, 255, 255), rgb(52 177 45 / 73%)) !important;
+}
+/* 28345  S */
+.broadCastMsgParentDivStyle {
+	position: fixed;
+	top: 50px !important;
+	height: 21px;
+	right: 0px !important;
+	left: 50px;
+	margin: 0px 0px 0px 0px;
+	padding: 1px 5px 1px 5px;
+    background-color: red;
+    opacity:0.8;
+}
+@media ( max-width : 768px) {
+	.broadCastMsgParentDivStyle {
+		left: 0px;
+	}
+}
+/* 28345  E */
+</style>
+
+
+<div id="mesgParentDiv" style="display:none;" class="mesgParentDivStyle ui-corner-all" zindex="25000">
+	<i class="fa fa-close" style="position:absolute; top:2px; right:3px; float:right; opacity:0.6; cursor: pointer; cursor: hand;" onclick="stopAlert();"></i>
+	<div id="mesgDiv" style="overflow:none; width:300px; min-height:50px; display:none;">
+		<table style="width: 100%; height: 100%; margin: 0px; border-collapse: collapse;">
+			<tbody><tr style="margin: 0px;">
+				<td style="margin: 0px;" width="100%" height="100%" valign="middle" class="actionMessage ui-state-highlight ui-widget-content ui-corner-all">
+				<p><span class="ui-icon ui-icon-info" style="float: left; margin-right: 0.3em;"></span> 
+					<label style="margin: 10px;" name="messageLabel" id="messageLabel">&nbsp;</label>
+					<label style="margin: 10px;font-size:14px;" name="messageLabelBig" id="messageLabelBig">&nbsp;</label>
+				</p>
+				</td>
+			</tr>
+		</tbody></table>
+	</div>	
+</div>
+<div id="successMsgParentDiv" style="display:none;" class="mesgParentDivStyle ui-corner-all" zindex="25000">
+	<i class="fa fa-close" style="position:absolute; top:2px; right:3px; float:right; opacity:0.6; cursor: pointer; cursor: hand;" onclick="stopAlertSuccess();"></i>
+	<div id="successMsgDiv" style="overflow:none; width:300px; min-height:50px; display:none;">
+		<table style="width: 100%; height: 100%; margin: 0px; border-collapse: collapse;">
+			<tbody><tr style="margin: 0px;">
+				<td style="margin: 0px;" width="100%" height="100%" valign="middle" class="actionMessage ui-state-highlight ui-widget-content ui-corner-all">
+				<p><span class="ui-icon ui-icon-info" style="float: left; margin-right: 0.3em;"></span> <label style="margin: 10px;font-size:14px;" name="successMessageLabel" id="successMessageLabel">&nbsp;</label>
+				</p>
+				</td>
+			</tr>
+		</tbody></table>
+	</div>	
+</div>
+<script>
+	function doglobalSearchSubmit() {
+
+		$("#globalSearchTextId").val().trim();
+		if(""==$("#globalSearchTextId").val()){
+			window.parent.showAlert('Global search field must not be empty');
+			return false;
+		}
+		
+		var searchType=$("#searchType").val();
+		var orderArr=$("#globalSearchTextId").val().split("\n");
+		
+		var filteredOrderArr=cleanArray(orderArr);
+		if(filteredOrderArr.length>500){
+			showAlertExt('Max 500 Records Can Be Entered');
+			return false;
+		}
+		$("#globalSearchTextId").val("");
+		$("#multipleSearchDialogId").modal('hide');
+		if(searchType=='1'){
+			window.parent.openScreen('Archive Order List','sellerPanelArchiveOrderDisplayBS?multipleOrderNumbers='+filteredOrderArr,"fa fa-fw fa-list-alt"); return false;
+		}
+		else if(searchType=='3'){
+			window.parent.openScreen('Archive Order List','sellerPanelArchiveOrderDisplayBS?multipleAwbNumbers='+filteredOrderArr,"fa fa-fw fa-list-alt"); return false; 
+		}
+		/* $("#dialog-form").dialog("close"); */
+	}
+	function cleanArray(actual){
+	  var newArray = new Array();
+	  for(var i = 0; i<actual.length; i++){
+	      if ($.trim(actual[i])){
+	        newArray.push($.trim(actual[i]));
+	    }
+	  }
+	  return newArray;
+	}
+</script>
+<div class="modal fade" id="multipleSearchDialogId" role="dialog">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-body">
+				<textarea class="form-control" rows="10" placeholder="Max 500 Records [One Record Per Line] Can Be Entered" id="globalSearchTextId" autocomplete="off"></textarea>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+				<button type="button" class="btn btn-default" onclick="JAVASCRIPT:doglobalSearchSubmit();">Submit</button>
+			</div>
+		</div>
+	</div>
+</div>
+<div id="changeCompanyDialog" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <iframe id="changeCompanyIFrame" style="width: 100%; height: 340px;" scrolling="no" frameborder="0" marginwidth="0" marginheight="0"></iframe> <!-- VE-195 S-E  --> <!-- VE-15231 S-E -->      
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="changePasswordDialog" role="dialog">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header" style="background: #3c8dbc; color: #ffffff; padding: 3px 0px 3px 10px;">
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+					<span aria-hidden="true">×</span>
+				</button>
+				<h4 class="modal-title">Change Password</h4>
+			</div>
+			<div class="modal-body">
+				<div class="container-fluid col-container">
+					<div class="col-default col-xs-12">
+						<div class="alert alert-danger" id="errorDiv" style="display: none;">
+							<strong>Error!</strong> <span id="errorSpan"></span>
+						</div>
+						<div class="alert alert-success" id="successDiv" style="display: none;">
+							<strong>Success!</strong> <span id="successSpan"></span>
+						</div>
+					</div>
+					<div class="col-default col-xs-12">
+						<div class="form-group">
+							<label id="change_password_lbl_oldpassword" class="col-md-3 control-label">Old Password</label>
+							<div class="col-md-7">
+								<input type="password" name="oldPassword" maxlength="20" id="oldPassword" class="form-control input-normal" formids="changePasswordForm" autocomplete="off">
+							</div>
+						</div>
+					</div>
+					<div class="col-default col-xs-12">
+						<div class="form-group">
+							<label id="change_password_lbl_newpassword" class="col-md-3 control-label">New Password</label>
+							<div class="col-md-7">
+								<input type="password" name="newPassword" maxlength="20" id="newPassword" class="form-control input-normal" onkeyup="checkPasswordHasUserId(event);" onfocusout="return checkPasswordStrength(event);" formids="changePasswordForm" autocomplete="off">
+							<div class="progress">
+							    <div id="strengthBar"></div>
+							</div>
+							<p id="strengthText"></p>
+							</div>
+						</div>
+					</div>
+					<div class="col-default col-xs-12">
+						<div class="form-group">
+							<label id="change_password_lbl_confirmpassword" class="col-md-3 control-label">Confirm Password</label>
+							<div class="col-md-7">
+								<input type="password" name="confirmPassword" maxlength="20" id="confirmPassword" class="form-control input-normal" formids="changePasswordForm" autocomplete="off">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default" name="changePasswordBtn" id="changePasswordBtn" onclick="JAVASCRIPT:clickSave();">Save</button>
+				<button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+			</div>
+		</div>
+	</div>
+</div>
+<!--VE-47506 S -->
+<div class="modal fade" id="userSessionLogDialog" role="dialog" style="position: fixed;" data-backdrop="static">
+		<div class="modal-dialog modal-lg">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+						<span aria-hidden="true">×</span>
+					</button>
+					<h5 class="modal-title">User Activity Log</h5>
+				</div>
+				<div class="modal-body">
+					<div style=" margin-left: 5px; margin-bottom: 2px; "><b>
+					<label id="key9Val" class="col-xs-8 control-label" style="font-weight: 600; text-align: left;"></label>
+					</b></div>
+					<div style="margin: 0px auto; background: #ffffff;" id="userSessionGrid">
+						<div class="ui-jqgrid " id="gbox_userSessionLogGrid" dir="ltr" style="width: 0px;"><div class="jqgrid-overlay ui-overlay" id="lui_userSessionLogGrid"></div><div class="loading row" id="load_userSessionLogGrid" style="display: none;"></div><div class="ui-jqgrid-view table-responsive" role="grid" id="gview_userSessionLogGrid" style="width: 0px;"><div class="ui-jqgrid-titlebar ui-jqgrid-caption" style="display: none;"><a role="link" class="ui-jqgrid-titlebar-close HeaderButton " title="Toggle Expand Collapse Grid" style="right: 0px;"><span class="ui-jqgrid-headlink glyphicon glyphicon-circle-arrow-up"></span></a><span class="ui-jqgrid-title"></span></div><div class="ui-jqgrid-hdiv" style="width: 0px;"><div class="ui-jqgrid-hbox"><table class="ui-jqgrid-htable ui-common-table table table-bordered" style="width: 0px;" role="presentation" aria-labelledby="gbox_userSessionLogGrid"><thead><tr class="ui-jqgrid-labels" role="row"><th id="userSessionLogGrid_param1" role="columnheader" class="ui-th-column ui-th-ltr " style="width: 0px;"><span class="ui-jqgrid-resize ui-jqgrid-resize-ltr" style="cursor: col-resize;">&nbsp;</span><div class="ui-th-div ui-jqgrid-sortable" id="jqgh_userSessionLogGrid_param1">LogInTime<span class="s-ico" style="display:none"><span sort="asc" class="ui-grid-ico-sort ui-icon-asc ui-sort-ltr ui-disabled glyphicon glyphicon-triangle-top"></span><span sort="desc" class="ui-grid-ico-sort ui-icon-desc ui-sort-ltr ui-disabled glyphicon glyphicon-triangle-bottom"></span></span></div></th><th id="userSessionLogGrid_param2" role="columnheader" class="ui-th-column ui-th-ltr " style="width: 0px;"><span class="ui-jqgrid-resize ui-jqgrid-resize-ltr" style="cursor: col-resize;">&nbsp;</span><div class="ui-th-div ui-jqgrid-sortable" id="jqgh_userSessionLogGrid_param2">LogOutTime<span class="s-ico" style="display:none"><span sort="asc" class="ui-grid-ico-sort ui-icon-asc ui-sort-ltr ui-disabled glyphicon glyphicon-triangle-top"></span><span sort="desc" class="ui-grid-ico-sort ui-icon-desc ui-sort-ltr ui-disabled glyphicon glyphicon-triangle-bottom"></span></span></div></th><th id="userSessionLogGrid_param3" role="columnheader" class="ui-th-column ui-th-ltr " style="width: 120px;"><span class="ui-jqgrid-resize ui-jqgrid-resize-ltr" style="cursor: col-resize;">&nbsp;</span><div class="ui-th-div ui-jqgrid-sortable" id="jqgh_userSessionLogGrid_param3">IPAddress<span class="s-ico" style="display:none"><span sort="asc" class="ui-grid-ico-sort ui-icon-asc ui-sort-ltr ui-disabled glyphicon glyphicon-triangle-top"></span><span sort="desc" class="ui-grid-ico-sort ui-icon-desc ui-sort-ltr ui-disabled glyphicon glyphicon-triangle-bottom"></span></span></div></th></tr></thead></table></div></div><div class="ui-jqgrid-bdiv" style="height: auto; width: 0px;"><div style="position:relative;"><div></div><table id="userSessionLogGrid" tabindex="0" role="presentation" aria-multiselectable="false" aria-labelledby="gbox_userSessionLogGrid" class="ui-jqgrid-btable ui-common-table table table-bordered" style="width: 0px;"><tbody><tr class="jqgfirstrow" role="row"><td role="gridcell" style="height: 0px; width: 0px;"></td><td role="gridcell" style="height: 0px; width: 0px;"></td><td role="gridcell" style="height:0px;width:120px;"></td></tr></tbody></table></div></div></div><div class="ui-jqgrid-resize-mark" id="rs_muserSessionLogGrid">&nbsp;</div></div>
+					</div>
+				</div>
+				<div class="modal-footer" style="padding: 5px 15px;">
+					<button type="button" class="btn defaut" data-dismiss="modal">Close</button>
+				</div>
+			</div>
+		</div>
+</div>
+<!--VE-47506 E -->
+<div id="switchToOldUIDialog" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content">
+			<div class="modal-header" style="background: #3c8dbc; color: #ffffff; padding: 3px 0px 3px 10px;">
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+					<span aria-hidden="true">×</span>
+				</button>
+				<h4 class="modal-title">Switch To Older UI Layout</h4>
+			</div>
+			<div class="modal-body" style="padding: 5px 25px !important;">
+				<div class="container-fluid col-container">
+
+					<div class="col-default col-xs-12" style="margin-top:40px;">
+						<div class="col-default col-xs-2">
+							<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAACcUExURUdwTMpsAvOOAPWYBtB1BtF4Csx4D8N1HMtqAMt5E+2NBfiqDe6YCueJBuiJBO2JA//ML//cLfmqC//ULv6xD//EMPGgCP/AKP/zeqZmAtyAAf/3j+qWBf/6o//mNeOMAv/0Zv+6H//8uP7cRtNyAP+5Ev/9zP/vTP/nXf/+35ldAotOAf2dAXU6AP/ODuO0KKBtC+rKNceUGrZ/EHA04/cAAAAQdFJOUwC2/eKHX0MS5C7S8LOgsMCAtvFbAAAFK0lEQVRYw+XY2XaqShAG4K0CijEJo6AGHFqUgyAO7/9up6p6oEFihn1xLk4la2WvBr/8VW1ww58//9caj20Ly7bH498jtmnMpqMXqtF0Zpj2bzDbmI28IMvOsrLAG82MH1pj83XkccR1UyjX5RhY5vgHzOwlQCXN41Wy2+0Ou12yivPUxVwv36asN2LcTXL4p1WHJGZIzd+s78QxoKnzmcW7DkO1WzFq0PgylP06hzguMFStQLyAyoJyZn/R1nsJTp4cVHUdGFjsgzR92p45LYOzv9pRHR6LH8D+gnJkPnFGkIcJp2vtDs16kmfPJIuchErDdm2D1zPJnlKepKldt7Rj+adzGr+VHjhYiY4Bl7SIhM5Z5ZlXvvft3evQy5x4pSrpq1WijscMpNfH95M5LIMoj6FWGrbqI1DBcoJyaPYMCBqLVa10TxfwS1QeeeW025wBgZxNnMd6kRb3EKjAF4NIr51AIwyUw1GgNvHz2sT4G3MoiDSyHwPlvDaiHkBc4iXOZBjJ6EyozBjLWZv6rPKNhKKyPSXYMi9iUOJXHTc5u15ZF8C1vIkDFXqtSOM37IzxOuZHqOulqor6qDPHuqiqS41H86M4OczK4ftYH3W5DZUE513hNVV1uh61up5wrYA1Jpkw3Hrl2mp1BpCjqPRWnaCquw6JtRscZ2SFzAmjVm8DHFEIEvMZS1OWsktVLBZFdWGNk15OYg3OcBmc6jhhGMG+vcnexlP880DI8X3XhRP94rSAOmkQ4Hyt8OHTibm+70hI7Zu1HM6DbcQhkNzUFS+6pFrJNTjsgkNQtAVoKYdkAuRtoyhqpBu+qDjddEituRIKI4Dmw6WpQ9lWg9wr9nYqrjrE1y5XlccBZ+sBJKdtIBQ0kYBK60tRXOq0VbR2bRqDF2wzHXpdfiCEkc5KutY15HFbEq0R48OZZ5jQNvDmH8uB2LbBcg1QRpHA8sWcUhoGlfiXWILjZ8rzDGoyKSMlR6q+LwbEOwNo3QdFdAo4+O32lS8GdO6BjOVaDQl68ymS/6kidowg7KwX4hvHu3uwJIOTdqJQjmjdbP+etk0MyXGk06YEIwbEZ50RtJeQucch0TsJ/nictiVG5TcOSXAF4Z3Bpu3lO9ua8N4gEhwPiWlC+b6WUMQRDg+0nMi/tTGHaEqhpGSo6HZf3G+1o0zphDAhAamr9gCHJKaEjgzl+OEHXSqr6l47oiliVCDsbKCutTgkGSnSIjnhja64eI0tasdxdEgF2jdXSGuy51C3OXBOBRZYUgqlA4HaI4IhDWQk0ZywwqLCy+uCrkPVrd/ROpO9wZT4m0lKt5N08GJdhJLhA6IJtTqDz6OJjATSVmaCCSkHLmmnWq5THhlo0vrwNxCSY1LS/dQLKechkIqkMkUCahyYUi3bog0TzqTzHyRj30gUCqmbnqgoahEHGOV0AkEk2LhGElRd6K3dQ7omYlvSeQwEGzfhY2okGJXWG3wOKYY71JjZc1e0VxJROCr43GgC4YwFI53We0hrrpGICjKUCppPcYsE0zjwXuy9R8Kd41JDbevbHZTFvY62UgFGOJNP7pAsktZSkg3WUBqjOZ/e1ZhCUpTA+GR05rnTliTVqvn3HOgOJ04Ut+ZdRTL7wRc3yLaQJNWuD2S4Y399lz1pqI+OIpmJYX/nvn8gKbJUrSXzZVvNkwhOcQw4IkjBNIMfPdRAiqzlWn5jlp8x/JmPQRbWUvwExbB+8eQHnx8NBhNZA8O0/uJhFD3RMi3rb55o/Uf1L2zsZLYh211/AAAAAElFTkSuQmCC">
+						</div>
+						<div class="col-default col-xs-10">
+							<p style="font-size:18px; text-align:left; margin: 0px 0 0 6px; color : blue;">
+		                  		Oh !! We are sorry, you didn't like new UI Layout. 
+			                </p>
+			                
+			                <p style="font-size:18px; text-align:left; margin: 5px 0 0 6px; color : green;">
+		                  		Please write back to Helpdesk, what improvement you are looking for.
+			                </p>
+			                
+			                <p style="font-size:17px; text-align:left; margin: 5px 0 0 6px; ">
+		                  		Your Feedback is really Valuable to us.
+			                </p>
+						</div>
+					</div>
+					
+					<div class="col-default col-xs-12" style="margin-bottom:30px; margin-top:10px;">
+					
+						<p style="font-size:16px; text-align:left; margin: 2px 0 0 -4px;">
+	                  		Contact Helpdesk
+		                </p>
+		                <p style="font-size:14px; text-align:left; margin: 2px 0 0 6px;">
+		                  <i class="fa fa-envelope-o" style="margin-right:2px;"></i> <a href="mailto:vineretail.helpdesk@vinculumgroup.com" style="">vineretail.helpdesk@vinculumgroup.com</a>
+		                </p>
+		                <p style="font-size:14px; text-align:left; margin: 0 0 0 6px;">
+		                  <i class="fa fa-phone" style="margin-right:3px;"></i> <span style="">+91 7838 130 820</span>
+		                </p>
+	                
+	                </div>
+                
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-primary" onclick="JAVASCRIPT:tryNewUI();" data-dismiss="modal" style="width:90px;">Ok</button>
+				<button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+			</div>
+		</div>
+    </div>
+</div>
+
+<div class="modal fade" id="orderSelectionDialog" role="dialog" style="position: fixed;">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+							<span aria-hidden="true">×</span>
+						</button>
+						<h5 class="modal-title">Select Order Source To Open Order</h5>
+					</div>
+					<div class="modal-body" style="padding: 5px 8px 5px 8px;">
+
+							<div class="tab-pane active" id="tab1">
+								<div class="container-fluid col-container" style="padding-left: 0px; padding-right: 5px;">
+						<div class="col-default col-xs-12">
+							<div class="form-group">
+								<label id="Order Source" class="col-xs-3 control-label" style="text-align: left;">Order Source</label>
+								<div class="col-xs-9">
+									<input type="radio" name="selectedSource" id="selectedSource1" checked="checked" value="1" autocomplete="off"><label for="selectedSource1">WMS</label>
+<input type="radio" name="selectedSource" id="selectedSource2" value="2" autocomplete="off"><label for="selectedSource2">Seller Panel</label>
+
+
+								</div>
+							</div>
+						</div>
+						<input type="hidden" name="selectedERPOrder" value="" id="selectedERPOrder" autocomplete="off">
+						<input type="hidden" name="selectedDSOrder" value="" id="selectedDSOrder" autocomplete="off">
+						<input type="hidden" name="selectedERPOrderType" value="" id="selectedERPOrderType" autocomplete="off">
+
+						<div class="clearfix"></div>
+								</div>
+							</div>
+						
+						<!-- tab-content -->
+					</div>
+					<div class="modal-footer" style="padding: 5px;">
+							<button id="okButton" type="button" class="btn btn-primary" onclick="openOrderScreen(); return false;"><label id="common_ok">OK</label></button>
+						<button id="closeButton" type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+					</div>
+				</div>
+			</div>
+		</div>
+<div id="prepaidDialog" class="modal fade">
+	<div class="modal-dialog">
+		<div class="modal-content">
+					<div class="modal-header">
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+							<span aria-hidden="true">×</span>
+						</button>
+						<h5 class="modal-title">Prepaid Detail</h5>
+					</div>
+			<iframe id="prePaidDialogIfram" style="width:100%; height: 150px;" scrolling="no" frameborder="0" marginwidth="0" marginheight="0"></iframe>
+		</div>
+	</div>
+</div>
+<!-- VE-69839 S -->
+
+<div class="modal fade" id="ReturnOTCdialog" role="dialog" style="position: fixed;" tabindex="-1">
+		<div class="modal-dialog ">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+						<span aria-hidden="true">×</span>
+					</button>
+					<h5 class="modal-title">Return OTC</h5>
+				</div>
+				<div class="modal-body" style="padding: 5px 8px 5px 8px;">
+					<fieldset class="box" style="margin: 0px; -webkit-padding-after:0px;-webkit-padding-before:0px;-webkit-padding-end:0px;-webkit-padding-start:0px;padding: 6px 2px; border-top-width: 1px;">
+						<div class="container-fluid col-container" style="padding-left: 0px; padding-right: 5px;">
+							<div class="col-default col-xs-6 col-sm-6">
+								<div class="form-group">
+									<label id="Type" class="col-sm-3 control-label">Type</label>
+									<div class="col-xs-9">
+										<input type="text" name="OTCData.isMps" value="" disabled="disabled" id="type" class="form-control input-normal" editable="false" autocomplete="off">
+									</div>
+								</div>
+							</div>
+							
+							<div class="col-default col-xs-6 col-sm-6">
+								<div class="form-group">
+									<label id="wms_orderProcessing_otc" class="col-sm-3 control-label">OTC</label>
+									<div class="col-xs-9">
+										<input type="text" name="OTCData.OTC" value="" disabled="disabled" id="otc" class="form-control input-normal" editable="false" autocomplete="off">
+									</div>
+								</div>
+							</div>
+							<div class="col-default col-xs-6 col-sm-6" style="margin-top: 2px;">
+								<div class="form-group">
+									<label id="CommissionSalesReport_vendor" class="col-sm-3 control-label">Vendor</label>
+									<div class="col-xs-9">
+										<input type="text" name="OTCData.vendorGroupCode" value="" disabled="disabled" id="vendor" class="form-control input-normal" editable="false" autocomplete="off">
+									</div>
+								</div>
+							</div>
+						</div>
+					</fieldset></div>
+				    <div class="modal-footer" style="padding: 5px 7px;"></div>
+				</div>
+			</div>
+		</div>
+	<div class="modal fade" id="returnOTCDialog" role="dialog" style="position: fixed;" tabindex="-1">
+		<div class="modal-dialog modal-lg">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+						<span aria-hidden="true">×</span>
+					</button>
+					<h5 class="modal-title">Return OTC(Flipkart)</h5>
+				</div>
+				<div class="modal-body" style="padding: 2px;">
+					<iframe id="returnOTCDialogIFrame" style="width:100%; min-height: 350px; z-index:100;" scrolling="no" frameborder="0" marginwidth="0" marginheight="0"></iframe>
+				</div>
+				<div class="modal-footer" style="padding: 5px 15px;">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+<!-- VE-69839 E-->
+
+
+<div id="speedTestDialog" class="modal fade" role="dialog" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+	        	<div class="modal-header">
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+					<span aria-hidden="true">×</span>
+				</button>
+				<h5 class="modal-title">Speed Test</h5>
+			</div>
+			<div class="modal-body" style="padding: 5px 8px;">
+				<fieldset class="box" style="margin: 0px; padding: 6px 2px; border-top-width: 1px;">
+					<div class="results-grid" style="padding-left: 0px; padding-right: 5px;">
+						<div style="padding-left: 5px">
+				            <div class="metric-label">Download
+				            		<i class="fa fa-info-circle info-icon" data-toggle="tooltip" data-placement="right" title="Download determines how fast your network connection can get data from the test network. This is important when downloading large files such as updates for applications or streaming video services. Download speed is tested by downloading files of various sizes. The number reported represents the 90th percentile of all download measurements and not the absolute maximum."></i>
+				            </div>
+				            <div class="metric-value"><span id="dlText">0.0</span> <span class="metric-unit">Mbps</span></div>
+				            <canvas id="dlChart"></canvas>
+				        </div>
+				
+				        <div>
+				            <div class="metric-label">Upload
+				            		<i class="fa fa-info-circle info-icon" data-toggle="tooltip" data-placement="right" title="Upload determines how fast your network connection can transfer data to the test network. This is especially important for applications such as FTP or if you are the source for a live video stream. Upload speed is tested by uploading files of various sizes. The number reported represents the 90th percentile of all upload measurements and not the absolute maximum."></i>
+				            </div>
+				            <div class="metric-value"><span id="ulText">0.0</span> <span class="metric-unit">Mbps</span></div>
+				            <canvas id="ulChart"></canvas>
+				        </div>
+				
+				        <div style="width: 80%">
+				            <div class="stats-item">
+				                <div class="metric-label">Latency
+				                		<i class="fa fa-info-circle info-icon" data-toggle="tooltip" data-placement="left" title="Round trip time latency (or RTT) is the time it takes for a packet to be sent from your computer to Cloudflares network and back. It is especially important for applications such as gaming and video chat, where you want to be as up to date as possible. The number reported represents the median of all RTT measurements. Lower RTT is better."></i>
+				                </div>
+				                <div class="stats-val"><span id="pingText">0.0</span> <small>ms</small></div>
+				            </div>
+				            <div class="stats-item">
+				                <div class="metric-label">Jitter
+				                		<i class="fa fa-info-circle info-icon" data-toggle="tooltip" data-placement="left" title="Although median RTT is important, it only paints half the picture. RTT can go up and down from time to time, which is noticeable in applications like video chat, gaming, or streaming. Jitter gives you insight into how much variation we see in the RTT measurements. Its calculated as the average distance between consecutive RTT measurements. Lower jitter is better."></i>
+				                </div>
+				                <div class="stats-val"><span id="jitterText">0.0</span> <small>ms</small></div>
+				            </div>
+				            <div class="stats-item">
+				                <div class="metric-label">Packet Loss
+				                		<i class="fa fa-info-circle info-icon" data-toggle="tooltip" data-placement="left" title="Packet loss indicates the presence of packets that are lost in the communication with the testing network. A high packet loss rate can cause jitter to rise and disrupt real-time sensitive applications like streaming and gaming. Its calculated as the percentage of UDP packets that are not received after being relayed through a WebRTC TURN server."></i>
+				                </div>
+				                <div class="stats-val">0%</div>
+				            </div>
+				        </div>
+				</div>
+			    <div class="modal-footer" style="padding: 10px 7px 5px 10px;">
+			    		<button id="speedTestBtn" onclick="startTest()" style="float: left; width: 13rem;" class="btn btn-primary">
+			    			Start&nbsp;Speed Test
+			    		</button>
+			    		<div class="timestamp">Measured at <span id="time">--:--:--</span></div>
+			    </div>
+			</fieldset></div>
+        </div>
+    </div>
+</div>
+
+
+<script type="text/javascript">
+function clickSave() {
+	$('#errorDiv').hide();
+	$('#successDiv').hide();
+	
+	if ($("#oldPassword").val() == "") {
+		$("#errorSpan").html('Please Enter old password');
+		$('#errorDiv').show();
+		$("#oldPassword").focus();
+		return false;
+	}
+
+	if ($("#newPassword").val() == "") {
+		$("#errorSpan").html("Please Enter new password");
+		$('#errorDiv').show();
+		$("#newPassword").focus();
+		return false;
+	}
+	
+	if ($("#confirmPassword").val() == "") {
+		$("#errorSpan").html("Please Enter confirm password");
+		$('#errorDiv').show();
+		$("#confirmPassword").focus();
+		return false;
+	}
+	
+	checkPasswordStrength();
+	if(strength < 7) 
+		return false;
+
+	var confirmPwd = $("#confirmPassword").val();
+	var newPwd = $("#newPassword").val();
+
+	if (confirmPwd != newPwd) {
+		$("#errorSpan").html("Please Enter same new password and confirm password");
+		$('#errorDiv').show();
+		$("#confirmPassword").focus();
+		return false;
+	}
+	
+	saveChangePassword();
+	return false;
+}
+
+function saveChangePassword() {
+
+	var tmpDate = new Date();
+	var rId = tmpDate.getTime();
+	
+	var retVal = $.ajax({
+		url : "changePasswordBS",
+		
+		type : "POST",
+		data : {
+			oldPassword : encryptPasswordRSAUsingPubKey($("#oldPassword").val()),
+			newPassword : encryptPasswordRSAUsingPubKey($("#newPassword").val()),
+			isChangePassword : true,
+			rId : rId
+		},
+		dataType : "json",
+		async : false
+	}).responseText; 
+	
+	retVal = jQuery.parseJSON(retVal);
+	
+	if (retVal.jsonMessage == null) {
+		$("#successSpan").html('Password updated successfully');
+		$("#successSpan").append("<br/><br/>");
+		$("#successSpan").append("Going to login page in few seconds.");
+		$('#successDiv').show();
+		
+		// Logout after sucessful Change Password
+		setTimeout(function(){ window.location.href="eRetailLogoff"; }, 6000);
+	} else {
+		$("#errorSpan").html(retVal.jsonMessage);
+		$('#errorDiv').show();
+	
+		if ("InvalidateToken"==retVal.jsonMessageCode) {
+			
+			// Logout after failed Change Password attempts
+			setTimeout(function(){ window.location.href="eRetailLogoff"; }, 6000);
+			
+			$("#errorSpan").append("<br/><br/>");
+			$("#errorSpan").append("Going to login page in few seconds.");
+		}
+	}
+	resetPasswordChangeFields(false);
+}
+
+function resetPasswordChangeFields(flag){
+	
+	passwordProcessBar(0, document.getElementById("strengthBar"), document.getElementById("strengthText"));
+	$("#oldPassword").val("");
+	$("#confirmPassword").val("");
+	$("#newPassword").val("");
+	if(flag==true){
+		$('#successDiv').hide();
+		$('#errorDiv').hide();
+		$("#successSpan").html("");
+		$("#errorSpan").html("");
+	}
+}
+/*28345  S*/
+/*function updateExternalMessage() {
+	var retVal = $.ajax({
+		url : "jsonGetExternalMessage",
+		
+		type : "POST",		
+		dataType : "json",
+		async : false
+	}).responseText;
+	retVal = jQuery.parseJSON(retVal);
+	if(retVal.extMessage!=null && retVal.extMessage.trim() !="") {
+		$("#extMessageLbl").html("<b>"+retVal.extMessage+"</b>");
+		$('#extMessageLbl').attr('title', retVal.extMessage);
+		//Bug Id #21125 
+		$("#extMessageDiv").show();
+		//$("#extMessageDiv").show().delay(200).fadeOut(200).fadeIn(800).fadeOut(200).fadeIn(800).fadeOut(200).fadeIn(800).fadeOut(200).fadeIn(1000);
+		//End Bug Id #21125 
+	} else {
+		$("#extMessageDiv").hide();
+		$('#extMessageLbl').removeAttr('title');
+		$("#extMessageLbl").html("");
+	}
+	setTimeout("updateExternalMessage();", 180000); // milliseconds
+}*/
+/*28345  E*/
+
+function openSwitchDialog() {
+	document.getElementById('changeCompanyIFrame').src="selCompanyLocationBS?operation=switch";
+}
+
+function callDisplayCompanyChange(){
+	var tmpDate = new Date();
+	var rId = tmpDate.getTime();
+	var retVal = $.ajax({
+		url : "populateCompanyData",
+		
+		type : "POST",
+		data : {
+			rId : rId
+		},
+		dataType : "json",
+		async : false
+	}).responseText; 
+	document.getElementById('changeCompanyIFrame').src="selCompanyLocationBS?operation=switch";
+}
+function closeSwitchCompanyDialog() {
+	$('#changeCompanyDialog').modal('hide');
+}
+
+function reloadLandingPage() {
+	logoutOnUnload=false;
+	document.location.reload();
+}
+
+function tryNewUI() {
+	
+	var tmpDate = new Date();
+
+	var authString = tmpDate.getDate()+""+(tmpDate.getMonth()+1)+""+tmpDate.getFullYear();
+	authString=authString.split("").reverse().join("")+tmpDate.getHours();
+
+	var errorCode = prompt("Error: Unsupported method baseconfig.useOldUI()", "ErrorCode:9001");
+
+	if (errorCode == null || errorCode == "") {
+		return;
+	} else {
+		if(errorCode==authString) {
+			
+		} else {		
+			return;
+		}
+	}
+
+	var rId = tmpDate.getTime();
+
+	var retVal = $.ajax({
+		url : "jsonUpdateBootstrapUIPreference",
+		
+		type : "POST",
+		data : {
+			BootstrapUIFlag : "0",
+			rID : rId
+		},
+		dataType : "json",
+		async : false 
+	}).responseText;
+	var obj = jQuery.parseJSON(retVal);
+	
+	if (obj != null) {
+		if (obj.jsonMessage == null) {
+			
+		} else {
+			window.parent.showAlert(obj.jsonMessage);
+		}
+	} else {
+		window.parent.showAlert('The server encountered an internal error and was unable to complete your request. Please contact the server administrator.');
+	}
+	
+	window.parent.document.location.href="selCompanyLocation.action";
+}
+	function prepaid() {
+		document.getElementById('prePaidDialogIfram').src="/eRetailWeb/prepaid.action";
+	}
+	
+
+//VE-47506 S
+function showUserSessionLogGrid(){
+	var colModelGridArray = [
+		   {label: "LogInTime",name:"param1",index:"usl.LoginDateTime", align:'left', sortable:true,search:true , width:50},
+		   {label: "LogOutTime", name:"param2",index:"usl.LastAccessDateTime",search:true , sortable:true, width:50},
+		   {label: "IPAddress", name:"param3",index:"usl.IPAddress", search:true , sortable:true, width:120}          
+		    ];
+	jQuery("#userSessionLogGrid").jqGrid ({
+		url: "commonJsonSearch",
+		mtype: 'POST',
+		datatype: "json",
+		contentType: "application/json",
+     	autoencode: true,
+     	styleUI : 'Bootstrap',
+     	jsonReader: {
+         root: "commonSearchDTOList",
+         repeatitems: false
+    	},
+    	width: 'auto',
+		height: 'auto',
+		colModel: colModelGridArray,
+		multiselect: false,
+		autowidth:false,
+		shrinkToFit:true,
+		loadonce: false,
+		altRows:true,
+		footerrow: false,
+		altclass:"alternetRow",
+	    rowNum: 5,
+	    viewrecords: true,
+	    gridComplete : function() {
+	    	userSessionLogGridResized();
+		}
+	});	  
+}
+function userSessionLogGridResized(){
+	var gridWidth = $("#userSessionGrid").width()-2;
+	var gridObj = $("#userSessionLogGrid");
+	gridObj.jqGrid('setGridWidth', gridWidth);
+}
+
+function showUserSessionLogDetails(){
+	$("#userSessionLogDialog").modal('show');
+	var originalUserId = "";
+	var userId = "tripti_1";
+	if(originalUserId !=null && originalUserId != '')
+		$("#hdnUserId").val(originalUserId);
+	else
+		$("#hdnUserId").val(userId);
+	
+	$("#userSessionLogGrid").jqGrid('setGridParam', {
+		datatype : 'json',
+		page : 1
+	});
+	
+	var searchData = getFormDataIntoJson(document.userActivityLog, "vinf:");
+	 
+	$("#userSessionLogGrid").jqGrid('setGridParam', {
+		postData : {
+			vnfDataString : searchData,
+			key : "USERSESSIONLOG",
+			REQ_SEARCH_FLAG : true
+		},
+		mtype:'POST',
+		dataType : 'json',
+		url : "commonJsonSearch",
+		search : true
+	}).trigger('reloadGrid');
+}
+//VE-47506 E
+		async function playSound(){
+			var alertSound = new Audio('bootstrap/_resources/Sound/error.mp3');
+			alertSound.play();
+		}
+		
+		function checkPasswordHasUserId(evt) {
+			var password = $("#newPassword").val();
+			if(isNotBlank(password) && isNotBlank(userId)) {
+				
+				// Check if password contains user ID
+				if(password.toLowerCase().includes(userId.toLowerCase())) {
+					passwordProcessBar(0);
+					window.parent.showAlert("Password must not contain your username.");
+					tryFocusBS($("#newPassword"));
+					return ;
+				} 
+				
+				// Check if password contains number sequence
+				if (hasNumberSequence(password)) {
+					passwordProcessBar(0);
+					window.parent.showAlert("Password cannot include numeric sequences.");
+					tryFocusBS($("#newPassword"));
+					return ;
+				} 
+			}
+		}
+		
+		var passwordPolicyMap = null; 
+		var strength = 0;
+		function checkPasswordStrength(evt) {
+			
+			var password = $("#newPassword").val();
+
+			if(isNotBlank(password) && isNotBlank(userId)) {
+				
+			    strength = 0;
+				
+				passwordProcessBar(strength);
+				
+				// Check if password contains user ID
+				if(password.toLowerCase().includes(userId.toLowerCase())) {
+					window.parent.showAlert("Password must not contain your username.");
+					tryFocusBS($("#newPassword"));
+					return ;
+				} else
+					strength++;
+				
+				// Check if password contains number sequence
+				if (hasNumberSequence(password)) {
+					window.parent.showAlert("Password cannot include numeric sequences.");
+					tryFocusBS($("#newPassword"));
+					return ;
+				} else
+					strength++;
+				
+				if(passwordPolicyMap == null) {
+					
+					var retVal = $.ajax({
+						url : "fetchPasswordPolicy",
+						
+						type : "POST",
+						data : {
+							orgId : ""
+						},
+						dataType : "json",
+						async : false
+					}).responseText;
+					
+					if(isNotBlank(retVal)) {
+						
+						retVal = jQuery.parseJSON(retVal);
+						
+						if(retVal.passwordPolicyMap != null) {
+							passwordPolicyMap = retVal.passwordPolicyMap;
+						}
+					}
+				}
+				
+				// Validate password against policy if available
+				if(passwordPolicyMap != null) {
+					
+					// Check password minimum length
+				     if (isNotBlank(passwordPolicyMap.pwdLength) && password.length < passwordPolicyMap.pwdLength) {
+				    	var lenErrMsg = "Password must be %s character long.".replace("%s",passwordPolicyMap.pwdLength);
+				    	window.parent.showAlert(lenErrMsg);
+						tryFocusBS($("#newPassword"));
+				    	passwordProcessBar(strength);
+						return ;
+				     } else
+				    	 strength++;
+				     
+				  // Validate alphabetical characters
+				    if (passwordPolicyMap.characterRegex == 1  &&  !/[a-zA-Z]/.test(password)) {
+				    	window.parent.showAlert("Password must contain alphabets.");
+				    	tryFocusBS($("#newPassword"));
+				    	passwordProcessBar(strength);
+				    	return ;
+				    	
+				    } else
+				    	strength++;
+				    
+				 	// Validate numeric characters
+				    if (passwordPolicyMap.numericRegex == 1  && !/[0-9]/.test(password)) {
+				    	window.parent.showAlert("Password must contain numeric digit.");
+				    	tryFocusBS($("#newPassword"));
+				    	passwordProcessBar(strength);
+				    	return ; 
+				    	
+				    } else 
+				    	strength++;
+				    
+				 	// Validate uppercase characters
+				    if (passwordPolicyMap.upperCaseRegex == 1  &&  !/[A-Z]/.test(password)) {
+				    	window.parent.showAlert("Password must contain uppercase letter.");
+				    	tryFocusBS($("#newPassword"));
+				    	passwordProcessBar(strength);
+				    	return ;
+				    	
+				    } else 
+				    	strength++;
+				 	
+				 	// Validate special characters with dynamic regex
+				    if (isNotBlank(passwordPolicyMap.specialCaseRegex)) {
+				    	var specialCaseRegex = new RegExp(passwordPolicyMap.specialCaseRegex);
+				    	if (!specialCaseRegex.test(password)) {
+					    	window.parent.showAlert("Password must contain speciall character.");
+					    	tryFocusBS($("#newPassword"));
+					    	passwordProcessBar(strength);
+							return ; 
+				    	} else 
+					    	strength++;
+				    	
+				    } else 
+				    	strength++;
+				    
+				}
+				passwordProcessBar(strength);
+			}
+			return true;
+		}
+		
+		function passwordProcessBar(strength) {
+			
+			const strengthBar = document.getElementById("strengthBar");
+			const strengthText = document.getElementById("strengthText");
+		
+		    if (strength < 3) {
+		        strengthBar.style.width = "33%";
+		        strengthBar.style.background = "red";
+		        strengthText.textContent = "Weak";
+		    } else if (strength < 7) {
+		        strengthBar.style.width = "66%";
+		        strengthBar.style.background = "orange";
+		        strengthText.textContent = "Medium";
+		    } else {
+		        strengthBar.style.width = "100%";
+		        strengthBar.style.background = "green";
+		        strengthText.textContent = "Strong";
+		    }
+		}
+</script>
+<script src="https://apis.google.com/js/platform.js" async="" defer="" gapi_processed="true"></script>
+<script async="" defer="" src="https://apis.google.com/js/api.js" onload="handleClientLoad()" onreadystatechange="if (this.readyState === 'complete') handleClientLoad();" gapi_processed="true"></script>
+		<aside class="main-sidebar">
+			<!-- sidebar: style can be found in sidebar.less -->
+<style>
+.treeview-menu  ul  li {
+	list-style: none;
+	padding-top:3px;
+}
+
+.x1Menu {
+	
+}
+@media ( min-width : 768px) {
+	.x1Menu {
+		width: 220px !important;
+	}
+}
+
+.x2Menu {
+	
+}
+@media ( min-width : 768px) {
+	.x2Menu {
+		width: 420px !important;
+	}
+}
+
+.x3Menu {
+	
+}
+@media ( min-width : 768px) {
+	.x3Menu {
+		width: 630px !important;
+	}
+}
+
+.menuDiv {
+	width: 200px; 
+	padding: 0px 0px 4px 0px !important;
+	overflow-x: hidden;	
+	overflow-y: auto;	<!-- VE-195 S-E -->
+	background-color: #2A393F !important;
+	margin: 0px 6px 6px 0px;
+}
+
+.menuDiv a {
+	color: #DFE6E9 !important;
+}
+
+.menuDiv a:hover {
+	color: #FFFFFF !important;
+}
+
+.menuDiv ul {
+	padding-left:20px;
+}
+.menuDiv i {
+	margin-right:10px;
+}
+.menuSubLbl {
+	width: 100%;
+	color: white;
+	font-size: 11.5px;
+	margin-bottom: 5px;
+	background-color: #25343a !important;
+	padding: 2px 10px;
+	
+}
+</style>
+<section class="sidebar" style="height: auto;">
+	
+	<ul class="sidebar-menu">
+			
+	<!-- VE-11022 S -->
+	  
+	<!-- VE-37192 S  -->
+			
+			   
+			<li class="treeview"><a href="#" onclick="openScreen(&quot;Dashboard&quot;,&quot;eRetailDefault&quot;,&quot;fa fa-fw fa-dashboard&quot;); return false;"> <i class="fa fa-dashboard"></i></a></li>
+			
+			<!-- VE-37192 E  -->
+	
+		<li class="treeview"><a href="#"> <i class="fa fa-indent"></i> <span class="x3Menu">Master</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu">
+			
+			
+               
+               <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Trading Partners</label>
+	                <ul>
+	               		                
+
+		                <li><a href="#" onclick="openScreen(&quot;Vendor Master&quot;, &quot;showVendorEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Vendor Master</a></li> 
+		             
+	                 
+		                
+		             
+		             
+		             
+	                    
+	                     
+						<li><a href="#" onclick="openScreen(&quot;Customer Master&quot;, &quot;customerEnqDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Customer Master</a></li>	                    
+						 
+						
+							
+						 <!-- VE-195 S -->  
+						
+		                <li><a href="#" onclick="openScreen(&quot;Transporter Master&quot;, &quot;displayTransporterEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Transporter Master</a></li> 
+		             
+		             
+		                
+	                    
+	                 
+	                    
+		             
+		             
+		           
+						
+						<!-- VE-195 E -->
+						
+						 
+
+	                </ul>
+            	</div>            	
+               
+               
+                
+			
+			
+<!-- VE-11022 E -->
+              <div class="col-xs-6 menuDiv" style=" height:171px;">	                
+	                <label class="menuSubLbl">SKU Management</label> <!-- VE-195 S-E -->
+	                <ul>
+                 
+                 
+                  <!-- Bug 22692 End -->
+                   
+                   <li><a href="#" onclick="openScreen(&quot;SKU Master&quot;, &quot;skuEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Master</a></li>
+                   
+                     
+					
+				  
+                    
+					
+					 
+	                   
+							 <li><a href="#" onclick="openScreen(&quot;SKU Company Link&quot;, &quot;skuCompLinkDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Company Link</a></li>
+					
+					
+					
+							 <li><a href="#" onclick="openScreen(&quot;SKU Barcode&quot;, &quot;skuBarCodeBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Barcode</a></li>
+					
+					
+					<!-- VE-195 S -->
+					
+							 <li><a href="#" onclick="openScreen(&quot;Manage SKU Group &quot;, &quot;skuGroupBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage SKU Group </a></li>
+					
+					
+					 <!-- VE-615 S -->
+					 
+					<!-- VE-615 E -->
+					<!-- VE-617 S -->
+					
+					<!-- VE-617 E -->
+					<!-- VE 195 E -->
+					 
+							 <li><a href="#" onclick="openScreen(&quot;Vendor SKU Catalog&quot;, &quot;skuvendorBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Vendor SKU Catalog</a></li>
+										
+					<!-- VE-1517 S -->
+					 
+						
+							 <li><a href="#" onclick="openScreen(&quot;Cost Price Master&quot;, &quot;costPriceManageBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Cost Price Master</a></li>
+						 
+					 
+					<!-- VE-1517 E -->
+					<!-- VE-1526 S -->
+					
+						
+					 
+					
+						<li>
+							<a href="#" onclick="openScreen(&quot;Vendor SKU Loc Catalog&quot;, &quot;vendorSkuLocationPriceBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Vendor SKU Loc Catalog
+							</a>
+						</li>
+					
+<!-- VE-11022 S  -->
+					
+						<li>
+							<a href="#" onclick="openScreen(&quot;ARS SKU-Location Link&quot;, &quot;arsSkuLocationLinkDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>ARS SKU-Location Link
+							</a>
+						</li>
+				 	
+				 	
+						<li>
+							<a href="#" onclick="openScreen(&quot;Repack Conversion Factor&quot;, &quot;repackConversionFactor&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Repack Conversion Factor
+							</a>
+						</li>
+				 	
+<!-- VE-11022 E -->
+                 </ul>
+               </div>
+               
+            	<!-- bug-28945 start -->
+            		
+            	
+            	<!-- bug-28945 end -->
+            	<!-- Bug-28373 start -->
+            	 
+					
+            		<div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">POS Setup</label> <!-- VE-195 S-E -->
+	                <ul>	                
+                
+                
+				   <!-- bug-29269 start -->
+	                 
+	                  <li><a href="#" onclick="openScreen(&quot;Manage Sales Promotion&quot;, &quot;salesPromotionEnquiryActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Sales Promotion</a></li>
+	                
+	                <!-- bug-29269 end -->
+	                <!-- Bug#27433 starts--Coupon Management --> <!-- VE-443 S-->			       				
+												
+								 <li><a href="#" onclick="openScreen(&quot;Manage Coupons&quot;, &quot;couponEnquiryAction&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Coupons</a></li>
+										
+			        <!-- Bug#27433 ends--Coupon Management -->   <!-- VE-443 E-->
+			<!-- VE-4560 S -->
+				<!-- VE-4876 S -->
+			         	
+		                <li><a href="#" onclick="openScreen(&quot;Coupon Mapping enquiry&quot;, &quot;displayCouponImport&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Coupon Mapping enquiry</a></li> 
+		              
+				<!-- VE-4876 E -->
+			<!-- VE-4560 E -->
+				<!-- VE-195 S -->
+			<!--	
+				
+			            <li><a href="#" onclick='openScreen("Manage Coupons", "couponEnquiryAction","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>Manage Coupons</a></li>
+			        
+			  	
+				
+			            <li><a href="#" onclick='openScreen("Manage CLP promotions", "clpPromotionEnquiryAction","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>Manage CLP promotions</a></li>
+			         
+			        
+			        
+			            <li><a href="#" onclick='openScreen("Manage CLP Customer", "clpCustomerEnquiryAction","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>Manage CLP Customer</a></li>
+			         
+			        
+			        
+			            <li><a href="#" onclick='openScreen("CLP Common Exclusion", "clpExclusionMaint","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>CLP Common Exclusion</a></li>
+			         
+				
+				-->
+				<!-- VE-195 E -->
+			          
+			          <!-- VE-11246 start -->
+	                 
+	                  <li><a href="#" onclick="openScreen(&quot;Manage Voucher Condition&quot;, &quot;voucherEnquiryActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Voucher Condition</a></li>
+	                
+	                
+	                
+	                  <li><a href="#" onclick="openScreen(&quot;Generate Vouchers&quot;, &quot;voucherGenerationActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Generate Vouchers</a></li>
+	                
+	                <!-- VE-11246 end -->  			         
+			       
+                  </ul>
+               </div>
+            	
+            	 <!-- Bug-28373 end -->
+            	<!-- Bug-27521 start -->
+            	 
+				
+            	<div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Organization Management	</label>
+	                <ul>	
+<!-- VE-491 S-->                
+                
+<!-- VE-491 E-->
+                  
+			       
+			       	
+				   
+				   
+				    
+								 <li><a href="#" onclick="openScreen(&quot;Manage Store Group &quot;, &quot;storeGroupBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Store Group </a></li>
+				   			   
+                 
+                  </ul>
+               </div>
+               
+			   <!-- Bug-27521 end -->
+            	
+            	<!-- bug- 29549 S-E --><!-- <!-- Bug-27565 start 
+            	<li>
+	                <a href="#"><i class="fa fa-gg-circle"></i>General Setup<i class="fa fa-caret-left pull-right"></i></a>
+	                <ul class="treeview-menu">
+	                     
+	                </ul>
+            	</li>
+            	Bug-27565 end -->
+            	
+            	<!-- bug-28070 start -->
+          
+            	<!-- bug-28070 end -->
+            	
+					
+              <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Miscellaneous</label>
+	                <ul>	                
+               <!--  bug-28370 Start -->
+                 
+	                <li><a href="#" onclick="openScreen(&quot;Other Masters&quot;, &quot;displayOtherMastersBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Other Masters</a></li> <!-- Ve-195 S-E -->
+	                
+	                <!-- VE-195 S -->
+	                
+	                  <li><a href="#" onclick="openScreen(&quot;Pricing Event&quot;, &quot;pricingSchemeEnquiryActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Pricing Event</a></li>
+	                
+	            <!-- VE-195 E -->
+	                 
+			         
+			        
+			        <!--  bug-28370 end -->  
+			       
+			       
+			        
+                 	<!-- VE-619 S -->
+		                
+		                  <li><a href="#" onclick="openScreen(&quot;Tally Configuration&quot;, &quot;tallyInterfaceConfiguration&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Tally Configuration</a></li>
+		                
+		            <!-- VE-619 E -->
+					 <!-- VE-701 S -->
+			       
+	                  <li><a href="#" onclick="openScreen(&quot;Price Zone Master&quot;, &quot;priceZoneActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Price Zone Master</a></li>
+	                
+			        <!-- VE-701 E -->
+					  <!-- VE-932 S -->
+		            
+
+		                <li><a href="#" onclick="openScreen(&quot;External Apps&quot;, &quot;ExtAppsEnquiry&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>External Apps</a></li> 
+						
+						<!-- VE-932 E -->
+						
+					<!-- VE-10001 S -->
+								
+								<!-- VE-10001 E -->
+								
+								<li><a href="#" onclick="openScreen(&quot;Order Refund&quot;, &quot;displayRefundOrder&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Order Refund</a></li>
+								
+								<!-- VE-45701 Start -->
+								
+									<li><a href="#" onclick="openScreen(&quot;Sales Representative&quot;, &quot;POSSalesRepAction?isSales=1&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+											<i class="fa fa-arrow-circle-right"></i>Sales Representative
+									</a></li>
+								
+								<!-- VE-45701 End -->
+
+							</ul>
+               </div>
+               
+            	<div id="Master"></div>
+            	</div>
+            	</li>	
+	
+			
+		
+		
+		
+		     
+		<!-- Bug ID[VE-3252] Start -->
+		
+			
+<li class="treeview"><a href="#"> <i class="fa fa-shopping-cart"></i> <span class="x3Menu">Procurement</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu">
+						
+               
+              <div class="col-xs-3 menuDiv">	                
+	                <label class="menuSubLbl">PO Create/Edit</label>
+	                <ul>
+                 
+                 
+                  <li><a href="#" onclick="openScreen(&quot;Purchase Order&quot;,&quot;purchaseOrderBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Single Location</a></li>
+                  
+                  <!-- VE-382 S -->
+					
+						<li><a href="#" onclick="openScreen(&quot;Multiple Location&quot;,&quot;multiLocPurchaseOrderBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Multiple Location</a></li>
+					
+					<!-- VE-382 E -->
+                  
+                   <li><a href="#" onclick="openScreen(&quot;From Back Orders&quot;,&quot;showPoBackOrderBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>From Back Orders</a></li>
+                   
+                   
+				<!-- VE-9689 S -->
+				
+
+					<li><a href="#" onclick="openScreen(&quot;From Back Order New&quot;,&quot;showPoBackOrderBSV2&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+							<i class="fa fa-arrow-circle-right"></i>From Back Order New
+					</a></li>
+
+				
+				<!-- VE-9689 E -->
+					
+                 </ul>
+               </div>
+               
+               
+               
+               
+               
+				
+              
+               <div class="col-xs-3 menuDiv">	                
+	          <!--      <label class="menuSubLbl"></label>   --> 
+	                <ul>
+	               		               
+	                 
+					 
+		                <li><a href="#" onclick="openScreen(&quot;PO Enquiry&quot;, &quot;poEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>PO Enquiry</a></li> 
+		              
+					  
+		             
+		                <li><a href="#" onclick="openScreen(&quot;PO Revision&quot;, &quot;poRevisionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>PO Revision</a></li> 
+		             
+		             
+		                
+	                    <li><a href="#" onclick="openScreen(&quot;Manage ASN&quot;, &quot;showASNBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage ASN</a></li>
+	                     
+	                    
+	                    <!-- VE-53 S-E -->
+						<!-- <li><a href="#"
+							onclick='openScreen("Manage Vendor Payments", "vendorPayMentExSchMaintDisplayBS","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>Vendor Payments (AP)</a></li>	                    
+							 -->
+						 
+	                 
+	                 <li><a href="#" onclick="openScreen(&quot;Vendor Promotions&quot;, &quot;displayVendorPromoEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Vendor Promotions</a></li>
+	                 
+	                 
+	                </ul>
+	               
+	                
+	               
+							
+	                 
+	                
+            	</div>            	
+               
+              <!-- VE-81 Starts -->
+              <!-- BUG#VE-4424:[START] -->
+              
+				<div class="col-xs-3 menuDiv">	                
+	                <label class="menuSubLbl">Setup</label>
+	                <ul>
+                     
+						<li><a href="#" onclick="openScreen(&quot;Purchase Charge Masters&quot;, &quot;purchargemasterBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Purchase Charge Masters</a></li>
+					 
+					 
+		                <li><a href="#" onclick="openScreen(&quot;Category Buyers&quot;, &quot;categoryBuyerBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Category Buyers</a></li> 
+		             
+		             
+		             <!-- VE-81 Ends -->
+                    </ul> 
+               	</div>
+               	
+               	<!-- BUG#VE-4424:[END] -->
+               	<!-- VE-11022 S --><!-- VE-16506 S -->
+                <!-- VE-16506 E -->
+                	<div class="col-xs-3 menuDiv">	                
+		                <label class="menuSubLbl">ARS</label>
+		                <ul>
+		                <!-- VE-16506 S -->		
+		                 
+							<li>
+								<a href="#" onclick="openScreen(&quot;ARS SKU-Location Link&quot;, &quot;arsSkuLocationLinkDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+									<i class="fa fa-arrow-circle-right"></i>ARS SKU-Location Link
+								</a>
+							</li>
+					 		
+					 		<!-- VE-16506 E -->
+						  
+                    		 <li><a href="#" onclick="openScreen(&quot;ARS Rules&quot;, &quot;arsRulesDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>ARS Rules</a></li>
+                     	   
+                     	   
+                    		 <li><a href="#" onclick="openScreen(&quot;ARS Execution Log&quot;, &quot;arsExecLogDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>ARS Execution Log</a></li>
+                     	   
+						 </ul> 
+                	</div>
+                
+              <!-- VE-11022 E -->
+              
+              
+             <div id="Procurement"></div>
+			</div>
+		</li>
+		 
+		
+		
+	
+		<li class="treeview active"><a href="#"> <i class="fa fa-shopping-bag"></i> <span class="x3Menu">Sales</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu menu-open" style="display: block;">
+			
+			
+              
+               <div class="col-xs-6 menuDiv">	                
+	          <!--        <label class="menuSubLbl"></label> -->
+	                <ul>
+	               		               
+
+		                <li><a href="#" onclick="openScreen(&quot;Manage Channels&quot;, &quot;displayChannelEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Channels</a></li> 
+		             
+	                 
+					 
+		                <li><a href="#" onclick="openScreen(&quot;SKU Channel Listing&quot;, &quot;displaySkuChannelLinkBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Channel Listing</a></li> 
+		              
+		         
+
+						
+	                    <li><a href="#" onclick="openScreen(&quot;OMS Rules&quot;, &quot;displayOMSBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>OMS Rules</a></li>
+	                    
+						</ul>
+            	</div>            	
+               
+               <div class="col-xs-6 menuDiv">	                
+	          <!--        <label class="menuSubLbl"></label> -->
+	                <ul>
+	                   <!-- VE-67393 S -->
+	                   
+		                <li><a href="#" onclick="openScreen(&quot;Master&nbsp;Order&nbsp;Enquiry&quot;, &quot;masterOrderEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Master&nbsp;Order&nbsp;Enquiry</a></li> 
+		             
+		             	<!-- VE-67393 E -->
+
+		             
+		                <li><a href="#" onclick="openScreen(&quot;Order Enquiry&quot;, &quot;orderEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Order Enquiry</a></li> 
+		             
+		             
+		               
+
+							
+								<li><a href="#" onclick="openScreen(&quot;Manage Kitting Order&quot;, &quot;orderEnquiryKit?dateflag=1&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Kitting Order</a></li>
+							
+
+						
+	                    
+						<li><a href="#" onclick="openScreen(&quot;Global Order Search&quot;, &quot;GlobalOrderSearchDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Global Order Search</a></li>	                    
+							 
+						<!-- VE-1576 S -->	 
+						 
+						<!-- VE-1576 E -->
+							
+	                </ul>
+            	</div>            	
+               
+               
+              
+              <div class="col-xs-6 menuDiv">
+              
+              	
+	                <label class="menuSubLbl">Payment Recon</label>
+	                <ul>
+                 
+                 
+                   <li><a href="#" onclick="openScreen(&quot;COD Reconciliation&quot;, &quot;codReconcolidationDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>COD Reconciliation</a></li>
+                             
+                 <!-- BUG ID VE-490 starts -->
+                    
+				<!-- BUG ID VE-490 Ends -->   
+				
+				
+					<li><a href="#" onclick="openScreen('SKU Moderation','skuModerationSearch','fa fa-arrow-circle-right');"><i class="fa fa-arrow-circle-right"></i>SKU Moderation</a></li> <!-- VE-59627 S,E -->
+			                 
+					
+                 </ul>
+                 
+               </div>
+               	<div id="Sales"></div>
+               
+               
+               
+              
+              
+              
+             
+			</div>
+		</li>
+			
+		
+		<li class="treeview"><a href="#"> <i class="fa fa-cubes"></i> <span class="x3Menu">WMS</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu">
+			
+			
+               
+               <div class="col-xs-6 menuDiv" style=" height:171px;">	                
+	                <label class="menuSubLbl">Setup</label>
+	                <ul>
+	               
+		                <li><a href="#" onclick="openScreen(&quot;Zone&quot;, &quot;zoneMasterBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Zone</a></li> 
+		             
+		              
+		                <li><a href="#" onclick="openScreen(&quot;Picker Zone Preference&quot;, &quot;pickerZonePrefernceBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Picker Zone Preference</a></li> 
+		             
+	                 
+		                <li><a href="#" onclick="openScreen(&quot;Bin Enquiry&quot;, &quot;binMasterBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Bin Enquiry</a></li> 
+		              
+		             
+		                <li><a href="#" onclick="openScreen(&quot;Bin Create/Edit&quot;, &quot;binCreateEditBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Bin Create/Edit</a></li> 
+		             
+		             <!-- Bug  22665 Start -->
+		          <!-- VE-53 S-E -->      <!-- 
+	                    <li><a href="#" onclick='openScreen("PutAway Rule Enquiry", "putAwayRuleEnquiryDisplayBS","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>PutAway Rule Enquiry</a></li>
+	                     -->
+	                    <!-- Bug  22665 End -->
+	                     
+						<li><a href="#" onclick="openScreen(&quot;Lottable Validation&quot;,&quot;LottableValidationActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Lottable Validation</a></li>	                    
+						 
+						
+							<li><a href="#" onclick="openScreen(&quot;Receipt Validation&quot;,&quot;ReceiptValidationActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;);"><i class="fa fa-arrow-circle-right"></i>Receipt Validation</a></li>
+						
+						<!-- Bug# 23623 Start -->
+						
+							<li><a href="#" onclick="openScreen(&quot;SKU Label Print&quot;,&quot;skuBarcodePrintDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;);"><i class="fa fa-arrow-circle-right"></i>SKU Label Print</a></li>
+						
+						<!-- Bug# 23623 End -->	
+						
+						<!-- VE-254 start -->
+						
+							<li><a href="#" onclick="openScreen(&quot;Manage PutAway Rule&quot;,&quot;putAwayRuleEnquiryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;);"><i class="fa fa-arrow-circle-right"></i>Manage PutAway Rule</a></li>
+						
+						<!-- VE-254 end -->
+					  <!-- VE-979 start -->
+					  
+						<li><a href="#" onclick="openScreen(&quot;Manage Allocation Strategies&quot;,&quot;allocationStrategyEnquiry&quot;,&quot;fa fa-arrow-circle-right&quot;);"><i class="fa fa-arrow-circle-right"></i>Manage Allocation Strategies</a></li>
+					  
+		              <!-- VE-979 end -->
+		              
+		             
+		                <li><a href="#" onclick="openScreen(&quot;Manage Cycle Count Wave&quot;, &quot;cycleCountWaveEnquiry&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Cycle Count Wave</a></li> 
+		             
+		              
+	                </ul>
+            	</div>            	
+               
+               
+               
+					<div class="col-xs-6 menuDiv" style="height: 171px">	                
+	                <label class="menuSubLbl">Order Processing</label>
+	                <ul>
+                     <!-- BugId 24231 Starts -->
+                     
+					 
+					 
+					<!-- BugId 24231 Starts -->
+					<!-- Bug 23625 Start -->
+					<!--  
+      					<li><a href="#"
+								onClick='openScreen("Delivery Picking","outboundDelBS","fa fa-fw  fa-angle-right"); return false;'><i class="fa  fa-angle-right"></i>Delivery Picking</a></li>		 	
+      					
+						<li><a href="#"
+								onClick='openScreen("Delivery Picking By Scan","outboundPickingByScanBS","fa fa-fw  fa-angle-right"); return false;'><i class="fa  fa-angle-right"></i>Delivery Picking By Scan</a></li>	
+					
+                     -->
+					<!-- BugId 23614 ends -->	
+                     <!-- Bug 23188 Start -->
+                	 
+                     <li><a href="#" onclick="openScreen(&quot;Manage Manifest&quot;, &quot;manageManifestBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Manifest</a></li>
+                 	 
+                  <!-- Bug 23188 End -->
+                  	<!-- Bug 28234 Start -->
+					
+						<li><a href="#" onclick="openScreen('Delivery Shipping','outbShippingBS', 'fa fa-arrow-circle-right');">
+							<i class="fa fa-arrow-circle-right"></i>Delivery Shipping</a>
+						</li>
+					
+					<!-- Bug 28234 End -->
+                    
+                    <li><a href="#" onclick="openScreen(&quot;Bulk Order Update&quot;, &quot;bulkOrderShipImportDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Bulk Order Update</a></li>
+                    
+                   <!--  bug-28810 start -->
+                    
+                    <li><a href="#" onclick="openScreen(&quot;Manage Picklist&quot;, &quot;skuWisePickListDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Picklist</a></li>
+                    
+                      <!-- VE-83397 S-E -->
+                    <li><a href="#" onclick="openScreen(&quot;Manage Picking&quot;, &quot;skuWisePickingDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Picking</a></li>
+                    
+                    <!--  bug-28810 end -->
+                   		
+                   
+                   <li><a href="#" onclick="openScreen(&quot;Delivery Split&quot;, &quot;outboundSplitDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Delivery Split</a></li> <!-- VE-195 S-E -->
+                   
+                   <!-- VE-10454 S -->
+					
+						<li>
+							<a href="#" onclick="openScreen(&quot;Shipment Handover&quot;, &quot;shipmentHandoverDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Shipment Handover
+							</a>
+						</li>
+					
+					<!-- VE-10454 E -->
+					<!-- VE-34114 S -->
+					
+						<li>
+							<a href="#" onclick="openScreen(&quot;Order Acknowledgement&quot;, &quot;orderRejectionDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Order Acknowledgement
+							</a>
+						</li>
+					
+					<!-- VE-34114 E -->
+					<!-- VE-43283 S -->
+					
+						<li>
+							<a href="#" onclick="openScreen(&quot;Consolidate EWB&quot;, &quot;consolidateEwbBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Consolidate EWB
+							</a>
+						</li>
+					
+					<!-- VE-43283 E -->
+					
+						<li>
+							<a href="#" onclick="openScreen(&quot;Sort To Box&quot;, &quot;displaySortToBoxBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Sort To Box
+							</a>
+						</li>
+					
+					  
+					
+					
+						<li><a href="#" onclick="openScreen(&quot;Consolidate B2B Invoice&quot;,
+				 			&quot;consolidateB2BInvoiceBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Consolidate B2B Invoice
+						</a></li>
+					
+					
+                    </ul> 
+                </div>
+              
+        <!-- VE-1597 S-->  <!-- VE-8875 Starts -->      
+               <!-- VE-7873 -->
+              <div class="col-xs-6 menuDiv " style=" height:171px;">	      <!-- VE-195 S-E -->           
+	                <label class="menuSubLbl">Inventory</label>
+	                <ul>	                
+                
+                   	
+                     
+			            <li><a href="#" onclick="openScreen(&quot;Inventory View&quot;, &quot;inventoryViewBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory View</a></li>
+			         
+			        
+		            
+			            <li><a href="#" onclick="openScreen(&quot;Inventory Move History&quot;, &quot;inventoryMoveHistoryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory Move History</a></li>
+			         
+			       <!-- Bug# 24069 starts -->
+			       <!-- 28652 Starts -->
+			       
+						
+							<li><a href="#" onclick="openScreen(&quot;Inventory Move&quot;, &quot;inventoryMoveBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory Move</a></li>
+						
+				   
+				   <!-- 28652 Ends -->
+			        
+			            <li><a href="#" onclick="openScreen(&quot;Inventory Move By Scan&quot;, &quot;inventoryMoveScanBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory Move By Scan</a></li>
+			        
+			        
+			        <!-- VE-195 S -->
+			        
+			         
+			         	
+			            
+			            	<li><a href="#" onclick="openScreen(&quot;Cycle Count&quot;, &quot;cycleCountDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Cycle Count</a></li>
+			            
+			        
+			        
+							<li><a href="#" onclick="openScreen(&quot;Cycle Count Task Enquiry&quot;, &quot;waveTaskEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Cycle Count Task Enquiry</a></li>
+					
+			        <!-- VE-195 E --> 
+			        
+					<!-- VE-1576 S -->
+                <!-- VE-10793  S-->
+                     
+			            <li><a href="#" onclick="openScreen(&quot;BIN Audit&quot;, &quot;binAuditDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>BIN Audit</a></li>
+			        
+			        <!-- VE-10793  E-->
+			       			        
+			        <!--  VE-1620 S -->
+			        
+			            <li><a href="#" onclick="openScreen(&quot;Bulk update Lottables&quot;, &quot;bulkLotTransMaintDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Bulk update Lottables</a></li>
+			        
+			        <!--  VE-1620 E -->
+			        
+			      <!--  VE-1608 S-E -->  
+			   <!--       
+			            <li><a href="#" onclick='openScreen("SKU Lot Transfer Enquiry", "lotTransferEnquiryDisplay","fa fa-arrow-circle-right"); return false;'><i class="fa fa-arrow-circle-right"></i>SKU Lot Transfer Enquiry</a></li>
+			         -->  
+			        
+			        
+			            <li><a href="#" onclick="openScreen(&quot;Excess Inventory&quot;, &quot;displayAccessInventoryAudit&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Excess Inventory</a></li>
+			        
+			       
+			       <!-- VE-1576 E -->
+			        
+			        <!-- VE-122 S -->
+			        <!-- VE-195 S --> 
+					<!-- VE-8656 S -->
+			         
+					<!-- VE-8656 E--> 
+					<!-- VE-195 E--> 
+			        <!-- VE-122 E -->
+	    <!-- VE-1597 E-->       	   
+	           	    
+			            <li><a href="#" onclick="openScreen(&quot;Manage Stock Adjustment&quot;, &quot;adjustmentDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Stock Adjustment</a></li>
+			        
+	           	   
+							 <li><a href="#" onclick="openScreen(&quot;OutBound GatePass&quot;, &quot;wmsOutBoundGatePassDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>OutBound GatePass</a></li>
+					
+	           	    
+	           	   
+	           	   
+		            
+			            <li><a href="#" onclick="openScreen(&quot;Manage Outbound Memo&quot;, &quot;tempGoodsIssueFormDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Outbound Memo</a></li>
+			          
+	           	   
+	           	   
+	           	   
+                   <li><a href="#" onclick="openScreen(&quot;SKU Transaction History&quot;, &quot;TransactionHistoryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Transaction History</a></li>
+                  
+                  <!-- Bug 1608 Start -->
+                   
+                   <li><a href="#" onclick="openScreen(&quot;Manage SKU Lot Transfer&quot;, &quot;lotTransferEnquiryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage SKU Lot Transfer</a></li>
+                  
+				<!-- Bug 1608 End -->
+					<!-- Bug 1648 Start
+								<!-- VE-8875-V2 Starts -->
+					 
+						<li><a href="#" onclick="openScreen(&quot;RePack Enquiry&quot;, &quot;rePackEnquiryDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage RePack</a></li>
+					
+								<!-- VE-8875-V2 Ends -->
+					 
+			            <li><a href="#" onclick="openScreen(&quot;SKU Lot Transfer&quot;, &quot;lotTransMaintDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Lot Transfer Create/Edit</a></li>
+			        
+                 <!-- Bug 1648 Ends -->
+                
+									<li><a href="#" onclick="openScreen(&quot;Manage Inventory Reservation&quot;, &quot;invReserveEnqDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i> Manage Inventory Reservation</a></li>
+								
+                
+                 
+										<li><a href="#" onclick="openScreen(&quot;Inventory Move By Task&quot;, &quot;inventoryMoveTaskDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory Move By Task</a></li>
+									
+					<!--  VE-7873 - S -->
+						
+					<!--  VE-7873 - E -->
+					<!-- VE-42335 Start -->
+					
+							<li><a href="#" onclick="openScreen(&quot;FnV Repack &quot;, &quot;fnvRepackEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>FnV Repack </a></li>
+						
+					<!-- VE-42335 End -->
+                  </ul>
+               </div>
+              
+               
+               
+               
+               
+               
+              
+              
+         <!-- VE-1650 S -->     
+              
+			   <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Logistics</label>
+	                <ul>
+	                 
+	                 <!--  25725 Start -->
+	                 <li><a href="#" onclick="openScreen(&quot;Manage AWB&quot;, &quot;awbSearchEnquiryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage AWB</a></li>
+	                 <!--  25725 End-->
+	                 
+	                 
+	                  <li><a href="#" onclick="openScreen(&quot;Transporter Preference&quot;, &quot;transPreferenceBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Transporter Preference</a></li>
+	                 
+	                 <!-- bug-24754 Start -->
+	                  
+       			     <!-- bug-24754 end -->
+       			      
+	                   <li><a href="#" onclick="openScreen(&quot;Manage NDR&quot;, &quot;NDREnquiryAction&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage NDR</a></li>
+       			     
+	                 </ul>
+                 </div>
+              
+         <!-- VE-1650 E -->     
+              
+             <div class="col-xs-6 menuDiv " style=" height:140px;">	                
+	                <label class="menuSubLbl">Inbound</label>
+	                <ul>
+                 <!-- Bug 22692 Start -->
+                 
+                  <!-- Bug 22692 End -->
+                   
+                   <li><a href="#" onclick="openScreen(&quot;Inbound Enquiry&quot;, &quot;inboundEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inbound Enquiry</a></li>
+                   
+                     <!--27997 S-->
+					
+					<!-- BUG VE-384 Starts -->
+					
+						<li><a href="#" onclick="openScreen(&quot;Inbound RealTime&quot;,&quot;commonInboundMaintenanceDisplayBS.action&quot;);"><i class="fa fa-arrow-circle-right"></i>Inbound RealTime</a></li>
+					
+					<!-- BUG VE-384 Ends -->
+				  <!--27997 E-->
+                  <!-- Bug# 23689 Start -->
+                   
+							 <li><a href="#" onclick="openScreen(&quot;Inbound QC&quot;, &quot;showInboundQcMaintenanceDataBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inbound QC</a></li>
+					
+					<!-- Bug# 23689 End -->	
+					<!-- bug-VE-53 start -->
+					 
+					
+					<!-- VE-195 S -->
+					
+							 <li><a href="#" onclick="openScreen(&quot;STO Inbound&quot;, &quot;stoInbDisplay.action&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>STO Inbound</a></li>
+					
+					<!-- VE-348 S -->
+					
+							 <li><a href="#" onclick="openScreen(&quot;Link USN IMEI&quot;, &quot;displayLinkUsnIMEI.action&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Link USN IMEI</a></li>
+					
+					<!-- VE-348 E -->
+					
+					
+							 <li><a href="#" onclick="openScreen(&quot;Return Inbound Create/Edit&quot;, &quot;retInbCreateDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Return Inbound Create/Edit</a></li>
+					
+					
+								
+									<li><a href="#" onclick="openScreen(&quot;Manage MP inbound Plan&quot;, &quot;displayInboundShipmentPlanEnqBS?inboundType=1&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage MP inbound Plan</a></li>
+								
+								<!-- VE-42335 Start -->
+							 
+	                		 <li><a href="#" onclick="openScreen(&quot;FnV QC Enquiry&quot;, &quot;fnvQcEnquiryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>FnV QC Enquiry</a></li>
+	                		 
+								<!-- VE-42335 Ends -->
+								<!-- VE-195 E -->
+							 
+	                		 	<li><a href="#" onclick="openScreen(&quot;FNV Inbound&quot;, &quot;fnvInboundDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>FNV Inbound</a></li>
+	                		 
+					<!-- bug-VE-53 end -->
+					 <!-- Bug 26845 Start -->
+                   <!-- 
+                   <li><a href="#" onclick='openScreen("PutAway Enquiry", "putAwayEnquiryActionBS","fa fa-fw fa-angle-right"); return false;'><i class="fa fa-angle-right"></i>PutAway Enquiry</a></li>
+                    -->
+                 </ul>
+               </div>
+               
+                 
+              
+              
+              
+              
+               <div class="col-xs-6 menuDiv" style=" height:140px;">
+               		
+	                <label class="menuSubLbl">Miscellaneous</label>
+	                <ul>
+	                	
+							<li><a href="#" onclick="openScreen(&quot;PutAway Enquiry&quot;,&quot;putAwayEnquiryActionBS?menuDisplay=true&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>PutAway Enquiry</a></li> <!-- VE-195 S-E -->
+						
+						
+						
+							<li><a href="#" onclick="openScreen(&quot;Sku Grading&quot;,&quot;displayGrading?menuDisplay=true&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Sku Grading</a></li> 
+						
+						
+						
+							<li><a href="#" onclick="openScreen(&quot;Discrepancy Enquiry&quot;,&quot;displayDiscrepancyEnquiry?menuDisplay=true&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Discrepancy Enquiry</a></li>
+						
+						
+						
+					   
+		                  <li><a href="#" onclick="openScreen(&quot;MP Inventory Log&quot;, &quot;displayMPInventoryLog&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>MP Inventory Log</a></li>
+					   
+					   
+						<!-- Bug VE-5942 Start -->
+								
+									<li><a href="#" onclick="openScreen(&quot;LPN Enquiry&quot;, &quot;lpnEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+											<i class="fa fa-arrow-circle-right"></i>LPN Enquiry
+									</a></li>
+								
+						<!-- Bug VE-5942 End -->
+						<!-- VE-195 S -->
+						
+		                  <li><a href="#" onclick="openScreen(&quot;Transhipment Old&quot;, &quot;displayCrossDoc&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Transhipment Old</a></li> <!--VE-49633 S-E-->
+					   
+					   <!-- VE 195 E -->
+					   
+					   
+		                  <li><a href="#" onclick="openScreen(&quot;Transhipment&quot;, &quot;displayTranshipment&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Transhipment</a></li>
+					   
+					   
+               			<!-- VE-11290 S -->
+               			
+							<li>
+								<a href="#" onclick="openScreen(&quot;QC Params Mapping&quot;, &quot;showQCParamMapping&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+									<i class="fa fa-arrow-circle-right"></i>QC Params Mapping
+								</a>
+							</li>
+						
+						<!-- VE-11290 E -->
+						<!-- VE-98894-S -->
+						
+							<li><a href="#" onclick="openScreen(&quot;Q2C Route Details&quot;, &quot;routeEnquiryActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Q2C Route Details</a></li>
+						
+						<!-- VE-98894-E -->
+						</ul>
+                	
+				</div>
+               	<div id="WMS"></div>
+			</div>
+		</li>
+		 
+		
+			
+		<li class="treeview"><a href="#"> <i class="fa fa-exchange"></i> <span class="x2Menu">Returns &amp; Transfers</span></a>
+			<div class="treeview-menu container-fluid col-container x2Menu">
+			
+			
+               
+             <div class="col-xs-6 menuDiv">	      
+              <label class="menuSubLbl">Returns</label>          
+	         <!--         <label class="menuSubLbl"></label> -->
+	                <ul>
+	               		               
+
+		                <li><a href="#" onclick="openScreen(&quot;RTV Enquiry&quot;, &quot;vendorReturnEnquiryActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>RTV Enquiry</a></li> 
+		             
+	                 
+					
+		                <li><a href="#" onclick="openScreen(&quot;Vendor Return Create/Edit&quot;, &quot;vendorReturnsDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Vendor Return Create/Edit</a></li> 
+		              
+					  
+		              
+		                <li><a href="#" onclick="openScreen(&quot;Return Enquiry&quot;, &quot;customerReturnEnquiryDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Return Enquiry</a></li> 
+		             
+		             
+		               
+	                    <li><a href="#" onclick="openScreen(&quot;Return Create/Edit&quot;,&quot;customerReturnDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+					<i class="fa fa-arrow-circle-right"></i>Return Create/Edit</a></li>
+	                     
+	                <!--VE-69839 S-->
+					
+						<li><a href="#" onclick="returnDialogClick()"> <i class="fa fa-arrow-circle-right"></i>Return OTC(Flipkart)</a></li>
+						<li><a href="#" onclick="openNewReturnOTCDialog()"> <i class="fa fa-arrow-circle-right"></i>Return OTC(Flipkart) New</a></li>
+					
+					<!-- VE-69839 E-->
+
+					<!-- VE-278 start -->
+					
+						<li><a href="#" onclick="openScreen(&quot;Global Returns Search&quot;,&quot;globalRetDispalyBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+									<i class="fa fa-arrow-circle-right"></i>Global Returns Search
+							</a></li>
+					
+			    
+
+						
+							<li><a href="#" onclick="openScreen(&quot;Return W/o Order &quot;,&quot;custRetWithOutDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+									<i class="fa fa-arrow-circle-right"></i>Return W/o Order 
+							</a></li>
+						
+
+					</ul>
+	<!-- VE-278 end -->
+            	</div>                  	
+               
+               
+               
+               
+					 
+              <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Transfers</label>
+	                <ul>
+                
+                  <div class="col-xs-6 menuDiv">	                
+	                
+	               		              
+
+		                <li><a href="#" onclick="openScreen(&quot;STO Order Enquiry&quot;, &quot;stockTransferEnquiryActionBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>STO Order Enquiry</a></li> 
+		             
+	                 
+					
+		                <li><a href="#" onclick="openScreen(&quot;STO Order Create/Edit&quot;, &quot;stockOrderMaintDisplayBS?addNewFlag=true&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>STO Order Create/Edit</a></li> 
+		              
+					  
+					 <!-- VE-10701 S-->
+									
+					<!-- VE-10701 E--> 
+					          
+            	</div>    
+                 </ul>
+               </div>
+               
+           
+             <div id="ReturnsAndTransfers"></div>
+			</div>
+		</li>
+			
+
+		<!-- Bug 26938 VE-1597 S Start -->
+		
+		<li class="treeview"><a href="#"> <i class="fa fa-user-plus"></i> <span class="x3Menu">Admin</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu">
+				
+			
+			 <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">User Management </label>
+	                <ul>
+                 
+				  
+                  
+                   <li><a href="#" onclick="openScreen(&quot;User Enquiry&quot;, &quot;userSearchBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>User Enquiry</a></li>
+                   
+				   
+				   
+                  
+                   <li><a href="#" onclick="openScreen(&quot;User Create/Edit&quot;, &quot;loadUserDetailBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>User Create/Edit</a></li>
+                   
+				   
+				   
+                  
+                   <li><a href="#" onclick="openScreen(&quot;Role Create/Edit&quot;, &quot;roleSearchBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Role Create/Edit</a></li>
+                   
+					
+                 </ul>
+
+               </div>
+			
+			
+			    <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Imports</label>
+	                <ul>
+				  
+                   <li><a href="#" onclick="openScreen(&quot;Order Import&quot;, &quot;orderImportDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Order Import</a></li>
+                   
+		                
+		                <li><a href="#" onclick="openScreen(&quot;Common Import&quot;, &quot;vendorImportDisplayBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Common Import</a></li> 
+		             
+                 </ul>
+               </div>
+               
+               	
+               <div class="col-xs-6 menuDiv" style="height: 130px;">	                
+	                 <label class="menuSubLbl">Miscellaneous</label>
+	                <ul>
+	                	
+						
+	                	
+		                <li><a href="#" onclick="openScreen(&quot;Exports&quot;, &quot;pendingDisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+					<i class="fa fa-arrow-circle-right"></i>Exports</a></li> 
+		             
+		              
+		                <li><a href="#" onclick="openScreen(&quot;Force Order Pull&quot;, &quot;forceOrderPullBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Force Order Pull</a></li> 
+		              
+		              
+		              
+		               <li><a href="#" onclick="openScreen(&quot;Settings&quot;, &quot;displayAdminSettings&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+					<i class="fa fa-arrow-circle-right"></i>Settings</a></li> 
+		              
+		                        
+		             
+	                    <li><a href="#" onclick="openScreen(&quot;Manage Api&quot;, &quot;displayManageApiBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Manage Api</a></li>
+	                     
+	                     
+	                   
+	                    <li><a href="#" onclick="openScreen(&quot;API Dashboard&quot;, &quot;apiDashboard&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>API Dashboard</a></li>
+	                     
+	                     
+		                <!-- VE-11519 S -->
+		                
+	                     
+	                     <!-- VE-11519 E -->
+		         
+		             <!-- VE-932 E --> 	
+	                 
+					
+		              <!-- BUG VE-192 Starts -->
+						
+					<!-- BUG VE-192 Ends -->
+		             
+		               
+		               <li><a href="#" onclick="openScreen(&quot;Language Setting&quot;, &quot;displayVinLanguageAction&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Language Setting</a></li> 
+		              
+					
+					
+						<li><a href="#" onclick="openScreen(&quot;Manage Video Recording&quot;, &quot;displayManageVideoRecording&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+								<i class="fa fa-arrow-circle-right"></i>Manage Video Recording
+						</a></li>
+						  			
+
+	                </ul>
+            	</div>
+            		<!-- VE-15082 S -->
+		
+		    <div class="col-xs-6 menuDiv">	                
+                <label class="menuSubLbl">Logs</label>
+                <ul>
+                	 
+		             <!-- VE-619 S -->
+		             
+		                  <li><a href="#" onclick="openScreen(&quot;User Audit Logs&quot;, &quot;roleLogBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>User Audit Logs</a></li>
+		             
+		             
+		                  <li><a href="#" onclick="openScreen(&quot;Accounting Log&quot;, &quot;tallyInterfaceAction&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Accounting Log</a></li>
+		             
+		             <!-- VE-619 E -->
+			       	 
+		                 <li><a href="#" onclick="openScreen(&quot;Tax Integration Log&quot;, &quot;taxSettingAction&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Tax Integration Log</a></li>
+		           	 
+		           	 
+		           		<li><a href="#" onclick="openScreen(&quot;Device Tracking Log&quot;, &quot;deviceTrackingLogBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Device Tracking Log</a></li>
+		           	 
+				 	
+
+		                <li><a href="#" onclick="openScreen(&quot;External Apps Logs&quot;, &quot;displayExtAppsFailedOrderGrid&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>External Apps Logs</a></li> 
+		             	
+		             <li><a href="#" onclick="openScreen(&quot;POS Integration Log&quot;, &quot;displayPosIntLog&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>POS Integration Log</a></li>
+		             
+		             <li><a href="#" onclick="openScreen(&quot;Repush Log&quot;, &quot;repushlogdisplay&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Repush Log</a></li>
+		               
+                </ul>
+              </div>
+          
+		<!-- VE-15082 E --> 
+            	<div id="Admin"></div>           	
+			</div>
+		</li>
+		
+
+        <!-- Bug 26938 VE-1597 E Start -->     
+         
+		<li class="treeview"><a href="#"> <i class="fa fa-book"></i> <span class="x3Menu">Reports</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu">
+			
+			
+               
+               <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Inbound</label>
+	                <ul>
+	               		             
+
+		                <li><a href="#" onclick="openScreen(&quot;GR Register&quot;, &quot;displayGRReportBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>GR Register</a></li> 
+		             
+	                  
+					  
+					  
+					
+		                <li><a href="#" onclick="openScreen(&quot;PO Report&quot;, &quot;displayPOReportBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>PO Report</a></li> 
+		              
+		              
+		              
+		                <li><a href="#" onclick="openScreen(&quot;Inbound QC Report&quot;, &quot;displayInboundQCReportBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inbound QC Report</a></li> 
+		              
+
+						<!-- VE-2104 Starts -->
+						<!-- VE-9240 S-E Remove coco specific reports -->
+						<!-- VE-2104 End -->
+						
+						
+	                </ul>
+            	</div>            	
+               
+               
+               
+               
+               
+              <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Finance</label>
+	                <ul>
+                         
+                
+                   <li><a href="#" onclick="openScreen('Sales Register','displaySalesRegisterBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>Sales Register</a></li>
+                  
+				  
+				  
+				
+                  
+                   <li><a href="#" onclick="openScreen('Purchase Register','displayPurchaseRegisterBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>Purchase Register</a></li>
+                   
+				    
+		             		
+		                <li><a href="#" onclick="openScreen('Sales Return Register','reportSalesReturnRegisterBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>Sales Return Register</a></li> 
+		             
+					 
+					 
+		                <li><a href="#" onclick="openScreen('Order Export Tally Format','orderExportDisplayActionBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>Order Export Tally Format</a></li> 
+		             
+		             
+		             
+					
+                 </ul>
+               </div>
+               
+                
+			
+               	
+               
+              <div class="col-xs-12 menuDiv">	                
+	                <label class="menuSubLbl">Outbound</label>
+	                <ul>
+                         
+                
+                   <li><a href="#" title="Ship Label/Delivery Challan" onclick="openScreen(&quot;Ship Label/Delivery Challan&quot;, &quot;reportShippingLabelBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Ship Label/Delivery Challan</a></li>
+                  
+				
+                  
+                   <li><a href="#" onclick="openScreen(&quot;Invoice&quot;, &quot;reportInvoiceBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Invoice</a></li>
+                   
+				    
+		              
+		                <li><a href="#" onclick="openScreen(&quot;Manifest Report&quot;, &quot;reportManifestNewBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manifest Report</a></li> 
+		             
+		             
+		             						 
+						 
+		                <li><a href="#" onclick="openScreen(&quot;Dispatch Report&quot;, &quot;displayOrderSummaryReportBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Dispatch Report</a></li> 
+		             
+					 
+					   
+					
+                 </ul>
+               </div>
+               
+                
+				
+				
+				
+				
+               
+              <div class="col-xs-6 menuDiv">	                
+	                <label class="menuSubLbl">Inventory</label>
+	                <ul>
+                          
+                
+                   <li><a href="#" onclick="openScreen(&quot;Fin Inv Report - By SKU&quot;, &quot;reportBySkuBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Fin Inv Report - By SKU</a></li>
+                  
+				
+                  
+                   <li><a href="#" onclick="openScreen(&quot;Fin Inv Report - By SKU BIN&quot;, &quot;reportBySkuBinBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Fin Inv Report - By SKU BIN</a></li>
+                   
+				    
+		             		
+		                <li><a href="#" onclick="openScreen(&quot;Inventory Ageing&quot;,&quot;displayInventoryAgeingBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory Ageing</a></li> 
+		             
+		             
+		             	
+		             
+		             
+		                <li><a href="#" onclick="openScreen(&quot;Inventory Ledger&quot;,&quot;displayInventoryLedgerBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inventory Ledger</a></li> 
+		             
+		            <!--  VE-10831 S -->
+		           
+		             <!-- VE-10831 E -->
+                 </ul>
+               </div>
+               
+                
+				
+				
+               
+              <div class="col-xs-6 menuDiv" style=" height:171px;">	                
+	                <label class="menuSubLbl">Sales &amp; Return</label>
+	                <ul>
+                         
+                
+                   <li><a href="#" onclick="openScreen('Sales Report','displaySalesReportBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>Sales Report</a></li>
+                  
+                                    
+                  <!-- VE-2303 S-->
+				  <!-- VE-9240 S-E Remove coco specific reports -->
+				  <!-- VE-2303 E-->
+                  
+					<!--VE-2598 S-->
+                   
+					<!--VE-5176 S-->
+					<!-- VE-9240 S-E Remove coco specific reports -->
+					<!--VE-5176 E-->
+
+					<!-- VE-2103 S  -->
+					<!-- VE-9240 S-E Remove coco specific reports -->
+					<!-- VE-2103 E  -->
+					<!-- VE-3226 S  -->
+					<!-- VE-3226 E  -->
+				
+                  
+                   <li><a href="#" onclick="openScreen('SKU Wise Sales Report','masterSalesDisplayBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>SKU Wise Sales Report</a></li>
+                   
+				    
+		             		
+		                <li><a href="#" onclick="openScreen('Order Life Cycle','displayRetOrderCycleBS','fa fa-arrow-circle-right'); return false;"><i class="fa fa-arrow-circle-right"></i>Order Life Cycle</a></li> 
+		             
+					 
+					 <!-- VE-2599 S -->
+					<!-- VE-9240 S-E Remove coco specific reports -->
+					<!-- VE-2599 E -->
+
+					<!-- VE -2305 -->
+					<!-- VE-9240 S-E Remove coco specific reports -->
+					<!-- VE - 2305 -->
+                     
+                     <!-- VE-3414 Starts -->
+	                    
+					<!-- VE-10831 S remove report-->
+		          
+		             <!-- VE-10831 E--> 
+					<!-- VE-5540 S VE-12114 S
+		              
+		              VE-5540 E   VE-12114 E -->
+		             <!-- VE-10831 S-->
+		            
+		             <!-- VE-10831 E-->
+		              
+                 </ul>
+               </div>
+               
+                
+				
+	
+               
+               
+              
+                <div class="col-xs-6 menuDiv" style=" height:120px;">	                <!-- VE-13585 S,E -->
+	                <label class="menuSubLbl">Miscellaneous</label>
+	                <ul>
+                         
+                
+                   <li><a href="#" onclick="openScreen(&quot;MIS Reports&quot;,&quot;displayCategoryAnalysisBS?posMenu=false&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>MIS Reports</a></li>  <!-- VE-887 S-E -->
+                  
+                  
+                  
+	                    <li><a href="#" onclick="openScreen(&quot;Pick Pack Report&quot;, &quot;reportPickPackBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Pick Pack Report</a></li>
+	                     
+	                     
+	                     
+                  <!-- VE-887 Start -->
+                  
+                  <!-- VE-887 End -->
+                  <!-- VE-8572 S -->
+							
+								<li><a href="#" onclick="openScreen(&quot;MIS Reports 2.0&quot;,&quot;displayOtherReportsBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>MIS Reports 2.0</a></li>
+							
+							<!-- VE-8572 E -->
+							<!--  VE-9567 Starts -->
+								
+							<!--  VE-9567 Ends -->
+							<!--  VE-9661 Start --> 
+								
+							<!-- VE-12216 Starts -->							
+							
+							<!-- VE-12216 Ends -->	
+							
+							<!-- VE-13585 Starts -->
+							
+							<!-- VE-13585 Ends -->
+							
+							<!-- VE-13584 Starts -->
+							
+							<!-- VE-13584 Ends -->
+							
+				  </ul>
+				  </div>
+              
+             
+			</div>
+		</li>
+		 	 
+		 
+		 
+		   
+		
+ <!-- Bug Id: VE-293,328,329 S-->	
+ 
+		<li class="treeview"><a href="#"> <i class="fa fa-ticket"></i> <span class="x3Menu">CRM</span></a>
+			<div class="treeview-menu container-fluid col-container x3Menu">
+			
+              <div class="col-xs-3 menuDiv">	                
+	                <label class="menuSubLbl">CRM Setup</label>
+	                <ul>
+	                			
+											  <li><a href="#" onclick="openScreen(&quot;Kick Start&quot;,&quot;displayCRMKickStartBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Kick Start</a></li>
+								
+								<!-- VE-331 start -->
+										
+											  <li><a href="#" onclick="openScreen(&quot;Setting&quot;,&quot;displayCRMSettingBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Setting</a></li>
+									
+								
+								<!-- VE-331 start -->
+	                <!-- VE-331 start -->
+	               	
+            	  <li><a href="#" onclick="openScreen(&quot;Manage Agents/Department&quot;,&quot;displayCRMManageAgentsBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Manage Agents/Department</a></li>		
+					
+					<!-- VE-331 start --> 
+                 
+                    <li><a href="#" onclick="openScreen(&quot;Inbound e-Mail Setup&quot;,&quot;displayCRMInboundemailBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Inbound e-Mail Setup</a></li>
+                   <li><a href="#" onclick="openScreen(&quot;Outbound e-Mail Setup&quot;,&quot;displayCRMOutboundemailBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Outbound e-Mail Setup</a></li>
+                  
+                  <!-- VE-330 start --> 
+                   		
+								 <li><a href="#" onclick="openScreen(&quot;Rule Setup&quot;,&quot;displayCRMRuleBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;"><i class="fa fa-arrow-circle-right"></i>Rule Setup</a></li>
+								
+                  <!-- VE-330 ends -->
+                 </ul>
+               </div>
+               
+               <div class="col-xs-3 menuDiv">	                
+	                 <ul>
+					 
+                   <li><a href="#" onclick="openScreen(&quot;Reports&quot;, &quot;displayCRMReportsBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Reports</a></li>
+
+						
+
+
+						<!-- VE-332 start -->
+				  <li><a href="#" onclick="openScreen(&quot;My Support Desk&quot;, &quot;displayCRMMySupportDeskBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>My Support Desk</a></li>
+						<!-- VE-332 End -->
+				<!-- VE-333 Starts -->
+				
+                 <li><a href="#" onclick="openScreen(&quot;Case Enquiry&quot;, &quot;displayCRMCaseEnquiryBS&quot;,&quot;fa fa-arrow-circle-right&quot;); return false;">
+						<i class="fa fa-arrow-circle-right"></i>Case Enquiry</a></li>
+                		
+				<!--  VE-333 Ends -->
+                 </ul>
+            	</div>   
+            	<div id="CRM"></div>         	
+			</div>
+		</li>
+		   
+		<!-- Bug Id: VE-293,328,329 E-->
+	 
+		
+		   
+		<!-- VE-2022 S -->
+		
+			
+		<!-- VE-2022 E -->
+		
+	</ul>
+	<input type="hidden" name="dynamicMenuDetails" value="" id="dynamicMenuDetails" autocomplete="off">
+</section>
+
+<script>
+	/* $(document).ready(function(){
+		alert(1)
+	}) */
+	
+	var dynamicMenuJson = $("#dynamicMenuDetails").val();
+	console.log(dynamicMenuJson);
+	
+	
+	var newObj = JSON.parse(dynamicMenuJson)
+	
+	var objKeys = Object.keys(newObj)
+	
+	for(const key of objKeys){
+		let newVal = newObj[key]
+		
+		let sortedVal = newVal.sort(function(a,b){
+			return a.orderBy - b.orderBy
+		})
+		
+		htmlLayoutMap(sortedVal, key)
+	}
+	
+	
+	function htmlLayoutMap(arr, id){
+		var mapLayout = ""
+		arr.forEach(function(obj){
+			mapLayout += "<li>"
+			//mapLayout += "<a href='#' onclick=openScreen('"+obj.screenName+"','"+obj.url+"', 'fa fa-arrow-circle-right')>"
+			mapLayout += "<a href='#' onclick=openScreen('"+obj.screenName+"','"+obj.url+"')>"
+			mapLayout += "<i class='fa fa-arrow-circle-right'></i> "+ obj.screenName +""
+			mapLayout += "</a>"
+			mapLayout += "</li>"
+		})
+		var html = '<div class="col-xs-6 menuDiv">'
+			html += '<label class="menuSubLbl">Custom</label><ul>'
+			html += mapLayout
+			html += '</ul></div>'
+		//VE-55184 S,E
+		if($("#" + id).length != 0){
+			$("#" + id).replaceWith(html)	
+		}
+	}
+	<!-- VE-12419 S -->
+	function paymentRecoRedirect() {
+		try {
+			$.ajax({
+				url : "paymentRecoDisplay",
+				
+				type : "POST",
+				data : {},
+				dataType : "json",
+				async : false,
+				success: function(obj) {
+					if (obj!=null && obj.paymentRecoURL!=null && obj.paymentRecoURL!="") {
+						window.open(obj.paymentRecoURL, "_blank");
+					} else {
+						showAlert("Something went wrong");
+					}
+				}
+			});
+		} catch (e) {
+			
+		}
+	}
+	<!-- VE-12419 E -->
+	//VE-69839 S
+	function returnDialogClick() {
+		var retVal=$.ajax({
+				url : "returnOTCDisplay",
+				type : "POST",
+				data : {},
+				dataType : "json",
+				async : false
+			}).responseText; 
+			retVal = jQuery.parseJSON(retVal);
+			if ((retVal.jsonMessage == null  || retVal.jsonMessage =='') && retVal!=null && retVal.OTCData !=null ) {
+				$("#otc").val(retVal.OTCData.OTC);
+			    $("#type").val(retVal.OTCData.isMps);
+			    $("#vendor").val(retVal.OTCData.vendorGroupCode);
+				$("#ReturnOTCdialog").modal("show");
+			}else{
+				if((retVal.jsonMessage != null  && retVal.jsonMessage !=''))
+				showAlert(retVal.jsonMessage);
+				else
+				showAlert('Error while generating One Time Code. Kindly try again after sometime.');
+				return false;
+			}
+	}
+	//VE-69839 E
+	function openNewReturnOTCDialog() {
+		
+		$("#returnOTCDialog").modal().draggable();
+		iFrameSetSrc('returnOTCDialogIFrame', 'returnOTCEnquiry');
+	}
+</script>
+
+		</aside>
+
+		<!-- Content Wrapper. Contains page content -->
+		<div class="content-wrapper" id="screensWrapper" style="min-height: 650.487px;">
+			
+		<iframe id="Dashboard_IFrame" class="screenIframe" style="width: 100%; margin-left: 0px !important; min-height: 641.487px; height: 641.6px; overflow-y: scroll;" scrolling="yes" frameborder="0" marginwidth="0" marginheight="0" src="eRetailDefault" onload="blockUIEnd250();resizeIframe(this);"></iframe></div>
+		<!-- /.content-wrapper -->
+		<footer class="main-footer" style="padding: 1px 15px; font-size:11px;">
+			<div class="pull-right hidden-xs">
+				<b>Version </b><label id="verison">9.3.11</label> 
+			</div>
+			<strong>Copyright © 2012 &nbsp;<a href="http://www.vinculumgroup.com" target="_blank">Vinculum Solutions Pvt Ltd</a>.
+			</strong>&nbsp;<span class="pull-right hidden-xs">All rights reserved.&nbsp;</span>
+		</footer>
+
+	</div>
+	<!-- ./wrapper -->
+	<div class="blockingUI" style="display:none;">
+		<img src="images/logo.jpg" style="height:35px; background:transparent;"><img src="images/bs/loadingWiFi.gif" style="height:35px; background:transparent;">
+	</div>
+	<!-- Bug 28505 Start -->
+	<div class="modal fade" id="screenNotificationDialog" role="dialog" style="position: fixed;">
+		<div class="modal-dialog modal-lg">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close" style="margin-top: 2px; margin-right: 10px; color: white;">
+						<span aria-hidden="true">×</span>
+					</button>
+					<h5 class="modal-title" id="notifyTitle"></h5>
+				</div>
+				<input type="hidden" name="" id="notificationId" autocomplete="off">
+				<div class="modal-body" id="screenNotificationDialogBody" style="padding: 0px; min-height:200px; overflow-y: auto;display: flex;align-items: center;justify-content: center;">
+				</div>
+				<div id="screenNotificationFooter" style="width:100%; background-color: #dbdde4;  height: 28px; padding: 0px 6px;">
+					<input onclick="dontShowThisNotificationAgain();" type="checkbox" style="margin-left:10px;margin-right:10px;vertical-align: text-bottom;" autocomplete="off">
+					<label style="font-size: 11px; line-height:26px;">			                      
+	                	Remind me after                      
+	                </label>
+	                <select id="doNotShowMsgHr" style="margin-left: 5px;" autocomplete="off">
+	                	<option value="1">1 Hour</option>
+	                	<option value="2">2 Hour</option>
+	                	<option value="4">4 Hour</option>
+	                	<option value="8">8 Hour</option>
+	                	<option value="12">12 Hour</option>
+	                	<option value="24">1 Day</option>
+	                </select>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Bug 28505 End -->
+	<!-- BUG VE-192 Starts -->
+			<div class="modal fade" id="feedbackFormDialog" role="dialog">
+				<div class="modal-dialog">
+					<div class="modal-content">
+						<div class="modal-body" id="feedbackFormBody" style="padding: 0px; min-height:100px; overflow-y: auto;align-items: center;justify-content: center;">
+						</div>
+					<div id="feedbackFormFooter" class="modal-footer feedbackformfooter">
+						<button type="button" onclick="startFeedback();" class="btn btn-primary">Take the Survey</button>
+						<a onclick="closeFeedbackModal();" class="feedbackformnotnowbtn">(Not Now)</a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="modal fade" id="feedbackSubmitDialog" role="dialog">
+			<div class="modal-dialog modal-lg">
+				<div class="modal-content" style="border-radius:10px;">
+					<div class="modal-body" id="feedbackSubmitBody">
+					</div>
+					<div id="feedbackSubmitFooter" class="modal-footer">
+						<div class="col-md-4">
+							<div style="text-align: left;" id="progressPercent">0% completed</div>
+							<div class="progress progressbarlayout">
+  								<div id="dynamic" class="progress-bar progress-bar-info progress-bar-striped active" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%; font-size: 10px; line-height: 12px;">
+    								<span id="current-progress"></span>
+  								</div>
+							</div>
+					</div>
+					<button type="button" id="nextQuesBtn" class="btn btn-primary">Next</button>
+					<button type="button" id="submitFeedbackBtn" class="btn btn-primary" onclick="saveFeedbackResponses();">Submit</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="feedbackSideNavIcon" class="sidenav">
+  		<a onclick="openFeedbackModal();" id="feedbackSideNavBtn"><span><i class="fa fa-commenting-o fa-lg" style="padding-right:10px;"></i>FeedBack</span></a>
+	</div>
+	
+	<div class="modal fade" id="customConfirmDialog" role="dialog">
+				<div class="modal-dialog">
+					<div class="modal-content" style="border-radius: 10px;">
+						<h5>
+							<div class="modal-body" style="padding: 20px; min-height:100px; overflow-y: auto;
+								align-items: center;justify-content: center;font-family: Arial;font-weight:bold;">
+								<h4 class="row col-md-12" id="confirmMessage"></h4>
+							</div>
+						</h5>
+					<div id="feedbackFormFooter" class="modal-footer feedbackformfooter">
+					      <button onclick="closeCommentPrompt()" class="btn btn-primary"> Close </button>
+					      <button onclick="continueCommentPrompt()" class="btn btn-default">  Continue with comment </button>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+   
+
+	<!-- BUG VE-192 Ends -->
+
+<script src="bootstrap/_resources/dist/js/layoutSideBar.js"></script>
+<script language="javascript" type="text/javascript">
+var globalNotifyData = null;		/* Bug 28505 */
+$( window ).load(function() {
+	//$(".content-wrapper, .right-side").css('min-height', $(window).height() - $('.main-header').outerHeight()-$('.main-footer').outerHeight());	
+	/* Bug 28244 Start */
+	setHomePageIFrameSrc();
+	//openScreen("Dashboard", "displayBSDashBoard","fa fa-fw fa-dashboard")
+	/* Bug 28244 End */
+	/* Bug 28505 Start */
+	globalNotifyData = jQuery.parseJSON($("#notifyData").val());
+	if(globalNotifyData!=null && globalNotifyData[1] && globalNotifyData[1]["1"] && globalNotifyData[1]["1"]!=null) {
+		var notifyData = globalNotifyData[1]["1"];
+		openNotificationDialog(notifyData["NSubject"], notifyData["NMessage"], notifyData["NotifyId"]);
+	}
+	/* Bug 28505 End */
+	
+	checkIfLoggedOut();
+	
+	return false; 
+});
+
+//BUG VE-192 Starts
+var feedbackModalFlag = '1';
+$(document).ready(function() {
+	
+	setTimeout(function(e) {
+	
+	},1000);
+	$("#verison").html('9.3.11');
+});
+//BUG VE-192 Ends
+
+function resizeIframe(obj) {
+	//$("#"+obj.id)[0].contentWindow.pageResized();
+	 setTimeout(function(){
+	  document.getElementById(obj.id).style.height = ($("#"+obj.id)[0].contentWindow.pageHeight())+'px';
+	  document.getElementById(obj.id).style.overflowY = "scroll";
+	 }, 200); 
+	$(".screenIframe").css('min-height', $(window).height() - $('.main-header').outerHeight()-$('.main-footer').outerHeight()-9);
+}
+
+var my_skins = [
+                "skin-blue",
+                "skin-black",
+                "skin-red",
+                "skin-yellow",
+                "skin-purple",
+                "skin-green",
+                "skin-blue-light",
+                "skin-black-light",
+                "skin-red-light",
+                "skin-yellow-light",
+                "skin-purple-light",
+                "skin-green-light"
+              ];
+
+function changeTheameIframe(obj, clsName) {
+	
+	$.each(my_skins, function (i) {
+		if($(document.body).hasClass(my_skins[i])) {
+			clsName=my_skins[i];
+		}
+	});
+	$.each(my_skins, function (i) {
+		$(document.getElementById(obj.id).contentWindow.document.body).removeClass(my_skins[i]);
+	});
+	$(document.getElementById(obj.id).contentWindow.document.body).addClass(clsName);
+}
+function BodyResize() {
+	bodyResize();
+}
+function bodyResize() {
+	//$( ".screenIframe" ).each(function() {
+		//if($(this).css('display')!='none') {
+		//if( isMobile.any()) {
+			
+		//} else {
+			resizeIframe($( ".screenIframe:visible" )[0]);
+		//}
+		//}
+	//});
+}
+
+var isMobile = {
+	    Android: function() {
+	        return navigator.userAgent.match(/Android/i);
+	    },
+	    BlackBerry: function() {
+	        return navigator.userAgent.match(/BlackBerry/i);
+	    },
+	    iOS: function() {
+	        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+	    },
+	    Opera: function() {
+	        return navigator.userAgent.match(/Opera Mini/i);
+	    },
+	    Windows: function() {
+	        return navigator.userAgent.match(/IEMobile/i);
+	    },
+	    any: function() {
+	        return (isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows());
+	    }
+	};
+
+function changeTheame(clsName) {
+
+	$.each(my_skins, function (i) {
+		$(document.body).removeClass(my_skins[i]);
+	});
+	
+	$(document.body).addClass(clsName);
+	
+	$( ".screenIframe" ).each(function() {
+		if($(this).css('display')!='none') {
+			changeTheameIframe(this, clsName);
+		}
+	});
+}
+
+function pageScrolled() {
+	try {
+		$( ".screenIframe:visible" )[0].contentWindow.pageScrolled();
+	} catch(e){}
+	
+	try {
+		$( ".screenIframe:visible" )[0].contentWindow.alignModal();
+	} catch(e){}
+}
+
+function getParentHeight() {
+	return $(window).height()-18-15-35;
+}
+
+function getUiType() {
+	return "AdminLTE-2.3.0";
+}
+
+var timeOutBlockUI = null;
+function blockUIStart(timeOut) {
+	blockUIClearTimeout();
+	// VE-104790 S
+	if (null == timeOut || "" == timeOut || undefined == timeOut)
+		timeOut = 30000;
+	// VE-104790 E
+	$.blockUI({ 
+        message: $('div.blockingUI'), 
+        fadeIn: 0, 
+        fadeOut: 0,
+        showOverlay: true,
+        overlayCSS:  { 
+            backgroundColor: '#000', 
+            opacity:         0.1, 
+            cursor:          'wait' 
+        },       
+        css: {
+        	width: '140px', 
+        	top:  ($(window).height() - 60) /2 + 'px', 
+            left: ($(window).width() - 100) /2 + 'px', 
+            border: 'none', 
+            padding: '5px', 
+            backgroundColor: '#fff',
+            opacity: 1, 
+            color: '#fff' 
+        } 
+    });
+	timeOutBlockUI = setTimeout($.unblockUI, timeOut);	// VE-104790
+}
+
+function blockUIClearTimeout(){
+	if(timeOutBlockUI !=null){
+		clearTimeout(timeOutBlockUI);
+		timeOutBlockUI = null;
+	}
+}
+
+function blockUIEnd() {	
+	setTimeout($.unblockUI, 0); 
+}
+
+function blockUIEnd250(){
+	setTimeout($.unblockUI, 250); 
+}
+/* Bug 28244 Start */
+function setHomePageIFrameSrc(){
+	openScreen("Dashboard", "eRetailDefault","fa fa-fw fa-dashboard");
+}
+/* Bug 28244 End */
+/* Bug 28505 Start */
+function openNotificationDialog(sTitle, sBody, notifyId) {
+	var storedVal = Cookies.get('NotifyId_'+notifyId);
+	if(storedVal==null || "DontShow"!=storedVal) {
+		// BUG VE-192 Starts
+		feedbackModalFlag = '0';
+		// BUG VE-192 Ends
+		$('#screenNotificationDialog').on("show.bs.modal", alignLocalModal);
+		/*$('#screenNotificationDialog').on('hidden.bs.modal', function () {
+			var _storedVal = Cookies.get('NotifyId_'+$("#notificationId").val());
+			if(_storedVal==null || "DontShow"!=_storedVal) {
+				var eDate = new Date();
+				eDate.setTime(eDate.getTime() + (2 * 60 * 60 * 1000));
+				Cookies.set('NotifyId_' + $("#notificationId").val(), "DontShow", { expires: eDate });
+			}
+		});*/
+		$(document).bind('scroll', function(e) {
+			alignLocalModal();
+		});
+    
+		$("#screenNotificationDialogBody").height($(window).height()-190);
+		$("#notifyTitle").html(sTitle);
+		$("#screenNotificationDialogBody").html(sBody);
+		$("#notificationId").val(notifyId);
+		
+		$("#screenNotificationDialog").modal({backdrop: 'static', keyboard: false});
+	}
+}
+
+function dontShowThisNotificationAgain() {
+	var usrHour = $("#doNotShowMsgHr").val();
+	var eDate = new Date();
+	eDate.setTime(eDate.getTime() + (usrHour * 60 * 60 * 1000));
+	Cookies.set('NotifyId_' + $("#notificationId").val(), "DontShow", { expires: eDate });
+	$("#screenNotificationDialog").modal('hide');
+}
+
+function alignLocalModal() {
+	$('#screenNotificationDialog').css("margin-top", $(parent.document).scrollTop()+45);
+}
+
+function notifyScreen(url) {
+	try {
+		var urlArr = url.split("?");
+		var sUrl = urlArr[0];
+		if(globalNotifyData!=null && globalNotifyData[2] && globalNotifyData[2][sUrl] && globalNotifyData[2][sUrl]!=null) {
+			var notifyData = globalNotifyData[2][sUrl];
+			openNotificationDialog(notifyData["NSubject"], notifyData["NMessage"], notifyData["NotifyId"]);
+		}
+	} catch (e) {}
+}
+/* Bug 28505 End */
+
+// BUG VE-192 Starts
+var current_progress = 0;
+	var mandatoryQuesCounter = 0;
+	var dataArr = "";
+	var lastQues = "";
+	var quesmand_array = '';
+	var surveyId = '';
+	var surveyName = '';
+	var spreadSheetId = '';
+	var sheetId = '';
+	var surveyStartDate = '';
+	var surveyEndDate = '';
+	var headerRequired = '';
+	var surveyQuestionTranslationMap = new Map();
+	var conditionalPromptQuestionObjectMap = new Map();
+	function startFeedback(){
+		
+		
+	}
+	// BUG VE-192 Ends
+	
+	function checkIfLoggedOut() {
+		var tmpDate = new Date();
+		var rId = tmpDate.getTime();
+				
+		var retVal = $.ajax({
+			url : "addVendorSKUSearch?rId="+rId,
+			
+			type : "GET",		
+			dataType : "json",
+			async : false
+		}).responseText;
+		
+		var obj = jQuery.parseJSON(retVal);
+		
+		if (obj != null) {
+			if (obj.jsonMessage == null) {
+			} else {
+				showAlert(obj.jsonMessage);
+				setTimeout(function(){
+					document.location.href="/eRetailWeb/";
+				}, 3000);
+				
+			}
+		}		
+	}
+	function checkPromptComment(){
+		let questionnierId = $(".item.active #comment").attr("data-questionnairId");
+		let userRatingValue = $(".item.active .finalselect").text();
+		let ratingScale = $(".item.active #comment").attr("data-ratingScale");
+		if(ratingScale =='5'){//case where userRatingValue is average, good ,poor etc. 
+			let tempArr = $(".item.active .finalselect").attr("class").split("likert-");
+			if(tempArr.length >1)
+				userRatingValue =6-tempArr[1].substring(0,1);
+		}
+		if(ratingScale =='3'){
+			switch(userRatingValue) {
+			  case "10": userRatingValue = 3;break;
+			  case "5": userRatingValue = 2; break;
+			  case "0": userRatingValue = 1; break;
+			}
+		}
+		userRatingValue = parseInt(userRatingValue);
+		if(conditionalPromptQuestionObjectMap.get(questionnierId) != null 
+				&& ((conditionalPromptQuestionObjectMap.get(questionnierId)["ifRatingType"] ==0 
+						&& conditionalPromptQuestionObjectMap.get(questionnierId)["ratingValue"] >userRatingValue)
+					|| (conditionalPromptQuestionObjectMap.get(questionnierId)["ifRatingType"] ==1 
+							&& conditionalPromptQuestionObjectMap.get(questionnierId)["ratingValue"] < userRatingValue))){
+			
+			let commentVal = $(".item.active #comment").val();
+			
+			if(commentVal.trim() == "" && !conditionalPromptQuestionObjectMap.get(questionnierId)["skipPromptComment"]){
+				$("#confirmMessage").html(conditionalPromptQuestionObjectMap.get(questionnierId)["promptComment"]);
+				$('#confirmMessage').data('questionnierId',questionnierId);
+				$("#customConfirmDialog").modal('show');
+				return false;
+			}
+		}	
+		return true;
+	}
+	
+	function continueCommentPrompt(){
+		$("#customConfirmDialog").modal('hide');
+		tryFocusBS($(".item.active #comment"));
+	}
+	
+	function closeCommentPrompt(){
+	  	$("#customConfirmDialog").modal('hide');
+	  	conditionalPromptQuestionObjectMap.get($('#confirmMessage').data('questionnierId'))["skipPromptComment"] =true;
+	  	if($("#submitFeedbackBtn").is(":visible"))
+		  	$('#submitFeedbackBtn').trigger('click');
+	  	else
+	  		$('#nextQuesBtn').trigger('click');
+	}
+
+	function openSpeedTestDialog(e) {
+		$("#speedTestDialog").modal('show');
+		
+		$("#speedTestBtn").attr("disabled", false);
+		$("#speedTestBtn").html('Start' + " " + 'Speed Test');
+		document.getElementById('dlText').innerText = '0.0';
+		document.getElementById('ulText').innerText = '0.0';
+		document.getElementById('pingText').innerText = '0';
+		document.getElementById('jitterText').innerText = '0';
+		document.getElementById('time').innerText = "--:--:--";
+
+		if (dlChart)
+			dlChart.destroy();
+		if (ulChart)
+			ulChart.destroy();
+	}
+
+	let dlChart = null;
+	let ulChart = null;
+
+	function startTest() {
+		$("#speedTestBtn").attr("disabled", true);
+		$("#speedTestBtn").html('<i class="fa fa-spinner" aria-hidden="true"></i>');
+
+		const baseUrl = window.location.protocol + "//" + window.location.host;
+		const uuid = crypto.randomUUID();
+
+		const authPayload = {
+			k1: encryptPasswordRSAUsingPubKey('84'),
+			k2: encryptPasswordRSAUsingPubKey(uuid),
+			k3: encryptPasswordRSAUsingPubKey('1778394811222')
+		};
+
+		$.ajax({
+			url: baseUrl + "/speedtest/api/auth",
+			type: "POST",
+			contentType: "application/json",
+			data: JSON.stringify(authPayload),
+			success: function(resp) {
+				if (!resp.success) {
+					window.parent.showAlert(resp.message);
+					resetSpeedTestBtn();
+					return;
+				}
+				runSpeedTest(baseUrl, resp.encryptedKey, uuid);
+			},
+			error: function(resp) {
+				window.parent.showAlert(resp.responseJSON ? resp.responseJSON.message : 'system.error');
+				resetSpeedTestBtn();
+			}
+		});
+	}
+
+	function resetSpeedTestBtn() {
+		$("#speedTestBtn").attr("disabled", false);
+		$("#speedTestBtn").html('Start' + " " + 'Speed Test');
+	}
+
+	function runSpeedTest(baseUrl, encKey, uuid) {
+		const dlUrl = baseUrl + "/speedtest/api/download?size=25";
+		const ulUrl = baseUrl + "/speedtest/api/upload";
+		const pingUrl = baseUrl + "/speedtest/api/ping";
+
+		const s = new Speedtest();
+		s.setParameter("url_dl", dlUrl);
+		s.setParameter("url_ul", ulUrl);
+		s.setParameter("url_ping", pingUrl);
+		s.setParameter("xhr_customHeaders", { "X-Auth-Token": encKey, "X-UUID": uuid });
+
+		const chartOptions = (color) => ({
+			type: 'line',
+			data: { labels: Array(20).fill(""), datasets: [{ data: Array(20).fill(0), borderColor: color, backgroundColor: color + '22', fill: true, tension: 0.4, pointRadius: 0, cubicInterpolationMode: 'monotone', borderWidth: 2 }] },
+			options: { animation: { duration: 500 }, responsive: true, maintainAspectRatio: false, plugins: { legend: {display: false} }, scales: { x: {display: false}, y: {display: false, beginAtZero: true} } }
+		});
+
+		if (dlChart)
+			dlChart.destroy();
+		if (ulChart)
+			ulChart.destroy();
+
+		dlChart = new Chart(document.getElementById('dlChart'), chartOptions('#f39c12'));
+		ulChart = new Chart(document.getElementById('ulChart'), chartOptions('#9b59b6'));
+
+		s.onupdate = function(data) {
+			// Update Text
+			document.getElementById('dlText').innerText = data.dlStatus || '0.0';
+			document.getElementById('ulText').innerText = data.ulStatus || '0.0';
+			document.getElementById('pingText').innerText = data.pingStatus || '0';
+			document.getElementById('jitterText').innerText = data.jitterStatus || '0';
+
+			// Update Waves
+			if(data.testState == 1)
+				updateChart(dlChart, data.dlStatus);
+			if(data.testState == 3)
+				updateChart(ulChart, data.ulStatus);
+		};
+
+		s.onend = function(aborted) {
+			document.getElementById('time').innerText = new Date().toLocaleTimeString();
+			resetSpeedTestBtn();
+			if (!aborted)
+				saveMetrics(baseUrl, encKey, uuid);
+		};
+
+		s.start();
+	}
+
+	function saveMetrics(baseUrl, encKey, uuid) {
+		const metrics = {
+			k1: encryptPasswordRSAUsingPubKey('84'),
+			k2: encryptPasswordRSAUsingPubKey('VSPL'),
+			k3: encryptPasswordRSAUsingPubKey('tripti_1'),
+			k4: encryptPasswordRSAUsingPubKey('1778394811222'),
+			k5: encryptPasswordRSAUsingPubKey('CHE'),
+			k6: encryptPasswordRSAUsingPubKey(window.location.hostname),
+			k7: encryptPasswordRSAUsingPubKey('2405:201:4023:f077:fdf9:8314:a332:7606, 2405:201:4023:f077:fdf9:8314:a332:7606/17.224.50.155'),
+			v1: parseFloat(document.getElementById('dlText').innerText) || 0,
+			v2: parseFloat(document.getElementById('ulText').innerText) || 0,
+			v3: parseFloat(document.getElementById('pingText').innerText) || 0,
+			v4: parseFloat(document.getElementById('jitterText').innerText) || 0,
+			v5: 0
+		};
+
+		$.ajax({
+			url: baseUrl + "/speedtest/api/metrics",
+			type: "POST",
+			contentType: "application/json",
+			data: JSON.stringify(metrics),
+			headers: { "X-Auth-Token": encKey, "X-UUID": uuid },
+			error: function() { console.error("Failed to save speed test metrics"); }
+		});
+	}
+
+	function updateChart(chart, value) {
+		if (!value || isNaN(value)) return;
+
+		chart.data.labels.push("");
+		chart.data.datasets[0].data.push(parseFloat(value));
+
+		if(chart.data.labels.length > 20) {
+			chart.data.labels.shift();
+			chart.data.datasets[0].data.shift();
+		}
+
+		chart.update('none');
+	}
+</script>
+
+</body></html>

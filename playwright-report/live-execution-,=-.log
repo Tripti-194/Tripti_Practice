@@ -1,0 +1,1699 @@
+====================================== 
+Run started: Sun 05/10/2026  7:45:19.00 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Checking for already logged in popup...
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE DIALOG > You are already logged in from IP 2405:201:4023:f077:fdf9:8314:a332:7606, 2405:201:4023:f077:fdf9:8314:a332:7606/17.224.50.155 Do you really want to end previous session and start new Login session?
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/doLogin
+Ensuring we are on the correct page...
+PAGE EVENT > page closed
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:124:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m124[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@50'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@50'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1778379354487[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:124:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+catch: page is closed, skipping failure screenshot.
+afterEach: page is closed, skipping screenshot.
+  ✘  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (33.5s)
+
+
+  1) [chromium] › tests\login.spec.js:51:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.waitForURL: Target page, context or browser has been closed
+    =========================== logs ===========================
+    waiting for navigation until "load"
+    ============================================================
+
+      122 |     // Ensure we are on the correct page
+      123 |     console.log('Ensuring we are on the correct page...');
+    > 124 |     await page.waitForURL((url) => url.href.includes('selCompanyLocationBS.action'), { timeout: 300000 });
+          |                ^
+      125 |     const currentUrl = page.url();
+      126 |     console.log('Current URL after login:', currentUrl);
+      127 |     if (!currentUrl.includes('selCompanyLocationBS.action')) {
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:124:16
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:51:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  7:45:58.18 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  7:46:27.68 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Checking for already logged in popup...
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (40.7s)
+
+  1 passed (43.3s)
+Run finished: Sun 05/10/2026  7:47:14.05 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  7:54:33.07 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Checking for already logged in popup...
+PAGE LOG > log 
+No popup detected. Proceeding with login.
+Waiting for successful login...
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (40.6s)
+
+  1 passed (43.4s)
+Run finished: Sun 05/10/2026  7:55:20.09 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  7:56:48.63 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE DIALOG > You are already logged in from IP 2405:201:4023:f077:fdf9:8314:a332:7606, 2405:201:4023:f077:fdf9:8314:a332:7606/17.224.50.155 Do you really want to end previous session and start new Login session?
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/doLogin
+Ensuring we are on the correct page...
+PAGE EVENT > page closed
+Login test failed: page.waitForURL: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for navigation until "load"
+============================================================
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:124:16 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m124[39m,
+      column: [33m16[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m'Wait for navigation'[39m,
+    apiName: [32m'page.waitForURL'[39m,
+    params: { info: [36m[Object][39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@50'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@50'[39m,
+      _title: [32m'Wait for navigation'[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1778380055478[39m,
+    error: {
+      message: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================'[39m,
+      stack: [32m'Error: page.waitForURL: Target page, context or browser has been closed\n'[39m +
+        [32m'=========================== logs ===========================\n'[39m +
+        [32m'waiting for navigation until "load"\n'[39m +
+        [32m'============================================================\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:124:16'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+catch: page is closed, skipping failure screenshot.
+afterEach: page is closed, skipping screenshot.
+  ✘  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (44.0s)
+^C====================================== 
+Run started: Sun 05/10/2026  7:57:53.63 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+No popup detected. Proceeding with login.
+Waiting for successful login...
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (39.7s)
+
+  1 passed (42.2s)
+Run finished: Sun 05/10/2026  7:58:38.14 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  8:00:51.19 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+No popup detected. Proceeding with login.
+Waiting for successful login...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+Typed "skutask9" into displaySkuScan and pressed Enter in detected context.
+Clicked Add/OK control after entering SKU.
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (1.0m)
+
+  1 passed (1.0m)
+Run finished: Sun 05/10/2026  8:01:56.45 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  8:03:49.08 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Checking for already logged in popup...
+No popup detected. Proceeding with login.
+Waiting for successful login...
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE EVENT > page closed
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Login test failed: page.waitForSelector: Target page, context or browser has been closed
+    at [90mC:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\[39mtests\login.spec.js:170:49 {
+  [[32mSymbol(step)[39m]: {
+    location: {
+      file: [32m'C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js'[39m,
+      line: [33m170[39m,
+      column: [33m49[39m
+    },
+    category: [32m'pw:api'[39m,
+    title: [32m"Wait for selector locator('iframe#OrderEnquiry_IFrame')"[39m,
+    apiName: [32m'page.waitForSelector'[39m,
+    params: { selector: [32m'iframe#OrderEnquiry_IFrame'[39m, timeout: [33m20000[39m },
+    group: [90mundefined[39m,
+    stepId: [32m'pw:api@55'[39m,
+    boxedStack: [90mundefined[39m,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [36m[TestInfoImpl][39m,
+      _stepId: [32m'pw:api@55'[39m,
+      _title: [32m"Wait for selector locator('iframe#OrderEnquiry_IFrame')"[39m,
+      _parentStep: [90mundefined[39m,
+      skip: [36m[Function (anonymous)][39m
+    },
+    complete: [36m[Function: complete][39m,
+    endWallTime: [33m1778380448974[39m,
+    error: {
+      message: [32m'Error: page.waitForSelector: Target page, context or browser has been closed'[39m,
+      stack: [32m'Error: page.waitForSelector: Target page, context or browser has been closed\n'[39m +
+        [32m'    at C:\\Users\\LENOVO-PC\\OneDrive\\Desktop\\Tripti_Practice\\tests\\login.spec.js:170:49'[39m,
+      cause: [90mundefined[39m
+    }
+  }
+}
+catch: page is closed, skipping failure screenshot.
+afterEach: page is closed, skipping screenshot.
+  ✘  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (16.7s)
+
+
+  1) [chromium] › tests\login.spec.js:51:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.waitForSelector: Target page, context or browser has been closed
+
+      168 |     // Switch to the Order Enquiry iframe before searching for the Search button
+      169 |     console.log('Locating the Order Enquiry iframe...');
+    > 170 |     const orderEnquiryFrameElement = await page.waitForSelector('iframe#OrderEnquiry_IFrame', { timeout: 20000 });
+          |                                                 ^
+      171 |     const orderEnquiryFrame = await orderEnquiryFrameElement.contentFrame();
+      172 |     if (!orderEnquiryFrame) {
+      173 |       const outerHTML = await page.content();
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:170:49
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:51:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  8:04:10.83 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  8:05:02.06 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Checking for already logged in popup...
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+No popup detected. Proceeding with login.
+Waiting for successful login...
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+Typed "skutask9" into displaySkuScan and pressed Enter in detected context.
+Clicked Add/OK control after entering SKU.
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (59.2s)
+
+  1 passed (1.0m)
+Run finished: Sun 05/10/2026  8:06:05.92 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  8:08:40.10 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+Checking for already logged in popup...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+No popup detected. Proceeding with login.
+Waiting for successful login...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+Typed "skutask9" into displaySkuScan and pressed Enter in detected context.
+Clicked Add/OK control after entering SKU.
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (57.0s)
+
+  1 passed (59.4s)
+Run finished: Sun 05/10/2026  8:09:42.10 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  8:38:59.35 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+Filling Login Id...
+Filling Password...
+Clicking Login button...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Checking for already logged in popup...
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+No popup detected. Proceeding with login.
+Waiting for successful login...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login successful.
+URL immediately after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Ensuring we are on the correct page...
+Current URL after login: https://dynamic.vineretail.com/eRetailWeb/selCompanyLocationBS.action
+Successfully navigated to the correct page.
+Staying on the page for further operations.
+Waiting for the shopping bag icon to be visible...
+Clicking on the shopping bag icon...
+Clicked on the shopping bag icon.
+Locating the unique Order Enquiry link...
+Clicking on the unique Order Enquiry link...
+Order Enquiry screen opened.
+Waiting for Order Enquiry screen to fully load...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Enquiry screen unique element not found in 20s. Proceeding to search for Search button.
+Locating the Order Enquiry iframe...
+Order Enquiry iframe found. Searching for the Search button inside the iframe...
+Clicking the Search button inside the iframe...
+Search button clicked inside the iframe.
+Waiting 5 seconds on the Order Enquiry screen...
+Resuming after 5s wait.
+Locating Add New button inside iframe...
+Clicking Add New button...
+Waiting for Order Create/Edit iframe to appear...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Order Create/Edit iframe found. Locating and filling customer code...
+Selected Customer Type: 0 - B2C
+Filled customer code with value 8.
+Clicking visible Add SKU button (candidate index [33m0[39m )...
+Typed "skutask9" into displaySkuScan and pressed Enter in detected context.
+Clicked Add/OK control after entering SKU.
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (58.8s)
+
+  1 passed (1.0m)
+Run finished: Sun 05/10/2026  8:40:04.19 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:22:06.16 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (23.9s)
+
+  1 passed (26.1s)
+Run finished: Sun 05/10/2026  9:22:34.51 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:25:09.82 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling Org Id...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE EVENT > page closed
+  ✓  1 [chromium] › tests\login.spec.js:51:1 › Login to eRetail (24.7s)
+
+  1 passed (26.5s)
+Run finished: Sun 05/10/2026  9:25:38.44 
+Exit code: 0 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:30:14.94 
+====================================== 
+SyntaxError: C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js: Unsyntactic break. (342:18)
+
+[0m [90m 340 |[39m             [36mawait[39m page[33m.[39mwaitForTimeout([35m10000[39m)[33m;[39m
+ [90m 341 |[39m           } [36melse[39m console[33m.[39mwarn([32m'Add/OK control not found or not clickable.'[39m)[33m;[39m
+[31m[1m>[22m[39m[90m 342 |[39m                   [36mbreak[39m[33m;[39m
+ [90m     |[39m                   [31m[1m^[22m[39m
+ [90m 343 |[39m                 }
+ [90m 344 |[39m               } [36mcatch[39m (e) {}
+ [90m 345 |[39m             }[0m
+
+   at login.spec.js:342
+
+  340 |             await page.waitForTimeout(10000);
+  341 |           } else console.warn('Add/OK control not found or not clickable.');
+> 342 |                   break;
+      |                  ^
+  343 |                 }
+  344 |               } catch (e) {}
+  345 |             }
+Error: No tests found
+
+Run finished: Sun 05/10/2026  9:30:17.11 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:31:32.46 
+====================================== 
+SyntaxError: C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js: Missing catch or finally clause. (268:4)
+
+[0m [90m 266 |[39m
+ [90m 267 |[39m     [90m// 1) Locate and click the "Add SKU" button[39m
+[31m[1m>[22m[39m[90m 268 |[39m     [36mtry[39m {
+ [90m     |[39m     [31m[1m^[22m[39m
+ [90m 269 |[39m       [90m// Find Add SKU buttons and click the one that is visible[39m
+ [90m 270 |[39m       [36mconst[39m addSkuCandidates [33m=[39m orderCreateEditFrame[33m.[39mlocator([32m'button#addSKUBtn, button#skuAddinG, button[name="skuAddinG"]'[39m)[33m;[39m
+ [90m 271 |[39m       [36mconst[39m candidateCount [33m=[39m [36mawait[39m addSkuCandidates[33m.[39mcount()[33m;[39m[0m
+
+   at login.spec.js:268
+
+  266 |
+  267 |     // 1) Locate and click the "Add SKU" button
+> 268 |     try {
+      |    ^
+  269 |       // Find Add SKU buttons and click the one that is visible
+  270 |       const addSkuCandidates = orderCreateEditFrame.locator('button#addSKUBtn, button#skuAddinG, button[name="skuAddinG"]');
+  271 |       const candidateCount = await addSkuCandidates.count();
+Error: No tests found
+
+Run finished: Sun 05/10/2026  9:31:35.12 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:33:39.94 
+====================================== 
+SyntaxError: C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js: Unexpected token, expected "," (261:14)
+
+[0m [90m 259 |[39m               } [36mcatch[39m (e) { console[33m.[39mwarn([32m'Confirm flow error:'[39m[33m,[39m e [33m&&[39m e[33m.[39mmessage [33m?[39m e[33m.[39mmessage [33m:[39m e)[33m;[39m }
+ [90m 260 |[39m               [36mawait[39m page[33m.[39mwaitForTimeout([35m10000[39m)[33m;[39m
+[31m[1m>[22m[39m[90m 261 |[39m             } [36melse[39m console[33m.[39mwarn([32m'Add/OK control not found or click failed after entering SKU.'[39m)[33m;[39m
+ [90m     |[39m               [31m[1m^[22m[39m
+ [90m 262 |[39m           } [36melse[39m {
+ [90m 263 |[39m             console[33m.[39mwarn([32m'displaySkuScan not found in detected context after clicking Add SKU.'[39m)[33m;[39m
+ [90m 264 |[39m           }[0m
+
+   at login.spec.js:261
+
+  259 |               } catch (e) { console.warn('Confirm flow error:', e && e.message ? e.message : e); }
+  260 |               await page.waitForTimeout(10000);
+> 261 |             } else console.warn('Add/OK control not found or click failed after entering SKU.');
+      |              ^
+  262 |           } else {
+  263 |             console.warn('displaySkuScan not found in detected context after clicking Add SKU.');
+  264 |           }
+Error: No tests found
+
+Run finished: Sun 05/10/2026  9:33:42.53 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:36:53.61 
+====================================== 
+SyntaxError: C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js: Unexpected token (175:14)
+
+[0m [90m 173 |[39m                   console[33m.[39mwarn([32m'Confirm label not found.'[39m)[33m;[39m
+ [90m 174 |[39m                 }
+[31m[1m>[22m[39m[90m 175 |[39m               } [36mcatch[39m (e) { console[33m.[39mwarn([32m'Confirm flow error:'[39m[33m,[39m e [33m&&[39m e[33m.[39mmessage [33m?[39m e[33m.[39mmessage [33m:[39m e)[33m;[39m }
+ [90m     |[39m               [31m[1m^[22m[39m
+ [90m 176 |[39m               [36mawait[39m page[33m.[39mwaitForTimeout([35m10000[39m)[33m;[39m
+ [90m 177 |[39m             } [36melse[39m console[33m.[39mwarn([32m'Add/OK control not found or click failed after entering SKU.'[39m)[33m;[39m
+ [90m 178 |[39m           } [36melse[39m {[0m
+
+   at login.spec.js:175
+
+  173 |                   console.warn('Confirm label not found.');
+  174 |                 }
+> 175 |               } catch (e) { console.warn('Confirm flow error:', e && e.message ? e.message : e); }
+      |              ^
+  176 |               await page.waitForTimeout(10000);
+  177 |             } else console.warn('Add/OK control not found or click failed after entering SKU.');
+  178 |           } else {
+Error: No tests found
+
+Run finished: Sun 05/10/2026  9:36:56.30 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:37:52.48 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login test failed: Order Create/Edit iframe not found
+  ✘  1 [chromium] › tests\login.spec.js:40:1 › Login to eRetail (12.6s)
+
+
+  1) [chromium] › tests\login.spec.js:40:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: Order Create/Edit iframe not found
+
+      70 |       for (const f of page.frames()) { try { if ((await f.locator('h4:has-text("Order Create/Edit")').count()) > 0) { orderCreateEditFrame = f; break; } } catch (e) {} }
+      71 |       if (!orderCreateEditFrame) { await page.waitForTimeout(800); for (const f of page.frames()) { try { if ((await f.locator('h4:has-text("Order Create/Edit")').count()) > 0) { orderCreateEditFrame = f; break; } } catch (e) {} } }
+    > 72 |       if (!orderCreateEditFrame) throw new Error('Order Create/Edit iframe not found');
+         |                                        ^
+      73 |     } catch (e) { const dump = await page.content(); fs.writeFileSync(path.join(screenshotDir, `order-create-edit-not-opened-${Date.now()}.html`), dump); throw e; }
+      74 |
+      75 |     try {
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:72:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:40:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  9:38:13.61 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:49:31.10 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login test failed: Order Create/Edit iframe not found
+  ✘  1 [chromium] › tests\login.spec.js:40:1 › Login to eRetail (10.9s)
+
+
+  1) [chromium] › tests\login.spec.js:40:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: Order Create/Edit iframe not found
+
+      70 |       for (const f of page.frames()) { try { if ((await f.locator('h4:has-text("Order Create/Edit")').count()) > 0) { orderCreateEditFrame = f; break; } } catch (e) {} }
+      71 |       if (!orderCreateEditFrame) { await page.waitForTimeout(800); for (const f of page.frames()) { try { if ((await f.locator('h4:has-text("Order Create/Edit")').count()) > 0) { orderCreateEditFrame = f; break; } } catch (e) {} } }
+    > 72 |       if (!orderCreateEditFrame) throw new Error('Order Create/Edit iframe not found');
+         |                                        ^
+      73 |     } catch (e) { const dump = await page.content(); fs.writeFileSync(path.join(screenshotDir, `order-create-edit-not-opened-${Date.now()}.html`), dump); throw e; }
+      74 |
+      75 |     try {
+        at c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:72:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:40:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  9:49:48.95 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:54:21.85 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login test failed: Order Create/Edit iframe not found
+  ✘  1 [chromium] › tests\login.spec.js:55:1 › Login to eRetail (29.0s)
+
+
+  1) [chromium] › tests\login.spec.js:55:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: Order Create/Edit iframe not found
+
+      44 |     await page.waitForTimeout(500);
+      45 |   }
+    > 46 |   throw new Error('Order Create/Edit iframe not found');
+         |         ^
+      47 | }
+      48 |
+      49 | test.afterEach(async ({ page }, testInfo) => {
+        at findOrderCreateEditFrame (c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:46:9)
+        at c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:85:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:55:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  9:54:57.06 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:55:26.56 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page.content: Target page, context or browser has been closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (3.4m)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.content: Target page, context or browser has been closed
+
+      100 |       }
+      101 |       orderCreateEditFrame = await findOrderCreateEditFrame(page, 25000);
+    > 102 |     } catch (e) { const dump = await page.content(); fs.writeFileSync(path.join(screenshotDir, `order-create-edit-not-opened-${Date.now()}.html`), dump); throw e; }
+          |                                           ^
+      103 |
+      104 |     try {
+      105 |       const customerTypeSelect = orderCreateEditFrame.locator('select#customerType, select[name="orderMaintDTO.customerType"]');
+        at c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:102:43
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  9:58:56.58 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026  9:59:17.77 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page.waitForTimeout: Target page, context or browser has been closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (22.9s)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page.waitForTimeout: Target page, context or browser has been closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     await page.waitForTimeout(500);
+         |                ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:16)
+        at c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:101:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026  9:59:46.70 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:00:07.91 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (23.9s)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at c:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:101:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:00:36.69 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:05:52.29 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (2.0m)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:101:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:07:59.71 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:10:16.47 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (44.6s)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:111:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:11:05.57 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:13:21.14 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:97:1 › Login to eRetail (44.3s)
+
+
+  1) [chromium] › tests\login.spec.js:97:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:139:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:97:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:14:09.81 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:14:52.54 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:97:1 › Login to eRetail (1.9m)
+
+
+  1) [chromium] › tests\login.spec.js:97:1 › Login to eRetail ──────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:139:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:97:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:16:51.94 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:18:10.10 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:107:1 › Login to eRetail (46.4s)
+
+
+  1) [chromium] › tests\login.spec.js:107:1 › Login to eRetail ─────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:154:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:107:1 › Login to eRetail ──────────────────────────────────────
+Run finished: Sun 05/10/2026 10:19:00.52 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:24:00.51 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+Welcome to eRetail heading not found after login
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:116:1 › Login to eRetail (32.0s)
+
+
+  1) [chromium] › tests\login.spec.js:116:1 › Login to eRetail ─────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:169:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:116:1 › Login to eRetail ──────────────────────────────────────
+Run finished: Sun 05/10/2026 10:24:37.09 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:25:15.98 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+Welcome to eRetail heading not found after login
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:116:1 › Login to eRetail (50.4s)
+
+
+  1) [chromium] › tests\login.spec.js:116:1 › Login to eRetail ─────────────────────────────────────
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:169:30
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:116:1 › Login to eRetail ──────────────────────────────────────
+Run finished: Sun 05/10/2026 10:26:10.75 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:29:47.06 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+Welcome to eRetail heading not found after login
+Login test failed: Order Create/Edit iframe not found
+  ✘  1 [chromium] › tests\login.spec.js:121:1 › Login to eRetail (55.5s)
+
+
+  1) [chromium] › tests\login.spec.js:121:1 › Login to eRetail ─────────────────────────────────────
+
+    Error: Order Create/Edit iframe not found
+
+      50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+      51 |   }
+    > 52 |   throw new Error('Order Create/Edit iframe not found');
+         |         ^
+      53 | }
+      54 |
+      55 | async function clickShoppingBag(page, timeout = 8000) {
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:52:9)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:178:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:121:1 › Login to eRetail ──────────────────────────────────────
+Run finished: Sun 05/10/2026 10:30:47.93 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:35:01.13 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (10.6s)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    [31mTest timeout of 10000ms exceeded.[39m
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:101:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:35:15.90 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 10:58:25.47 
+====================================== 
+
+Running 1 test using 1 worker
+
+Navigating to login page...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > error Failed to load resource: the server responded with a status of 404 ()
+Filling credentials...
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+PAGE LOG > log 
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > verbose [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+PAGE LOG > log JQMIGRATE: Migrate is installed, version 3.3.0
+Login test failed: page closed
+  ✘  1 [chromium] › tests\login.spec.js:61:1 › Login to eRetail (10.6s)
+
+
+  1) [chromium] › tests\login.spec.js:61:1 › Login to eRetail ──────────────────────────────────────
+
+    [31mTest timeout of 10000ms exceeded.[39m
+
+    Error: page closed
+
+      48 |       if ((await page.locator('select#customerType').count()) > 0) return page;
+      49 |     } catch (e) {}
+    > 50 |     try { await page.waitForTimeout(500); } catch (e) { throw new Error('page closed'); }
+         |                                                               ^
+      51 |   }
+      52 |   throw new Error('Order Create/Edit iframe not found');
+      53 | }
+        at findOrderCreateEditFrame (C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:50:63)
+        at C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js:101:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: playwright-report\test-results\login-Login-to-eRetail-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace playwright-report\test-results\login-Login-to-eRetail-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\login.spec.js:61:1 › Login to eRetail ───────────────────────────────────────
+Run finished: Sun 05/10/2026 10:58:42.09 
+Exit code: 1 
+====================================== 
+====================================== 
+Run started: Sun 05/10/2026 11:09:27.67 
+====================================== 
+SyntaxError: C:\Users\LENOVO-PC\OneDrive\Desktop\Tripti_Practice\tests\login.spec.js: Unexpected token (28:5)
+
+[0m [90m 26 |[39m     [36mawait[39m page[33m.[39mevaluate(({ sel[33m,[39m idx[33m,[39m val }) [33m=>[39m {
+ [90m 27 |[39m       [36mconst[39m els [33m=[39m [33mArray[39m[33m.[39m[36mfrom[39m(document[33m.[39mquerySelectorAll(sel))[33m;[39m [36mif[39m (els [33m&&[39m els[idx]) { els[idx][33m.[39mfocus()[33m;[39m els[idx][33m.[39mvalue [33m=[39m val[33m;[39m els[idx][33m.[39mdispatchEvent([36mnew[39m [33mEvent[39m([32m'input'[39m[33m,[39m { bubbles[33m:[39m [36mtrue[39m }))[33m;[39m els[idx][33m.[39mdispatchEvent([36mnew[39m [33mEvent[39m([32m'change'[39m[33m,[39m { bubbles[33m:[39m [36mtrue[39m }))[33m;[39m
+[31m[1m>[22m[39m[90m 28 |[39m     }[33m,[39m { sel[33m:[39m docSelector[33m,[39m idx[33m:[39m index [33m||[39m [35m0[39m[33m,[39m val[33m:[39m value })[33m;[39m
+ [90m    |[39m      [31m[1m^[22m[39m
+ [90m 29 |[39m     [36mawait[39m page[33m.[39mwaitForTimeout([35m200[39m)[33m;[39m
+ [90m 30 |[39m     [36mconst[39m v2 [33m=[39m [36mawait[39m loc[33m.[39minputValue()[33m.[39m[36mcatch[39m(() [33m=>[39m [32m''[39m)[33m;[39m [36mreturn[39m v2 [33m&&[39m v2[33m.[39mincludes(value)[33m;[39m
+ [90m 31 |[39m   } [36mcatch[39m (e) { [36mreturn[39m [36mfalse[39m[33m;[39m }[0m
+
+   at login.spec.js:28
+
+  26 |     await page.evaluate(({ sel, idx, val }) => {
+  27 |       const els = Array.from(document.querySelectorAll(sel)); if (els && els[idx]) { els[idx].focus(); els[idx].value = val; els[idx].dispatchEvent(new Event('input', { bubbles: true })); els[idx].dispatchEvent(new Event('change', { bubbles: true }));
+> 28 |     }, { sel: docSelector, idx: index || 0, val: value });
+     |     ^
+  29 |     await page.waitForTimeout(200);
+  30 |     const v2 = await loc.inputValue().catch(() => ''); return v2 && v2.includes(value);
+  31 |   } catch (e) { return false; }
+Error: No tests found
+
+Run finished: Sun 05/10/2026 11:09:29.56 
+Exit code: 1 
+====================================== 

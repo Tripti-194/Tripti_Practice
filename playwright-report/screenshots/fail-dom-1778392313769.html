@@ -1,0 +1,621 @@
+<!DOCTYPE html><html><head>
+
+
+
+
+<link href="favicon.ico" type="image/x-icon" rel="icon">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+  
+  
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+<meta http-equiv="pragma" content="no-cache">
+
+
+
+  	
+
+
+<link href="favicon.ico" type="image/x-icon" rel="icon">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+  
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+<meta http-equiv="pragma" content="no-cache">
+
+
+<script src="bootstrap/_resources/plugins/SecurityJS/AesUtil.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/CryptoJS.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/PBKDF2.js"></script>
+<script src="bootstrap/_resources/plugins/SecurityJS/jsencrypt.min.3.5.4.js"></script>
+
+
+
+<script type="text/javascript">
+
+function encryptPasswordRSAUsingPubKey(password) {
+	const crypt = new JSEncrypt();
+
+	const publicKeyRSA = `-----BEGIN PUBLIC KEY-----
+		MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwByF8BbfSm98Vf5IsUsW
+		pgCLPYEbYm8AFKIuVnteGA7PmBTJS3Mx1sYv6E8httGIFoPCu+p87nDrKYz1eK3n
+		nJPxQOkxOaigpgejWRL9QCtkzNTbwKDWWGmoLxRgUKQMfLqX6Imwp/TdqOIGZEed
+		206ISr8ENXVrfeW0Roi6yfSXgsOPS+LU+7oaGgaYRWGKDUsIKysKimhiIspGBvLa
+		SG5urTI5bIEQkOqspzFWL/USBgd41mUdNm7LzFQi3CH3WySOdv2+gobRofsH5I4e
+		/iUBGx5JuC+WUNhjwi4+P0QgOwbfDBnCv4VC1skVjBkkxs53M01xPiCNDhcmJbND
+		QQIDAQAB
+		-----END PUBLIC KEY-----`;
+
+	crypt.setPublicKey(publicKeyRSA);
+
+	const encryptedData = crypt.encrypt(password);
+
+	return encryptedData;
+}
+
+</script>
+  	
+	<link rel="stylesheet" href="bootstrap/_resources/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" href="bootstrap/_resources/dist/css/font-awesome.min.css">
+ 
+	<!--<link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">-->
+	
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/iCheck/square/blue.css">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/iCheck/flat/blue.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/morris/morris.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/jvectormap/jquery-jvectormap-1.2.2.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/datepicker/datepicker3.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/daterangepicker/daterangepicker-bs3.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/timepicker/bootstrap-timepicker.min.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.min.css">
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/select2/select2.min.css">
+		
+	<link rel="stylesheet" href="bootstrap/_resources/css/responsiveformEretailBS.css?v=5">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/dist/css/eRetailCore.css?ver=1.1">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/dist/css/skins/_all-skins-eRetail.css?v=2">
+	
+	<link rel="stylesheet" href="bootstrap/_resources/plugins/switch/bootstrap-switch.min.css">		<!-- Bug 28328 -->
+
+	<script src="bootstrap/_resources/plugins/moment.js2.10.2/raphael-min.js"></script>
+	<!--Bug 28522 - implementing Google analytics in BS screens -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=google.analytics.accountid"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'google.analytics.accountid');
+	</script>
+	<!--Bug 28522 - implementing Google analytics in BS screens -->
+	
+ 
+	
+	<script src="bootstrap/_resources/plugins/jQuery/jQuery-3.7.1.min.js"></script>
+	
+	<script src="bootstrap/_resources/plugins/jQuery/jquery-migrate-3.3.0.min.js"></script>
+	<script src="bootstrap/_resources/plugins/jQueryUI/jquery-ui.min.js?v=1"></script>
+	<script type="text/javascript" src="struts/js/plugins/jquery.subscribe.min.js"></script>
+	
+	<link rel="stylesheet" type="text/css" media="screen" href="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/css/ui.jqgrid-bootstrap-ui.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/css/ui.jqgrid-bootstrap.css">
+	
+	<script src="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/js/jquery.jqGrid.min.js" type="text/javascript"></script>
+	
+	
+	
+		<script src="bootstrap/_resources/plugins/jqGrid_JS_5.1.0/js/i18n/grid.locale-en.js" type="text/javascript"></script>
+	
+	
+	<script src="bootstrap/_resources/bootstrap/js/bootstrap.min.js?v=1"></script>
+	<script src="bootstrap/_resources/plugins/moment.js2.10.2/moment.min.js"></script>
+	<script src="bootstrap/_resources/plugins/morris/morris.min.js"></script>
+	<script src="bootstrap/_resources/plugins/sparkline/jquery.sparkline.min.js"></script>
+	<script src="bootstrap/_resources/plugins/jvectormap/jquery-jvectormap-1.2.2.min.js"></script>
+	<script src="bootstrap/_resources/plugins/jvectormap/jquery-jvectormap-world-mill-en.js"></script>
+	<script src="bootstrap/_resources/plugins/knob/jquery.knob.js"></script>
+	<script src="bootstrap/_resources/plugins/daterangepicker/daterangepicker.js"></script>
+	<script src="bootstrap/_resources/plugins/datepicker/bootstrap-datepicker.js"></script>	
+	<script src="bootstrap/_resources/plugins/timepicker/bootstrap-timepicker.min.js"></script>
+	<script src="bootstrap/_resources/plugins/bootstrap-wysihtml5/bootstrap3-wysihtml5.all.min.js"></script>
+	<script src="bootstrap/_resources/plugins/slimScroll/jquery.slimscroll.min.js"></script>
+	<script src="bootstrap/_resources/plugins/fastclick/fastclick.js"></script>
+	<script src="bootstrap/_resources/dist/js/app.min.js"></script>
+	<!--<script src="bootstrap/_resources/dist/js/pages/dashboard.js"></script>-->
+	<script src="bootstrap/_resources/plugins/iCheck/icheck.min.js"></script>
+	<!-- VE-31749 S -->
+	<script type="text/javascript" src="bootstrap/_resources/plugins/daterangepicker/jquery.timepicker.js"></script>
+	<link rel="stylesheet" type="text/css" href="bootstrap/_resources/plugins/daterangepicker/jquery.timepicker.css">
+	<!-- VE-31749 E -->
+	<script src="bootstrap/_resources/plugins/switch/bootstrap-switch.min.js"></script>		<!-- Bug 28328 -->
+	
+	<script src="bootstrap/_resources/plugins/select2/select2.full.min.js?v=1"></script>
+	<script src="bootstrap/_resources/plugins/ckeditor/ckeditor.js?v=1"></script><style>.cke{visibility:hidden;}</style>
+	<script src="js/CommonFunctions.js?v=1.32"></script><!-- VE-28490 SE--><!-- VE-67661 SE--> <!-- VE-89819 S,E -->
+
+	
+	<script type="text/javascript">
+		var rangeDateFormat = 'DD/MM/YYYY';
+		var rangeDateTimeFormat = 'DD/MM/YYYY hh:mm a';
+		
+		var bsDateFormat = 'dd/mm/yyyy';
+		var bsDateTimeFormat = 'dd/mm/yyyy hh:mm a';
+		var alphanumericErrmsg = 'Please enter AlphaNumerics only';
+		var commonSelect = '--select--'; //VE-62533 S,E
+		
+		$.jgrid.defaults.loadtext='';
+		
+		//<![CDATA[
+	     window.addEventListener('load', function() {
+	          var maybePreventPullToRefresh = false;
+	          var lastTouchY = 0;
+	          var touchstartHandler = function(e) {
+	            if (e.touches.length != 1) return;
+	            lastTouchY = e.touches[0].clientY;
+	            // Pull-to-refresh will only trigger if the scroll begins when the
+	            // document's Y offset is zero.
+	            maybePreventPullToRefresh =
+	                window.pageYOffset == 0;
+	          }
+
+	          var touchmoveHandler = function(e) {
+	            var touchY = e.touches[0].clientY;
+	            var touchYDelta = touchY - lastTouchY;
+	            lastTouchY = touchY;
+
+	            if (maybePreventPullToRefresh) {
+	              // To suppress pull-to-refresh it is sufficient to preventDefault the
+	              // first overscrolling touchmove.
+	              maybePreventPullToRefresh = false;
+	              if (touchYDelta > 0) {
+	                e.preventDefault();
+	                return;
+	              }
+	            }
+	          }
+
+	          document.addEventListener('touchstart', touchstartHandler, false);
+	          document.addEventListener('touchmove', touchmoveHandler, false);      });
+	            //]]>
+	     $(function() {
+	    	 $('form,input,select,textarea').attr("autocomplete", "off");
+	    	 $(".modal").on("show.bs.modal", alignModal);
+	    	 $(document).bind('scroll', function(e) {
+	    		 alignModal();
+	    	 });
+	     });
+	     
+	     function alignModal() {
+	    	 $(".modal-dialog").css("margin-top", $(parent.document).scrollTop()+20);
+	     }
+	</script>
+	
+	
+	
+	
+	
+	
+	
+	<script>
+	function showProgressBar() {
+		try {
+			if (typeof blockUIStart === 'function') {
+				blockUIStart();
+			} else if (typeof window.parent.blockUIStart === 'function') {
+				window.parent.blockUIStart();
+			} else if (typeof window.parent.parent.blockUIStart === 'function') {
+				window.parent.parent.blockUIStart();
+			} else if (typeof window.parent.parent.parent.blockUIStart === 'function') {
+				window.parent.parent.parent.blockUIStart();
+			}
+		} catch (e) {
+		  console.log(e.message);
+		}
+	}
+	function hideProgressBar() {
+		try {
+			if (typeof blockUIEnd === 'function') {
+				blockUIEnd();
+			} else if (typeof window.parent.blockUIEnd === 'function') {
+				window.parent.blockUIEnd();
+			} else if (typeof window.parent.parent.blockUIEnd === 'function') {
+				window.parent.parent.blockUIEnd();
+			} else if (typeof window.parent.parent.parent.blockUIEnd === 'function') {
+				window.parent.parent.parent.blockUIEnd();
+			}
+		} catch (e) {
+			console.log(e.message);
+		}
+	}
+	
+	function getGridWidth() {
+		try {
+			var w = window.parent.$("#screensWrapper").width();
+			if(w>100)
+				return window.parent.$("#screensWrapper").width()-10;
+			else
+				return $(window).width()-10;
+		} catch (e) {
+			console.log(e.message);
+			return $(window).width()-10;
+		}
+	}
+	//VE-4772 Starts
+    function shortcutKey(){ 		
+    	$(document).bind('keydown', function(e) {
+    		var keyCode = (e.keyCode) ? e.keyCode : ((e.charCode) ? e.charCode : e.which);
+    		if (e.originalEvent.altKey) {
+    			// ALT + S     Search                   
+    			if (keyCode === 83) {
+    				reloadSearchGrid();
+    				e.preventDefault();
+    				return false;
+    				
+    			}
+    			// ALT + N      Reset                 
+    			if (keyCode == 78) {
+    				resetAll();
+    				e.preventDefault();
+    				return false;
+    			}
+    			// ALT + F    Add New
+    			if (keyCode == 70){
+    				addnew();
+    				e.preventDefault();
+    				return false;
+    			}
+    			
+    		}
+    	});
+    }
+    //VE-4772 Ends
+	</script>
+
+<script src="bootstrap/_resources/plugins/blockUI/jquery.blockUI.min.js"></script>
+<script src="bootstrap/_resources/plugins/cookie/js.cookie.js" type="text/javascript"></script>		<!-- Bug 28505 -->
+<!-- BUG VE-192 Starts -->
+<script type="text/javascript" src="js/feedbackformjs.js?version=0.05"></script>
+<link rel="stylesheet" href="css/feedbackform.css" type="text/css">
+<!-- BUG VE-192 Ends -->
+<script type="text/javascript" src="chart.js"></script>
+<script type="text/javascript" src="speedtest.js"></script>
+<script type="text/javascript" src="speedtest_worker.js"></script>
+
+<title>Welcome to eRetail</title>
+</head>
+<body class="hold-transition sidebar-collapse sidebar-mini  skin-blue" onresize="BodyResize();" onscroll="pageScrolled();" style="width:100%;" onunload="eRetailBSLogOutAjax();">
+<input type="hidden" name="notifyData" value="{}" id="notifyData">		<!-- Bug 28505 -->
+	<div class="wrapper">
+
+		
+
+
+
+
+
+
+
+<link href="favicon.ico" type="image/x-icon" rel="icon">
+<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+  
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+<meta http-equiv="pragma" content="no-cache">
+
+
+<script src="bootstrap/_resources/plugins/SecurityJS/AesUtil.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/CryptoJS.js"></script>	
+<script src="bootstrap/_resources/plugins/SecurityJS/PBKDF2.js"></script>
+<script src="bootstrap/_resources/plugins/SecurityJS/jsencrypt.min.3.5.4.js"></script>
+
+
+
+<script type="text/javascript">
+
+function encryptPasswordRSAUsingPubKey(password) {
+	const crypt = new JSEncrypt();
+
+	const publicKeyRSA = `-----BEGIN PUBLIC KEY-----
+		MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwByF8BbfSm98Vf5IsUsW
+		pgCLPYEbYm8AFKIuVnteGA7PmBTJS3Mx1sYv6E8httGIFoPCu+p87nDrKYz1eK3n
+		nJPxQOkxOaigpgejWRL9QCtkzNTbwKDWWGmoLxRgUKQMfLqX6Imwp/TdqOIGZEed
+		206ISr8ENXVrfeW0Roi6yfSXgsOPS+LU+7oaGgaYRWGKDUsIKysKimhiIspGBvLa
+		SG5urTI5bIEQkOqspzFWL/USBgd41mUdNm7LzFQi3CH3WySOdv2+gobRofsH5I4e
+		/iUBGx5JuC+WUNhjwi4+P0QgOwbfDBnCv4VC1skVjBkkxs53M01xPiCNDhcmJbND
+		QQIDAQAB
+		-----END PUBLIC KEY-----`;
+
+	crypt.setPublicKey(publicKeyRSA);
+
+	const encryptedData = crypt.encrypt(password);
+
+	return encryptedData;
+}
+
+</script>
+
+<style>
+.zoomCount {
+	zoom: 1.3;
+	}
+.highlightHeader {
+	background: rgba(0,0,0,0.1);
+	}
+.tags-block {
+	color : white;
+	background-color: #9904b3;
+	overflow: hidden;
+	padding: 2px 5px;
+	margin-left: 3px;
+	border-radius: 4px;
+	font-size:10.5px;	
+	display: inline-block;
+}
+.tags-block-active {
+	color : #fbfbd0;
+	background-color: #f11365;
+}
+.tag-pined-icon {
+	transform: rotate(-45deg);
+	font-size:9px;
+	padding:3px 0px 1px 5px;
+	cursor:pointer;
+	cursor:hand;
+	color: #80fdcf;;
+}
+.tag-unpined-icon {
+	transform: rotate(0deg);
+	font-size:9px;
+	padding:3px 0px 1px 5px;
+	cursor:pointer;
+	cursor:hand;
+}
+.tag-close-icon {
+	padding:2px 3px 2px 4px;
+	font-size:11px;
+	cursor:pointer;
+	cursor:hand;
+}
+
+.fg-purple {
+  color: #605ca8 !important;
+}
+.fg-orange {
+    color: #ff851b !important;
+}
+#strengthBar {
+    height: 100%;
+    width: 0%;
+    max-width: 350px;
+    transition: width 0.3s ease;
+}
+
+.results-grid { display: grid; grid-template-columns: 1.5fr 1.5fr 1fr; gap: 40px; }
+.metric-label { font-size: 14px; font-weight: bold; display: flex; align-items: center; gap: 5px; }
+.metric-value { font-size: 50px; line-height: 1; margin: 10px 0; }
+.metric-unit { font-size: 18px; color: var(--text-muted); font-weight: 400; }
+
+.chart-container {
+    position: relative;
+    height: 150px; /* Adjust based on your UI */
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Chart styling */
+canvas { width: 100% !important; height: 150px !important; margin-top: 10px; }
+
+/* Stats column */
+.stats-item { margin-bottom: 20px; }
+.stats-val { font-size: 24px; }
+.stats-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+.controls { margin-top: 40px; display: flex; gap: 10px; align-items: center; }
+
+.timestamp { font-size: 12px; color: var(--text-muted); margin-left: auto; }
+
+</style>
+<form id="userActivityLog" name="userActivityLog" action="/eRetailWeb/selCompanyLocationBS.action" method="POST" style="display: none;">
+	<input type="hidden" name="vinf:param1" value="" id="hdnUserId">
+	<input type="hidden" name="vinf:param2" value="1778392312426" id="hdnSessionId">
+</form>
+
+
+
+<form name="signOutForm" id="forgotPasswordForm" action="forgotPasswordSellerPanel" method="post" style="width: 100%; height: 100%; margin: 0px;">
+	<input type="hidden" name="orgLocKey" value="CHE_VSPL" id="orgLocKey">
+	<input type="hidden" name="orgKey" value="VSPL" id="orgKey">
+<header class="main-header">
+    <!-- Logo -->
+    <a href="#" class="logo">
+      <span class="logo-mini"><img src="images/logo_50x50.jpg"></span>
+      <span class="logo-lg"><img src="images/logo.jpg"></span>
+    </a>
+    <!-- Header Navbar: style can be found in header.less -->
+    <nav class="navbar navbar-static-top" role="navigation">
+      <!-- Sidebar toggle button-->
+      <a href="#" class="sidebar-toggle hidden-sm hidden-md hidden-lg" data-toggle="offcanvas" role="button" style="font-size:17px; padding: 13px 15px;">
+        <span class="sr-only">Toggle navigation</span>
+      </a>
+      <div class="navbar-custom-menu" style="float:left;">
+        <ul class="nav navbar-nav">
+          <li class="dropdown tasks-menu" style="width:50px;">
+            <a id="backLi" href="javascript:void(0);" onclick="backClick();" role="button" style="padding: 13px 15px; display:none;">
+				<span title="Back"><i class="fa fa-arrow-circle-left" style="font-size:21px;"></i></span>
+			</a>
+			<span id="alternate_backLi">&nbsp;</span>
+          </li>
+          <li class="dropdown tasks-menu">
+          	<div id="multiScreenDiv" class="tags hidden-xs hidden-sm hidden-md" style="width:550px; height:51px; overflow-y:auto; padding: 4px 3px 0px 3px; line-height:15px;">
+      			
+      			
+			</div>
+          </li>
+        </ul>
+        
+        
+      </div>
+      
+		
+      <div class="navbar-custom-menu">
+      	
+        <ul class="nav navbar-nav">
+          <li class="laptopView" style="margin: 0px 3px; color: white !important; text-align:right; ">
+          <div>
+          	
+          	<div style="font-size:12px; line-height:20px; padding-top: 1px;">
+          	
+          	<i class="fa fa-map-marker" style="margin-top:2px; color:#aaeeff;"></i> Chennai WH
+          	</div>
+          	
+          	<div style="font-size:12px; line-height:25px; width:210px; margin-top:1px;">
+          		<select name="" id="searchType" class="col-xs-6 form-control control-label" style="margin-right:0px; padding: 1px 0px 1px 1px !important; border-radius: 9px 0px 0px 9px !important; font-size:12px; color:white; background-color: #23709c; border-color:transparent !important;">
+    <option value="1" selected="selected">Web Order No</option>
+    <option value="2">AWB No</option>
+    <option value="3">Sub Order No</option>
+    <option value="4">PO No</option>
+    <option value="5">LPN No</option>
+    <option value="6">Reverse AWB No</option>
+    <option value="7">Invoice No</option>
+
+
+</select>
+
+ <!-- VE-18184 S-E --><!-- VE-19964 S-E --><!-- VE-37359 S-E --><!-- VE-43950 S-E -->
+          		<input type="text" name="" maxlength="150" value="" id="searchValue" class="col-xs-6 form-control input-normal ui-search-input" style="border-radius: 0px 9px 9px 0px !important; font-size:12px; border-color:transparent !important; background-image: url(images/bs/search.png) !important; background-position: 98% center !important; background-repeat: no-repeat !important; background-size: 14px 14px !important; padding-right: 22px !important;">
+          	</div>
+          	
+          </div></li>
+          <li class="dropdown tasks-menu">
+            <a href="javascript:void(0);" data-toggle="modal" data-target="#changeCompanyDialog" onclick="openSwitchDialog();">
+          		<span title="Switch Location"><i class="fa fa-asterisk"></i></span>
+            </a>
+          </li>
+   <!--        <li class="dropdown tasks-menu" id="extMessageDiv">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" id="openScreenDropdownAncherAlert">
+              <span title="Notification"><i class="fa fa-bullhorn"></i></span>
+              <span class="label label-danger" id="openScreenHeaderCountAlert">1</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="header" id="openScreensHeaderAlert">You have 1 Notification</li>
+              <li style="text-align:center;">
+				  <span><label id="extMessageLbl" class="ui-state-error"></label></span>
+              </li>
+              <li class="footer">
+                <a href="#">Close</a>
+              </li>
+            </ul>
+          </li>
+    -->
+          <li class="dropdown tasks-menu" id="openScreenDropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" id="openScreenDropdownAncher">
+              <span title="Open Screen(s)"><i class="fa fa-flag-o"></i></span>
+              <span class="label label-danger" id="openScreenHeaderCount">0</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li class="header" id="openScreensHeader">You have 0 Open Screen</li>
+              <li>
+                 <ul class="menu" id="openScreensMenu">                  
+                </ul> 
+              </li>
+              <li class="footer">
+                <a href="#">Close</a>
+              </li>
+            </ul>
+          </li>
+          <!-- Bug 26938 Start -->
+          <!-- VE-53 s-e -->
+         <li class="dropdown messages-menu hidden-xs hidden-sm">
+         	<a href="javascript:void(0);" onclick="fullScreenClick();">
+          		<span title="Toggle Full-Screen"><i class="glyphicon glyphicon-fullscreen" id="fullScreenIcon"></i></span>
+          	</a>
+          </li>
+       <!--  <li class="dropdown messages-menu">
+          	<a href="javascript:void(0);" onclick='openScreen("Import", "importDisplay","fa fa-fw fa-upload"); return false;' >
+          		<span title="Import Report Status"><i class="fa fa-upload"></i></span>
+          	</a>
+          </li>-->
+          <li class="dropdown messages-menu">
+          	<a href="javascript:void(0);" onclick="openScreen(&quot;Export&quot;, &quot;pendingDisplay&quot;,&quot;fa fa-fw fa-download&quot;); return false;">
+          		<span title="Export Report Status"><i class="fa fa-download"></i></span>
+          	</a>
+          </li>
+          <!-- Bug 26938 End -->
+
+          <li class="dropdown user user-menu">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown" style="height:50px;">
+              <img src="bootstrap/_resources/dist/img/dummyuser-160x160.jpg" class="user-image" alt="User Image">
+              <span style="display:none">tripti_1 arya</span>
+            </a>
+            <ul class="dropdown-menu">
+              <!-- User image -->
+              <li class="user-header">
+              	<p style="margin-top:0px; margin-bottom:0px;">
+                  <span style="color:white;">tripti_1 arya</span>
+                </p>
+                
+	                <p style="margin-top:0px; line-height:17px;">
+	                	<label style="font-size:11px; margin-right:8px; color:white;">
+                		You last visited on <b>10/05/2026 10:58 AM</b>
+						</label>
+	                </p>
+	            
+                <img src="bootstrap/_resources/dist/img/dummyuser-160x160.jpg" class="img-circle" alt="User Image" style="height:45px; width:45px;">
+                <p style="font-size:14px; text-align:left; margin: 2px 0 0 -4px;">
+                  Contact Helpdesk
+                </p>
+                <p style="font-size:12px; text-align:left; margin: 2px 0 0 6px;">
+                  <i class="fa fa-envelope-o" style="margin-right:2px;"></i> <a href="/cdn-cgi/l/email-protection#f4829d9a91869180959d98da9c9198849091879fb4829d9a978198819993869b8184da979b99" style="color:white; background-color: transparent;"><span class="__cf_email__" data-cfemail="7006191e1502150411191c5e18151c001415031b3006191e13051c051d17021f05005e131f1d">[email&nbsp;protected]</span></a>
+                </p>
+                <p style="font-size:12px; text-align:left; margin: 0 0 0 6px;">
+                  <i class="fa fa-phone" style="margin-right:3px;"></i> <span style="color:white;">+91 7838 130 820</span>
+                </p>
+                
+                
+	                <p style="text-align:center;margin: 10px 0 0 -4px;">
+	                	<input type="button" class="btn btn-info" onclick="openSpeedTestDialog(event);" value="Test My Internet Speed" style="font-size:13px;">
+	                </p>
+	            
+              </li>
+              <li class="user-footer">
+                <div class="pull-left">
+                
+                	<a href="javascript:void(0);" class="btn btn-default btn-flat" title="Change Password" data-toggle="modal" data-target="#changePasswordDialog" onclick="resetPasswordChangeFields(true); return false;"><span title="Change Password"><i class="fa fa-key"></i></span></a>
+                	<a href="javascript:void(0);" class="btn btn-default btn-flat" title="User Activity Log" data-toggle="modal" onclick="showUserSessionLogDetails(); return false;"><span title="User Activity Log"><i class="fa fa-table"></i></span></a>	<!--VE-47506 SE -->
+                
+                	<a href="javascript:void(0);" class="btn btn-default btn-flat" title="Prepaid Detail" data-toggle="modal" data-target="#prepaidDialog" onclick="prepaid(); return false;"><span title="Prepaid Detail"><i class="fa fa-clipboard"></i></span></a>	
+          	 
+         
+                	
+                </div>
+                <div class="pull-right">
+                  <a href="javascript:void(0);" class="btn btn-default btn-flat" onclick="eRetailBSLogOut()"><span title="Sign out"><i class="fa fa-sign-out" style="margin-right:6px;"></i>Sign out</span></a>
+                </div>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+       
+    </nav> 
+  </header>
+  </form>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></div></body></html>
